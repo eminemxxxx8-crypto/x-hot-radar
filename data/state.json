@@ -2,204 +2,6 @@
   "events": [
     {
       "anchors": [
-        "争议",
-        "商回",
-        "回应",
-        "尊重",
-        "尽显",
-        "度真",
-        "态度",
-        "情商",
-        "显格",
-        "格局",
-        "正面",
-        "真诚",
-        "解读",
-        "诚尽",
-        "费正",
-        "重争",
-        "面解",
-        "高情"
-      ],
-      "concepts": [],
-      "first_seen": "Wed, 25 Nov 2026 14:12:49 +0000",
-      "id": "4626414da9a3dd1b39",
-      "person": "C罗",
-      "published": "Wed, 25 Nov 2026 03:47:01 +0000",
-      "reports": [
-        {
-          "key": "4626414da9a3dd1b39",
-          "phase": "争议线索",
-          "published": "Wed, 25 Nov 2026 03:47:01 +0000",
-          "publisher": "k.sina.com.cn",
-          "rumor": false,
-          "source": "手机新浪网",
-          "stage": "争议线索",
-          "trusted": false,
-          "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE5yTTlRaVVxWDBFeXNxaEE0VjdyZDZERVc2c2x3MS1XYWxrWXN3czF2cl9pY1BrVDE2X0RRdXlqSjBvazBCbmk2T0RYUlhrT0ZyYTl6TVIzXzIxNmZId3FpUzJfcVRGWlNObldvOW9yQWFFZw?oc=5"
-        }
-      ],
-      "stages": []
-    },
-    {
-      "anchors": [
-        "fair",
-        "fan",
-        "jeong",
-        "may",
-        "vanity",
-        "who",
-        "writer"
-      ],
-      "concepts": [],
-      "first_seen": "Wed, 25 Nov 2026 14:12:49 +0000",
-      "id": "5ea0e6ecb259f34261",
-      "person": "泰勒斯威夫特",
-      "published": "Wed, 25 Nov 2026 05:55:27 +0000",
-      "reports": [
-        {
-          "key": "5ea0e6ecb259f34261",
-          "phase": "争议线索",
-          "published": "Wed, 25 Nov 2026 05:55:27 +0000",
-          "publisher": "yahoo.com",
-          "rumor": true,
-          "source": "Yahoo",
-          "stage": "争议线索",
-          "trusted": false,
-          "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQQmhlQUdfb1RRTkt1eGtmbmRjR1BVSklIelJtdHM2allPNElkOVlBUFU0RFAyMlBxb0pqYUZ1ZFBEa3FQTFFWeHI5NWxJazJETV9kdDctSlo1MEZDdUQtNWdfNEZjWnAzWmVrbU5VejY5TDY0T2NpOTVxcVJvWkh2VVdzOHltQkJMU21USmRhaUpEUndEZDVlYkI0eTdGSEE?oc=5"
-        }
-      ],
-      "stages": []
-    },
-    {
-      "anchors": [
-        "主席",
-        "仍拒",
-        "分享",
-        "回应",
-        "官方",
-        "已道",
-        "巴萨",
-        "席已",
-        "拒回",
-        "方仍",
-        "杀巴",
-        "甲联",
-        "皇马",
-        "绝杀",
-        "联盟",
-        "萨视",
-        "西甲",
-        "视频",
-        "道歉",
-        "马官"
-      ],
-      "concepts": [],
-      "first_seen": "Wed, 25 Nov 2026 14:12:49 +0000",
-      "id": "b20d8b2ec9ce9b0561",
-      "person": "姆巴佩",
-      "published": "Wed, 25 Nov 2026 07:50:17 +0000",
-      "reports": [
-        {
-          "key": "b20d8b2ec9ce9b0561",
-          "phase": "道歉回应",
-          "published": "Wed, 25 Nov 2026 07:50:17 +0000",
-          "publisher": "m.qie.tv",
-          "rumor": false,
-          "source": "企鹅体育",
-          "stage": "道歉回应",
-          "trusted": false,
-          "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1VZVU2LUhjaGYzUEdTMTBPbENOZmJGNTFQMlZmUUtnUWp4dVZ3azh4Y1RQTjUwekU0Q3RsVXBRcDBMS1o4NzR6RFB6QldMS2N3cGJKdVpXd0N2TGo5U2Z5NQ?oc=5"
-        }
-      ],
-      "stages": []
-    },
-    {
-      "anchors": [
-        "battle",
-        "breast",
-        "cancer",
-        "revealing",
-        "while"
-      ],
-      "concepts": [],
-      "first_seen": "Wed, 25 Nov 2026 14:12:49 +0000",
-      "id": "15e4208582af2dcbae",
-      "person": "Issues National Anthem",
-      "published": "Wed, 25 Nov 2026 08:30:52 +0000",
-      "reports": [
-        {
-          "key": "15e4208582af2dcbae",
-          "phase": "道歉回应",
-          "published": "Wed, 25 Nov 2026 08:30:52 +0000",
-          "publisher": "twaslnews1.twaslnews.com",
-          "rumor": false,
-          "source": "شبكة تواصل الإخبارية",
-          "stage": "道歉回应",
-          "trusted": false,
-          "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1DVmxiYmJ5c3JQSUZkSTVob0ZzQS1SYkVSeEJoZGtMOGxOUXpoU2lnNXhkVlQyREJQNUkxUHJORERiSVJkMXp2SVNuNV8wZ0I1blEw?oc=5"
-        }
-      ],
-      "stages": []
-    },
-    {
-      "anchors": [
-        "ban",
-        "gesture",
-        "nassr",
-        "potential",
-        "sadd"
-      ],
-      "concepts": [],
-      "first_seen": "Wed, 25 Nov 2026 14:12:49 +0000",
-      "id": "fad5df70c55ff1e1b8",
-      "person": "C罗",
-      "published": "Wed, 25 Nov 2026 09:07:53 +0000",
-      "reports": [
-        {
-          "key": "fad5df70c55ff1e1b8",
-          "phase": "争议线索",
-          "published": "Wed, 25 Nov 2026 09:07:53 +0000",
-          "publisher": "givemesport.com",
-          "rumor": false,
-          "source": "GiveMeSport",
-          "stage": "争议线索",
-          "trusted": false,
-          "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQWmNxR19hZmpaSDZKQjVlV1c4WG80d3R4VDVlck5xSExfN255bVViakFFVmt6Z1FzM3ExS0xlTjNJVWJZQkJuNGJDbHJzNTRzU1hSeTZvdjdtcFpwRTh5UmY1UXh5VGNZNlBhTkdaV3hOaFpwcnV5UHo2VXdsZXBJZEFnZGpaLU5f?oc=5"
-        }
-      ],
-      "stages": []
-    },
-    {
-      "anchors": [
-        "guardiola",
-        "pep",
-        "portugal",
-        "retirement",
-        "warns"
-      ],
-      "concepts": [],
-      "first_seen": "Wed, 25 Nov 2026 14:12:49 +0000",
-      "id": "1d3e2f4d9f59ca89a5",
-      "person": "C罗",
-      "published": "Wed, 25 Nov 2026 10:02:54 +0000",
-      "reports": [
-        {
-          "key": "1d3e2f4d9f59ca89a5",
-          "phase": "突发事件",
-          "published": "Wed, 25 Nov 2026 10:02:54 +0000",
-          "publisher": "foot-africa.com",
-          "rumor": false,
-          "source": "Foot-Africa.com",
-          "stage": "突发事件",
-          "trusted": false,
-          "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQaUlRdkdzQ0FSMjJvNGFfbjlNY1hYTmkzSjJjMURPM2JCQXNxSGY2RVRKRmNfMlF2b3B1a1h6a0ZDQnBTQnFCTXlwMFdWb2JSOFYzZXB4VVpTSDA2andsOEVzUnpRd0pfYnl2c29uSzN0QUVhNkI0QUdQdUhDU3dDMktrcktHM3ZlZ1lEX2lqbHFMa1ltbU1XTUdBOEM5Vk10dGVKLTZFRQ?oc=5"
-        }
-      ],
-      "stages": []
-    },
-    {
-      "anchors": [
         "他做",
         "体退",
         "做队",
@@ -1610,6 +1412,17 @@
           "stage": "突发事件",
           "trusted": false,
           "url": "https://news.google.com/rss/articles/CBMiowJBVV95cUxQRHhJQzBUelZOVW4xd0FyODJtdjBkNS1hb3pfbTh6LWVvM090M2tEc2tNbkZpRHk2bUZjQzVwaDZ1QXIwSmdkc3dpRm5tSGJsWWNMeF83WGg2eUxtS1lJUF92ZG43dzNCeUllckdEREtMNDFIcVBZQ2dzMjFMTjlSM0NFZEpwZDlpLTFBUHhQbkxyajBQbTNPMDQyX1ItMV9JS1pycFZhY1NESDJPY2I1WTVsdHJOSUM0M2s4b25BVklwcW1iM0k3dGdGbnlaLXRwYVZvNDhPTHZvcGswZzlYSDA4cURYdXdCSGZZYldySGg1Z09mUHlxRXlDakZLRnFYMGU3QXVuQWluMFBzbHNYNkdhMTRvZ3l3UkM2OGpXeWk4aGvSAaMCQVVfeXFMTmFBc3N2V0FMbXVwdEdjLWJHLUt0TjkyRzI2QzJvOVhrdEY5YlNLbEpKSzNuNTJyOTNPSTNqc3lDbFd1U0dBS3BNLUo4aTlhdmpoOGNqendxUnJIZGxBUmJQN1pMSEU2LUZ4ZWZHT2xOOGZvR2Y0UWZXclMtUERsUFhHYnB1VHU5TmVDcTdxRTNYd1JRRG9wS2stMTBjVVhUSlRzLVJnXzlGWWRDb25zSFZkcERxdl9NVklKZXRNSWo0Sy1rdFZpZEdIY1ppUk1TaDNQRmFsQUZvd1ItMFFFNnNUbzVMNDZhWTJKamFzbFhBVWtmWXhDcE11cXZXRnZBTU1RY3BaNjF2bDMzc1pSbFpMdEdmVEJsVjUxZWhUb1NIN2FR?oc=5"
+        },
+        {
+          "key": "df3c6168fa1bee299e",
+          "phase": "突发事件",
+          "published": "Sat, 28 Nov 2026 15:11:57 +0000",
+          "publisher": "sports.ndtv.com",
+          "rumor": false,
+          "source": "NDTV Sports",
+          "stage": "突发事件",
+          "trusted": false,
+          "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPcWwyMTFKcDd1MzhOZzVibzlTSHRueVFzMThGbFM1ZkVfdVo4ODhoT2g0S0xjTmRqT01pM0JILXk3Y3VNUlpRRE15M1c5cEI4NWtTbFVVUWNNTHVjRVdMdUhKUnBIYXBrdnRKWkxFeVc1RndDVkgwdzVtZXgta3p6T1JWbEFpOGtoUWpUYlNONU9XOUFKYkNOVGNsaDFPY0wwb2FLUjVMUWE2VTBZTE41Z0RMbXY5bHFYeWthem5kZVk?oc=5"
         }
       ],
       "stages": []
@@ -1834,6 +1647,17 @@
           "stage": "道歉回应",
           "trusted": false,
           "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9DTVhqQnZyMEpaTkgzNkUxWWdSd1pnOGZobHl0SGpJbDVfX1JtZmJ0cUU4MVQyRUU3UEd2Uklib05FN1otbFozVXctWWdHRXotRGlaMFprT1E5Zm5SaDc2Ug?oc=5"
+        },
+        {
+          "key": "021344ac744d253b13",
+          "phase": "道歉回应",
+          "published": "Sat, 28 Nov 2026 15:59:00 +0000",
+          "publisher": "i.ifeng.com",
+          "rumor": false,
+          "source": "凤凰网",
+          "stage": "道歉回应",
+          "trusted": false,
+          "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE9QbkRFS0dBY0JaNGhtb2p3NTdTNnJGenB3cnM5bTkzS0pDRGNNRW4zb1AzckQyRENDTVlSeXlNVE9FVVBmU1l1Qg?oc=5"
         }
       ],
       "stages": []
@@ -1903,10 +1727,88 @@
         }
       ],
       "stages": []
+    },
+    {
+      "anchors": [
+        "出葡",
+        "国家",
+        "宣布",
+        "家队",
+        "布退",
+        "役赛",
+        "想请",
+        "执教",
+        "拉里",
+        "斯科",
+        "新闻",
+        "牙国",
+        "球新",
+        "科拉",
+        "萄牙",
+        "葡萄",
+        "请斯",
+        "赛想",
+        "足球",
+        "退出",
+        "退役",
+        "里执"
+      ],
+      "concepts": [],
+      "first_seen": "Sat, 28 Nov 2026 21:41:18 +0000",
+      "id": "beffd37732d9164141",
+      "person": "C罗",
+      "published": "Sat, 28 Nov 2026 14:49:00 +0000",
+      "reports": [
+        {
+          "key": "beffd37732d9164141",
+          "phase": "突发事件",
+          "published": "Sat, 28 Nov 2026 14:49:00 +0000",
+          "publisher": "m.dongqiudi.com",
+          "rumor": false,
+          "source": "懂球帝",
+          "stage": "突发事件",
+          "trusted": false,
+          "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBlWndyS0FLWGdOczhZTVJvVjNQSnMyaDdOazVyakoybjFQaGU3VlM0LWZ4RDJoT1lkT3o0a1hsMDNWVDk1eWFHeHFzLUZCZw?oc=5"
+        }
+      ],
+      "stages": []
+    },
+    {
+      "anchors": [
+        "adam",
+        "bryant",
+        "didn",
+        "friedland",
+        "funeral",
+        "kobe",
+        "pablo",
+        "torre",
+        "vanessa",
+        "want"
+      ],
+      "concepts": [],
+      "first_seen": "Sat, 28 Nov 2026 21:41:18 +0000",
+      "id": "b156f1f07396ad54cb",
+      "person": "詹姆斯",
+      "published": "Sat, 28 Nov 2026 15:54:51 +0000",
+      "reports": [
+        {
+          "key": "b156f1f07396ad54cb",
+          "phase": "争议线索",
+          "published": "Sat, 28 Nov 2026 15:54:51 +0000",
+          "publisher": "marca.com",
+          "rumor": false,
+          "source": "MARCA",
+          "stage": "争议线索",
+          "trusted": false,
+          "url": "https://news.google.com/rss/articles/CBMirgJBVV95cUxNUm14LS1SeEgwdGEzYmNwRGRYaVV1LVc3cTJ2aDBPQlRnazV3RnVjZzZvcDZLTDdJb2RGbjhPM05ITUJyai15ZUctdkNsSFJGNjNoM1BOOVhWbmt0RTd4UGQxU3ZDeUd6SThDSzJ5R2NSOGdqQUdQdF84Z25MOUVNVUVyaTM5a0Vaa0VnSFp3MEg3OXh1TzlOeEt4dE9uSDJCMEFsVWRPQ0sxeXJ4OTJDZmktTk91VV9pal9rOFdIeWZieldJb1BNeHNsQXFCRnBMYWh1TXpnTkxSX05TSFZERE5SenVKSzJmUXVIbDBackdHZTZVRmMzanBrTmlUNzl2NnpKbFpRNjhhVWxrellPeC14a2tKdjBUc2xwZ2tFZmlDWGdiZW8ySGw1Qnd5d9IBrgJBVV95cUxPTjF6cEJZVGRtWGgzYWJZMzEtMXR6OFZoaFNrUzlXOHNRbTBySjF3SGNGWWlvMkpGajhhNldIejJ6UGNxaVZNRU5xSTU4YXJ3aU44cG1DMGdab0dsSjZ2LXBoWnFVc3NPWHEzVERsbjZvTm1BLWRBZEQ3RE5Gd1ZLeU9XVGJmZnZwYXpGR1QxVU43dVgtTnlOYnpsbXl4M2JVRkdNeDJ2TTVhb2FjcElPc2w5RER0SnEzNlRTclJoMG5lTDZObTFkSUVzSUF3MjJNeVR6V3pWeTNGN0M5cnlIaG9JcUlqY2pHSmYzUFM1aDBic1BjcUxrWDlMQnF6R1BVY2ZJV21LM1ZxemR5aFgwVzlmRG9hdWJ0RWI1LUo0YUZLVGpNSDRjTEVCbGJaZw?oc=5"
+        }
+      ],
+      "stages": []
     }
   ],
   "initialized": true,
-  "last_run": "Sat, 28 Nov 2026 14:04:05 +0000",
+  "last_run": "Sat, 28 Nov 2026 21:41:18 +0000",
   "seen": [
     "03038cc5992eba28c0",
     "0a15cae305063cf406",
