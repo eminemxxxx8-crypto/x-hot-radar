@@ -2,38 +2,6 @@
   "events": [
     {
       "anchors": [
-        "bans",
-        "celebrity",
-        "drug",
-        "freed",
-        "istanbul",
-        "nine",
-        "others",
-        "probe",
-        "travel"
-      ],
-      "concepts": [],
-      "first_seen": "Thu, 26 Nov 2026 14:59:13 +0000",
-      "id": "4a91c8f746affbafc1",
-      "person": "Ceylan Kaya",
-      "published": "Thu, 26 Nov 2026 07:00:46 +0000",
-      "reports": [
-        {
-          "key": "4a91c8f746affbafc1",
-          "phase": "法律进展:被捕",
-          "published": "Thu, 26 Nov 2026 07:00:46 +0000",
-          "publisher": "turkiyetoday.com",
-          "rumor": false,
-          "source": "Türkiye Today",
-          "stage": "法律进展",
-          "trusted": false,
-          "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPWkhycUc2bzQ0VXMwQXkyemJqaUIxVVFSVmIyOXVQeGpTdC1pX201dzRIQUtsQzduR1dnSnE1OU5HQkNBbEFUNnFHUF8xclN5c280RmJKRGRIekFyYkw2Q2N1UWwtTFF5VS0ybkpCQzYxSDBDUTNYOE9mWThFd0NYLTZZYUdqYzZma2tZYXhKQ3NlVElDa1hJU0hLUVBQajk1NFl4clpzbGR6d21EVnp6endPTW5nRU11MC1xaTNnV3YyR0VIOThr?oc=5"
-        }
-      ],
-      "stages": []
-    },
-    {
-      "anchors": [
         "aicwa",
         "ban",
         "bothering",
@@ -1334,10 +1302,191 @@
         }
       ],
       "stages": []
+    },
+    {
+      "anchors": [
+        "act",
+        "bam",
+        "bhuvan",
+        "front",
+        "obscene",
+        "performing",
+        "private",
+        "university"
+      ],
+      "concepts": [],
+      "first_seen": "Sun, 29 Nov 2026 19:09:03 +0000",
+      "id": "00df12935eaea90bb0",
+      "person": "Sanjeeda Shaikh",
+      "published": "Sun, 29 Nov 2026 10:37:25 +0000",
+      "reports": [
+        {
+          "key": "00df12935eaea90bb0",
+          "phase": "争议线索",
+          "published": "Sun, 29 Nov 2026 10:37:25 +0000",
+          "publisher": "freepressjournal.in",
+          "rumor": false,
+          "source": "Free Press Journal",
+          "stage": "争议线索",
+          "trusted": false,
+          "url": "https://news.google.com/rss/articles/CBMirwJBVV95cUxOUnJoSW14LVM4RGsxRHR1VkZqdVk1Z3lQMGg5VlY0Mk9rY3FRWWF6WXNvUFlXaF9vUGhaZHpPclVXT3E1aXpySTZIdlYyY1FXWFlXQUpaai1JbTNheDZBb0VtZW0tcVU1SVZ1b3hoeWVPVEdDWEZmX0xBZ1lGakVBbDQyMDJOSmViSTc3bDAyaFUybFdWX0FNUGVzVExIWWplcGxTVmc1aWZvUXh4RzBaYXhxNjV6Z0RtaWoxZVFST3NxX1l2ZWg1bE01NThJa2daSjdNZmJXY184M2cwN3FHcWpqSVBfS1ZXNzZsSEV0aDd2UVJIdllvZmZQTE1HenhKRTNNRTA4WHZmcWJoZEdTODBmTE9MOVYwYnJ5UURYVWdIWmhDVVdvYzROdkR2MTjSAa8CQVVfeXFMTlJyaElteC1TOERrMUR0dVZGanVZNWd5UDBoOVZWNDJPa2NxUVlhellzb1BZV2hfb1BoWmR6T3JVV09xNWl6ckk2SHZWMmNRV1hZV0FKWmotSW0zYXg2QW9FbWVtLXFVNUlWdW94aHllT1RHQ1hGZl9MQWdZRmpFQWw0MjAyTkplYkk3N2wwMmhVMmxXVl9BTVBlc1RMSFlqZXBsU1ZnNWlmb1F4eEcwWmF4cTY1emdEbWlqMWVRUk9zcV9ZdmVoNWxNNTU4SWtnWko3TWZiV2NfODNnMDdxR3FqaklQX0tWVzc2bEhFdGg3dlFSSHZZb2ZmUExNR3p4SkUzTUUwOFh2ZnFiaGRHUzgwZkxPTDlWMGJyeVFEWFVnSFpoQ1VXb2M0TnZEdjE4?oc=5"
+        }
+      ],
+      "stages": []
+    },
+    {
+      "anchors": [
+        "centre",
+        "growing",
+        "iran",
+        "military",
+        "starlink"
+      ],
+      "concepts": [],
+      "first_seen": "Sun, 29 Nov 2026 19:09:03 +0000",
+      "id": "83d23126ff022f07cf",
+      "person": "马斯克",
+      "published": "Sun, 29 Nov 2026 12:40:00 +0000",
+      "reports": [
+        {
+          "key": "83d23126ff022f07cf",
+          "phase": "争议线索",
+          "published": "Sun, 29 Nov 2026 12:40:00 +0000",
+          "publisher": "tbsnews.net",
+          "rumor": false,
+          "source": "The Business Standard",
+          "stage": "争议线索",
+          "trusted": false,
+          "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQRmljTVdGSEM2b3ZJa1hLSzBFTnJkeXEzdjBZeUl6R2drZnN1RHJzTWg2bTd1UHl0M01vbTQwSWFWOEQ4enpZajZydmtFREF6WWNqTDBZY0ZqTWRoR1RwVHE2YUhVdFhMUVVINnlVdGF5UXZYbEpRbTVOZ3BONFFfay1mV3ZwZ1hLQkYzeWdxOXZXU1lZSDNzeGpnMTUteGt1T041cVJmNS1TUXRtbUt2dndmeFE?oc=5"
+        }
+      ],
+      "stages": []
+    },
+    {
+      "anchors": [
+        "boots",
+        "bringing",
+        "childhood",
+        "fair",
+        "profile",
+        "ugg",
+        "vanity"
+      ],
+      "concepts": [],
+      "first_seen": "Sun, 29 Nov 2026 19:09:03 +0000",
+      "id": "bae897d8b82f9f8370",
+      "person": "泰勒斯威夫特",
+      "published": "Sun, 29 Nov 2026 13:42:40 +0000",
+      "reports": [
+        {
+          "key": "bae897d8b82f9f8370",
+          "phase": "争议线索",
+          "published": "Sun, 29 Nov 2026 13:42:40 +0000",
+          "publisher": "fashiontimes.co.uk",
+          "rumor": false,
+          "source": "Fashion Times UK",
+          "stage": "争议线索",
+          "trusted": false,
+          "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPMEstSG1iLXkwVjAzeU1GRjhwOXpXUEtBNjVuMmxzOWpuVm81LUpyb1BLVEN5TUpjY1dzUmMxVGYxY25uVFZPc1pKOWxBbXFMWUhCUUt5OVEtTlRxLVZoV2FZMW1rV29mZlp4bUJjbnVUbkNCdDBpZU53ek5TN0Rxd05ITGxuMFlLc0VVZU5kbHYzSXREbUE?oc=5"
+        }
+      ],
+      "stages": []
+    },
+    {
+      "anchors": [
+        "仪式",
+        "决定",
+        "利雅",
+        "力的",
+        "和尤",
+        "在自",
+        "定把",
+        "尤文",
+        "己正",
+        "式留",
+        "役仪",
+        "得胜",
+        "把退",
+        "拒绝",
+        "效力",
+        "正效",
+        "沙特",
+        "特球",
+        "球队",
+        "留在",
+        "的沙",
+        "皇马",
+        "绝皇",
+        "胜利",
+        "自己",
+        "退役",
+        "队利",
+        "雅得",
+        "马和"
+      ],
+      "concepts": [],
+      "first_seen": "Sun, 29 Nov 2026 19:09:03 +0000",
+      "id": "c9494bcec86fff0507",
+      "person": "C罗",
+      "published": "Sun, 29 Nov 2026 14:32:30 +0000",
+      "reports": [
+        {
+          "key": "c9494bcec86fff0507",
+          "phase": "突发事件",
+          "published": "Sun, 29 Nov 2026 14:32:30 +0000",
+          "publisher": "k.sina.com.cn",
+          "rumor": false,
+          "source": "手机新浪网",
+          "stage": "突发事件",
+          "trusted": false,
+          "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE4tYWtqdmdSMlAxTndJLW5wQXdFOEp2RjZzSDE5ZE00MEluWXpnUTBrRTA4VW1sckdjWGFGMFlOUjBab0FCNllodlFmS0gyakM1cW9JY1AxX1ZrbDJTYmRJdzhyWUlTSjNmUG9MWmNVcm5IZlE?oc=5"
+        }
+      ],
+      "stages": []
+    },
+    {
+      "anchors": [
+        "万富",
+        "亿万",
+        "后成",
+        "家远",
+        "富翁",
+        "尼退",
+        "弗拉",
+        "役后",
+        "成亿",
+        "拉米",
+        "新闻",
+        "球新",
+        "米尼",
+        "足球",
+        "身家",
+        "远超",
+        "退役"
+      ],
+      "concepts": [],
+      "first_seen": "Sun, 29 Nov 2026 19:09:03 +0000",
+      "id": "e5a27a1d6d1788361e",
+      "person": "C罗",
+      "published": "Sun, 29 Nov 2026 14:52:00 +0000",
+      "reports": [
+        {
+          "key": "e5a27a1d6d1788361e",
+          "phase": "突发事件",
+          "published": "Sun, 29 Nov 2026 14:52:00 +0000",
+          "publisher": "m.dongqiudi.com",
+          "rumor": false,
+          "source": "懂球帝",
+          "stage": "突发事件",
+          "trusted": false,
+          "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE16MFdhY2V4aUpXNV85WG1kS1duRXNMMk1OOTlQWkdxM0JNbExGZEhqQWFsbURaTzN0ZWNNZmF0bmMzRTdxMW5OYktYWGhDZw?oc=5"
+        }
+      ],
+      "stages": []
     }
   ],
   "initialized": true,
-  "last_run": "Sun, 29 Nov 2026 11:00:08 +0000",
+  "last_run": "Sun, 29 Nov 2026 19:09:03 +0000",
   "seen": [
     "03038cc5992eba28c0",
     "0a15cae305063cf406",
