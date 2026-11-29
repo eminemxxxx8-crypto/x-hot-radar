@@ -2,115 +2,6 @@
   "events": [
     {
       "anchors": [
-        "不再",
-        "争议",
-        "其对",
-        "再隐",
-        "到尴",
-        "发争",
-        "发言",
-        "对球",
-        "尊重",
-        "尴尬",
-        "引发",
-        "感到",
-        "王的",
-        "球王",
-        "球迷",
-        "疑其",
-        "的尊",
-        "议发",
-        "质疑",
-        "费引",
-        "迷质",
-        "隐瞒"
-      ],
-      "concepts": [],
-      "first_seen": "Thu, 26 Nov 2026 04:58:26 +0000",
-      "id": "dee6d99dcb67c11a21",
-      "person": "C罗",
-      "published": "Thu, 26 Nov 2026 01:14:33 +0000",
-      "reports": [
-        {
-          "key": "dee6d99dcb67c11a21",
-          "phase": "争议线索",
-          "published": "Thu, 26 Nov 2026 01:14:33 +0000",
-          "publisher": "m.sohu.com",
-          "rumor": false,
-          "source": "Sohu",
-          "stage": "争议线索",
-          "trusted": false,
-          "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxORmg0VDdmdU5JMEtWX3c1WWdyM1NCaDd2UGdfYUZtb3lxNTRkTUZDaml0a2NyM0ZDZEZxTVd2S1lyOTFMOXR3elNzMzlOMnJsakpJdkdNcm5BS2lVNlJuR3o5RW81ZDFfQ3BUd3dMZE42RUtpM3Z6Y0htV0U1ZENZWnZrWTlNM051dEh3ZQ?oc=5"
-        },
-        {
-          "key": "1541d35dbe87ea64f9",
-          "phase": "争议线索",
-          "published": "Thu, 26 Nov 2026 04:50:28 +0000",
-          "publisher": "m.sohu.com",
-          "rumor": false,
-          "source": "Sohu",
-          "stage": "争议线索",
-          "trusted": false,
-          "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPZWY2TFVJVjBic3pNNTR6ZTd3ODIxbkJvaHdpTDdWTnN2YXpFWk1mYzFIcXp6U1hZd2hrV0lpTUR2T21uOER6QWlKU2pwdGpoRll2d1VZV3BVQnhxRnp0YUoteDZ2TmJoMXlTQjhpOHQ5Q3dMQjJwLXV2aGRzTWdjUUV3S1gwbjJ4ZWNxQg?oc=5"
-        }
-      ],
-      "stages": []
-    },
-    {
-      "anchors": [
-        "alcohol",
-        "back",
-        "blood",
-        "came",
-        "car",
-        "claiming",
-        "clea",
-        "cream",
-        "doesn",
-        "drink",
-        "dui",
-        "earlier",
-        "fair",
-        "former",
-        "hour",
-        "ice",
-        "insisted",
-        "just",
-        "later",
-        "like",
-        "orchid",
-        "shop",
-        "showed",
-        "smelled",
-        "tennessee",
-        "test",
-        "trooper",
-        "video",
-        "visited",
-        "wild"
-      ],
-      "concepts": [],
-      "first_seen": "Thu, 26 Nov 2026 04:58:26 +0000",
-      "id": "63605ee058ff0901be",
-      "person": "Stefanie Fair",
-      "published": "Thu, 26 Nov 2026 04:15:00 +0000",
-      "reports": [
-        {
-          "key": "63605ee058ff0901be",
-          "phase": "法律进展:被捕",
-          "published": "Thu, 26 Nov 2026 04:15:00 +0000",
-          "publisher": "x.com",
-          "rumor": false,
-          "source": "X",
-          "stage": "法律进展",
-          "trusted": false,
-          "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE90YTFUZVdtUGs0cXhIblJ6S04yOTk1WGNqQ0JneUxYRkxlOEx2VjVIZ3haZllPN2JLVFBJVk1NTkp6VURMR0h2d3lTckVLUENHUF9rMm9adURBYlpTNFE1eW5IUm1LZHc3VGFiMg?oc=5"
-        }
-      ],
-      "stages": []
-    },
-    {
-      "anchors": [
         "bans",
         "celebrity",
         "drug",
@@ -1171,6 +1062,17 @@
           "stage": "道歉回应",
           "trusted": false,
           "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE9QbkRFS0dBY0JaNGhtb2p3NTdTNnJGenB3cnM5bTkzS0pDRGNNRW4zb1AzckQyRENDTVlSeXlNVE9FVVBmU1l1Qg?oc=5"
+        },
+        {
+          "key": "4de459ad465061d7cd",
+          "phase": "道歉回应",
+          "published": "Sun, 29 Nov 2026 05:58:19 +0000",
+          "publisher": "m.sohu.com",
+          "rumor": false,
+          "source": "Sohu",
+          "stage": "道歉回应",
+          "trusted": false,
+          "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNRnVxYnY3ZURlRzY1SjJhMlZNS0QwSFlxdkRMVzZLREp6dVpEWmFCdENoZTk5NUNwd1NacFIzMVlDdFN3TXVjNjV1SHJtOEozdVJUOTVvSjZCMUxPZXpfejBZX1IyRHFjaDA5UjNJd3ZnUFcxbmF1QUdPaGJqbm0yQ0w0R0FCcHh4MlE3QQ?oc=5"
         }
       ],
       "stages": []
@@ -1352,10 +1254,90 @@
         }
       ],
       "stages": []
+    },
+    {
+      "anchors": [
+        "aaj",
+        "firing",
+        "incident",
+        "residence",
+        "suspect"
+      ],
+      "concepts": [],
+      "first_seen": "Sun, 29 Nov 2026 11:00:08 +0000",
+      "id": "a233c816c3db804bf2",
+      "person": "Amina Rai",
+      "published": "Sun, 29 Nov 2026 06:52:03 +0000",
+      "reports": [
+        {
+          "key": "a233c816c3db804bf2",
+          "phase": "法律进展:被捕",
+          "published": "Sun, 29 Nov 2026 06:52:03 +0000",
+          "publisher": "aaj.tv",
+          "rumor": false,
+          "source": "Aaj TV",
+          "stage": "法律进展",
+          "trusted": false,
+          "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE0xX3ZGTlJidFFERkxWZmZYSkpKY3dRaWs1NnpCMG90SUZPMzNyRFRWdlVzZVp6SVZ4anBOTVhYaVl4cDQ0RHd4NFBQNHrSAUxBVV95cUxNMV92Rk5SYnRRREZMVmZmWEpKSmN3UWlrNTZ6QjBvdElGTzMzckRUVnZVc2VaeklWeGpwTk1YWGlZeHA0NER3eDRQUDR6?oc=5"
+        }
+      ],
+      "stages": []
+    },
+    {
+      "anchors": [
+        "spacex",
+        "不可",
+        "价套",
+        "伊朗",
+        "低价",
+        "军还",
+        "可遏",
+        "名高",
+        "因此",
+        "在蹭",
+        "套餐",
+        "少有",
+        "怒不",
+        "打美",
+        "星盾",
+        "星链",
+        "曝用",
+        "朗被",
+        "树苗",
+        "此被",
+        "管因",
+        "编辑",
+        "美军",
+        "至少",
+        "被曝",
+        "被解",
+        "解雇",
+        "还在",
+        "高管"
+      ],
+      "concepts": [],
+      "first_seen": "Sun, 29 Nov 2026 11:00:08 +0000",
+      "id": "e2ef99cf61330d27fb",
+      "person": "马斯克",
+      "published": "Sun, 29 Nov 2026 09:21:52 +0000",
+      "reports": [
+        {
+          "key": "e2ef99cf61330d27fb",
+          "phase": "突发事件",
+          "published": "Sun, 29 Nov 2026 09:21:52 +0000",
+          "publisher": "sohu.com",
+          "rumor": false,
+          "source": "Sohu",
+          "stage": "突发事件",
+          "trusted": false,
+          "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQR1RRWTgxV01oaC14OFlaR01MTkpydHVvN0Y0em5MZE9XVFRmMXU2NmpDMjVaVEtkREd2cy0zd090RHJsNUZaMjNSQXpFTmRPVjdiWHYtOFZmMlFwQmtqRWQ4SzBzdDRpSXRrblhVR2JRYzh1ZGdvV2dQNV9JOUFKQ3QtUkdrUVRwT1BV?oc=5"
+        }
+      ],
+      "stages": []
     }
   ],
   "initialized": true,
-  "last_run": "Sun, 29 Nov 2026 02:39:11 +0000",
+  "last_run": "Sun, 29 Nov 2026 11:00:08 +0000",
   "seen": [
     "03038cc5992eba28c0",
     "0a15cae305063cf406",
