@@ -2,112 +2,6 @@
   "events": [
     {
       "anchors": [
-        "aicwa",
-        "ban",
-        "bothering",
-        "drama",
-        "indian",
-        "pakistani",
-        "slamming"
-      ],
-      "concepts": [],
-      "first_seen": "Thu, 26 Nov 2026 23:43:56 +0000",
-      "id": "ed04419773c4e294f3",
-      "person": "Mishi Khan",
-      "published": "Thu, 26 Nov 2026 14:52:04 +0000",
-      "reports": [
-        {
-          "key": "ed04419773c4e294f3",
-          "phase": "争议线索",
-          "published": "Thu, 26 Nov 2026 14:52:04 +0000",
-          "publisher": "indiatimes.com",
-          "rumor": false,
-          "source": "Indiatimes",
-          "stage": "争议线索",
-          "trusted": false,
-          "url": "https://news.google.com/rss/articles/CBMihgJBVV95cUxOTmZPbnJWWHNUb25XQkxZZ3E4U1F5emJ5WFhReXJZRUdQNEdOc20xMDFIR1JWV2hkVmpPQ040bWRMSUsyOXpRb1NoTjVtcHdzUmlwZXJhUk9EbDZWN3pDeVY2WVNQQTJjalVIRXNWc3VqSXA5dERuT0JvcWdUeWJXb3pXelRybTlZbklRX05DcnBiQjdwQVk5RG04cnFnVHQtYmxiRGMtZ21VSk1MRXpDdXhrS0M2ZHo5NURmSl9NY0VwWE5CeHFOb0p4MTBCMEdjMEJ6djIxOWVNMXBHZ2VHSWJFdXZkZnoxREZuanB1R3RKVTlONW5iQ2ZTdWhTLTl6a3BMXzZ30gGLAkFVX3lxTE9rV253OHNiZXZucWFNaC1iczlKYTN1eXhpNWZ4LUctOGkweDZKQzZEbkctQ29oSmxtU2FuaTJPRXR4LTQ2RkRoMFRNc19lLUtJQ1hOcldGRF9DWGZyVV9qekhiVXJ4NG84b1A3THVfM0Y0OHN3YkxwbVNqZy1OMHIxM09XOWYzeGw4MXhWMjdtZzZoR0NmeTh6aWx0SDJlbVF0VUItWDlSWHU5RWE2bnlOcTZQVS1iei1lUzc0LXNmN0xYM19ZNlUwSks5TUV1WWJCNkliUVFFT3lJX3hDUUt0Y0ZEdU1td095dlctNGI3cTNKcFR5UnI4VXAxYlZwVTI3dHdRNjdiVkx1VQ?oc=5"
-        }
-      ],
-      "stages": []
-    },
-    {
-      "anchors": [
-        "brownsville",
-        "erected",
-        "mounts",
-        "spacex",
-        "statue",
-        "themed"
-      ],
-      "concepts": [],
-      "first_seen": "Thu, 26 Nov 2026 23:43:56 +0000",
-      "id": "0e7e0242018e5afee4",
-      "person": "马斯克",
-      "published": "Thu, 26 Nov 2026 19:18:34 +0000",
-      "reports": [
-        {
-          "key": "0e7e0242018e5afee4",
-          "phase": "争议线索",
-          "published": "Thu, 26 Nov 2026 19:18:34 +0000",
-          "publisher": "glasstire.com",
-          "rumor": false,
-          "source": "Glasstire",
-          "stage": "争议线索",
-          "trusted": false,
-          "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOTDl3dzZyRU5JLXJlRlBTOG5FQkdWWFdTLUhkMkc0ZW9pREc3S0VkWEFwclBkWm4zT1hpeGVjN1NhaU9HcEdlRTJNR0JJMGxLWU9zSG03bVBrU2RQRjJrSzdEQVN6QTEtYjBCRzV4aGFWRTZtcVd6MFNlcFIyaHQ4c1luaTlQd3d1X2haanZQb1p5bDFRRnVhUFFFWUlUNXF4bmtINkNncGF6Nmh3d2c?oc=5"
-        }
-      ],
-      "stages": []
-    },
-    {
-      "anchors": [
-        "comments",
-        "defends",
-        "died",
-        "editing",
-        "exclusive",
-        "guitar",
-        "hit",
-        "piece",
-        "positive",
-        "probably",
-        "room",
-        "teacher",
-        "writer"
-      ],
-      "concepts": [],
-      "first_seen": "Thu, 26 Nov 2026 23:43:56 +0000",
-      "id": "8e1be4a2d2e1eb8994",
-      "person": "泰勒斯威夫特",
-      "published": "Thu, 26 Nov 2026 23:26:00 +0000",
-      "reports": [
-        {
-          "key": "8e1be4a2d2e1eb8994",
-          "phase": "突发事件",
-          "published": "Thu, 26 Nov 2026 23:26:00 +0000",
-          "publisher": "pagesix.com",
-          "rumor": false,
-          "source": "Page Six",
-          "stage": "突发事件",
-          "trusted": false,
-          "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxPamFTU1h1VXlQZjdSU2xKNTlXeEJ3TVlCTlh1X3M0Uk8yQjN6YlFMQkhrLVhhbnRoa2Z6ZDNWMUVubU1abTdLYmdtQ21MUU5MSWVBLWhzaFdZdU1uTUY3SWRSa0pObDVsN2Y0TXBDdnN3cGhuWTVpaUhIenRLNlpPQWlwTWF0X3ZGVjB3YVNMLXFyQXk0cWdXbDZ3TTExWmxRR0NDemZEeFBiT3AwcmR5eTJrZVFpaVExOEs0Q0ZTLW1wRm1GczFCbll6WThsQTNsTF9Hak04c1VZbHMzM2Q0dnRIbzFPUQ?oc=5"
-        },
-        {
-          "key": "f516b15d10a27a9a7d",
-          "phase": "突发事件",
-          "published": "Thu, 26 Nov 2026 23:26:44 +0000",
-          "publisher": "yahoo.com",
-          "rumor": false,
-          "source": "Yahoo",
-          "stage": "突发事件",
-          "trusted": false,
-          "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOSVdFVk1OMmo5ZXJROFdQRDRVcW5leElXVVVLLWh0c0dhVEs3aW5rNEp3Y1hXM3BiUHcxQlBjaUI0dDZRRzlGU0FNYjFJUHpjQ3ZWRlJIQ3B3TjVneXFSdVM0eW52TzhnTVRBbE9NUmJ4SlJGd1JCRWtMLVMzZFVkcF93anNmRDdMbEJXTVN3ei11bUQtdmxGa0s4ZlRwVHBZWXJkZkI0cFR6c21sVDZQU2NKcG9VazQ?oc=5"
-        }
-      ],
-      "stages": []
-    },
-    {
-      "anchors": [
         "不敌",
         "丹麦",
         "后葡",
@@ -1185,6 +1079,17 @@
           "stage": "争议线索",
           "trusted": false,
           "url": "https://news.google.com/rss/articles/CBMirgJBVV95cUxNUm14LS1SeEgwdGEzYmNwRGRYaVV1LVc3cTJ2aDBPQlRnazV3RnVjZzZvcDZLTDdJb2RGbjhPM05ITUJyai15ZUctdkNsSFJGNjNoM1BOOVhWbmt0RTd4UGQxU3ZDeUd6SThDSzJ5R2NSOGdqQUdQdF84Z25MOUVNVUVyaTM5a0Vaa0VnSFp3MEg3OXh1TzlOeEt4dE9uSDJCMEFsVWRPQ0sxeXJ4OTJDZmktTk91VV9pal9rOFdIeWZieldJb1BNeHNsQXFCRnBMYWh1TXpnTkxSX05TSFZERE5SenVKSzJmUXVIbDBackdHZTZVRmMzanBrTmlUNzl2NnpKbFpRNjhhVWxrellPeC14a2tKdjBUc2xwZ2tFZmlDWGdiZW8ySGw1Qnd5d9IBrgJBVV95cUxPTjF6cEJZVGRtWGgzYWJZMzEtMXR6OFZoaFNrUzlXOHNRbTBySjF3SGNGWWlvMkpGajhhNldIejJ6UGNxaVZNRU5xSTU4YXJ3aU44cG1DMGdab0dsSjZ2LXBoWnFVc3NPWHEzVERsbjZvTm1BLWRBZEQ3RE5Gd1ZLeU9XVGJmZnZwYXpGR1QxVU43dVgtTnlOYnpsbXl4M2JVRkdNeDJ2TTVhb2FjcElPc2w5RER0SnEzNlRTclJoMG5lTDZObTFkSUVzSUF3MjJNeVR6V3pWeTNGN0M5cnlIaG9JcUlqY2pHSmYzUFM1aDBic1BjcUxrWDlMQnF6R1BVY2ZJV21LM1ZxemR5aFgwVzlmRG9hdWJ0RWI1LUo0YUZLVGpNSDRjTEVCbGJaZw?oc=5"
+        },
+        {
+          "key": "99032c41e83d7f50a6",
+          "phase": "公开回应",
+          "published": "Mon, 30 Nov 2026 00:06:43 +0000",
+          "publisher": "twaslnews1.twaslnews.com",
+          "rumor": true,
+          "source": "شبكة تواصل الإخبارية",
+          "stage": "公开回应",
+          "trusted": false,
+          "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE05YXN3ZmY0ZmsyS3RNY0ZuTXF6dHJfdWFVX0xieWZKMDBLOUhGemJLQmVEbFA2T1Q2aGJJeGJoSGNIc0F0cFp4NVdfOFczZE1tdDNv?oc=5"
         }
       ],
       "stages": []
@@ -1483,10 +1388,205 @@
         }
       ],
       "stages": []
+    },
+    {
+      "anchors": [
+        "attack",
+        "deadly",
+        "iran",
+        "soldiers",
+        "starlink",
+        "used"
+      ],
+      "concepts": [],
+      "first_seen": "Mon, 30 Nov 2026 01:22:02 +0000",
+      "id": "f7261d57f878d889a9",
+      "person": "马斯克",
+      "published": "Sun, 29 Nov 2026 19:01:00 +0000",
+      "reports": [
+        {
+          "key": "f7261d57f878d889a9",
+          "phase": "公开回应",
+          "published": "Sun, 29 Nov 2026 19:01:00 +0000",
+          "publisher": "telegraph.co.uk",
+          "rumor": false,
+          "source": "The Telegraph",
+          "stage": "公开回应",
+          "trusted": false,
+          "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQVzZIMjBMLWE1XzRQbHA4TDdtMXB3eGM1MzBlbDBlaDlTZE1ONzIydWpuUjNTM1ZzRHp3Ujl4VV9LLTBkUzItVmNaTE9HbUQ1YWlNVDgxY0hTd0RlV082VEQwNzVJbHZLTVZMdHBwS1BHODRYUTRCOVV6TWcwdDZ0eW02NjVkYTRJWldyWjNyLUxtR3RYTnQyUDZDUUVzaXpON0tkVQ?oc=5"
+        }
+      ],
+      "stages": []
+    },
+    {
+      "anchors": [
+        "bryant",
+        "kobe",
+        "memorial",
+        "nothing",
+        "show",
+        "told",
+        "vanessa"
+      ],
+      "concepts": [],
+      "first_seen": "Mon, 30 Nov 2026 01:22:02 +0000",
+      "id": "ff18de4db2065bf284",
+      "person": "詹姆斯",
+      "published": "Sun, 29 Nov 2026 23:23:37 +0000",
+      "reports": [
+        {
+          "key": "ff18de4db2065bf284",
+          "phase": "公开回应",
+          "published": "Sun, 29 Nov 2026 23:23:37 +0000",
+          "publisher": "sportingnews.com",
+          "rumor": false,
+          "source": "www.sportingnews.com",
+          "stage": "公开回应",
+          "trusted": false,
+          "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQd0ZPaU5wc0NzQUl2dFBGWWtGckdtanA4c0xKNGlaWmFtZmRGY0pRVWNSWENKakhqVzFNckpzNlpGOFBaUlEzTXFNbE1WU19CTmp2SUIwbmJIbDNjRUIyQjRsVFNhcGlWU1lyVi1WYXJfZUMxdlJkXzdkVHFfZmRZQVpqa0JZM2ZkSVhmLXBqaEZzeTJobTlueDQtVGVwdHd3UWFVbVQwbjZzOENNeFBkeDBldlU?oc=5"
+        }
+      ],
+      "stages": []
+    },
+    {
+      "anchors": [
+        "argentina",
+        "exit",
+        "layoff",
+        "lengthy",
+        "lionel",
+        "mls",
+        "retirement"
+      ],
+      "concepts": [],
+      "first_seen": "Mon, 30 Nov 2026 01:22:02 +0000",
+      "id": "ffe3431d7c5b0a60c9",
+      "person": "梅西",
+      "published": "Sun, 29 Nov 2026 23:57:09 +0000",
+      "reports": [
+        {
+          "key": "ffe3431d7c5b0a60c9",
+          "phase": "突发事件",
+          "published": "Sun, 29 Nov 2026 23:57:09 +0000",
+          "publisher": "newsbreak.com",
+          "rumor": false,
+          "source": "NewsBreak: Local News & Alerts",
+          "stage": "突发事件",
+          "trusted": false,
+          "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOU2U2elV3VjRlX3pUQmxfVVZQSEE1dzVvbGZJRXVaSHppMHJoczBUVmNWLXlEMk1pX09IZ09MMEs5dXVQNXZEMWgtR2pDV05IejRkYmV4c0NBRHVLRWczOUpSdUprVGc1ZXZhNHJiMVE2ckZWMUtybUpTVkk3b1BqZElrdU5pUDlUcmRlRlU5NnNLY2VZYnlZOGVqTEVkSEpwT051aWJCaTdrVGNMUUNXbEw2bXZ2a1RGajNyQ08zU0ZnZkw0enlNY2JnR3VQQ21uNUE?oc=5"
+        }
+      ],
+      "stages": []
+    },
+    {
+      "anchors": [
+        "attend",
+        "bryant",
+        "celebration",
+        "gigi",
+        "kobe",
+        "life",
+        "vanessa",
+        "wanting"
+      ],
+      "concepts": [],
+      "first_seen": "Mon, 30 Nov 2026 01:22:02 +0000",
+      "id": "59a641e9508b98f683",
+      "person": "詹姆斯",
+      "published": "Mon, 30 Nov 2026 00:00:00 +0000",
+      "reports": [
+        {
+          "key": "59a641e9508b98f683",
+          "phase": "公开回应",
+          "published": "Mon, 30 Nov 2026 00:00:00 +0000",
+          "publisher": "bleacherreport.com",
+          "rumor": false,
+          "source": "Bleacher Report",
+          "stage": "公开回应",
+          "trusted": false,
+          "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPRXc5ZmE4RHhPSl9DUWFyaU5oMElEc0FKU1RiNXdhMGUyMi1na3lrQktrbDMyTDNZRmMzVkhLRjZ0dm9adXNibzFaNUhyUlVaMFNiVUhNNDBndmdPNXQ4ZnI4NmFTWjNPRF81VkRZWm1lclZQX2ZlTkpsVzRPeVJPamd2NUdrSXVxNWFOalRaMl9qNGUzTHBvUDlXYWpndk5jTjFtT2JOcEM2azRQZ216eWVxYWdwN24tdllQVHl6VVQ0MW1adVhjdW1R?oc=5"
+        }
+      ],
+      "stages": []
+    },
+    {
+      "anchors": [
+        "spacex",
+        "伊朗",
+        "使用",
+        "军发",
+        "动袭",
+        "发动",
+        "否认",
+        "媒称",
+        "对美",
+        "星链",
+        "朗使",
+        "称伊",
+        "美军",
+        "美媒",
+        "袭击",
+        "震怒"
+      ],
+      "concepts": [
+        "assault"
+      ],
+      "first_seen": "Mon, 30 Nov 2026 01:22:02 +0000",
+      "id": "0a9e50fc5e0f738937",
+      "person": "马斯克",
+      "published": "Mon, 30 Nov 2026 00:18:07 +0000",
+      "reports": [
+        {
+          "key": "0a9e50fc5e0f738937",
+          "phase": "公开回应",
+          "published": "Mon, 30 Nov 2026 00:18:07 +0000",
+          "publisher": "finance.sina.com.cn",
+          "rumor": false,
+          "source": "新浪财经",
+          "stage": "公开回应",
+          "trusted": false,
+          "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE96WkU2X2JIMks4NHRvUW9OVU9FY0NfRTlEaXZ1bE9mOTB5Y090bHZBdDdRcXdfTUgzakVKWUsxcXRCVUY1WUVyeWdqQUdnZWZjWDdCeTlQX1p3eUsxYzdnTl9ua3BKZHV5RzBVWlJ4cldWaVJuYUE?oc=5"
+        }
+      ],
+      "stages": []
+    },
+    {
+      "anchors": [
+        "争议",
+        "别战",
+        "告别",
+        "成争",
+        "战视",
+        "新浪",
+        "新闻",
+        "浪新",
+        "生成",
+        "视频",
+        "频引"
+      ],
+      "concepts": [],
+      "first_seen": "Mon, 30 Nov 2026 01:22:02 +0000",
+      "id": "52e68a1009d708fb85",
+      "person": "梅西",
+      "published": "Mon, 30 Nov 2026 00:50:00 +0000",
+      "reports": [
+        {
+          "key": "52e68a1009d708fb85",
+          "phase": "争议线索",
+          "published": "Mon, 30 Nov 2026 00:50:00 +0000",
+          "publisher": "sina.cn",
+          "rumor": false,
+          "source": "手机新浪网",
+          "stage": "争议线索",
+          "trusted": false,
+          "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE15cHRFWl81SU9SLURUS3Q3MDdoRDBLTVQ1aG1YU3gyTDV3amprNWhqZ0N1cHVNYUtiX1BDZVI2OG05WVBwUnZLY3g5LUpZQ1k1SUpZLVlqV3dsbDRiaWNYY05rOA?oc=5"
+        }
+      ],
+      "stages": []
     }
   ],
   "initialized": true,
-  "last_run": "Sun, 29 Nov 2026 19:09:03 +0000",
+  "last_run": "Mon, 30 Nov 2026 01:22:02 +0000",
   "seen": [
     "03038cc5992eba28c0",
     "0a15cae305063cf406",
