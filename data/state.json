@@ -2,397 +2,6 @@
   "events": [
     {
       "anchors": [
-        "一脚",
-        "下跪",
-        "了一",
-        "后下",
-        "国女",
-        "女歌",
-        "子被",
-        "手抬",
-        "抓后",
-        "抬腿",
-        "歌手",
-        "泰国",
-        "照着",
-        "男子",
-        "着脸",
-        "脸踹",
-        "腿照",
-        "被抓",
-        "袭胸",
-        "跪道",
-        "踹了",
-        "道歉",
-        "遭袭"
-      ],
-      "concepts": [],
-      "first_seen": "Fri, 27 Nov 2026 15:26:17 +0000",
-      "id": "94904c18237f7cd488",
-      "person": "演出时",
-      "published": "Fri, 27 Nov 2026 06:08:54 +0000",
-      "reports": [
-        {
-          "key": "94904c18237f7cd488",
-          "phase": "道歉回应",
-          "published": "Fri, 27 Nov 2026 06:08:54 +0000",
-          "publisher": "m.sohu.com",
-          "rumor": false,
-          "source": "Sohu",
-          "stage": "道歉回应",
-          "trusted": false,
-          "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQRFJtNGtJSTRxZDVCdGhvT2hTY2U0Ync3c1BhN0pEY19vbzBFQ2o3aUktVkVwZ2Vqb1JsajFKRnBEY2FPZFNnMmI2elVoMTJhdUFuNkNYb0JNQTF4a3hHSFRLeVJ2bVdhM3JkdW5tWk95Q2dDSEFjc1dIVURoT1lyYUtlLWFlWFVlRWVpZUhKWEVSOGpaR2pwT1RENFNtS09ldDNvbA?oc=5"
-        }
-      ],
-      "stages": []
-    },
-    {
-      "anchors": [
-        "best",
-        "defamation",
-        "studio",
-        "thing"
-      ],
-      "concepts": [],
-      "first_seen": "Fri, 27 Nov 2026 15:26:17 +0000",
-      "id": "c90408805d25000db4",
-      "person": "Xu Ruo Han",
-      "published": "Fri, 27 Nov 2026 06:21:49 +0000",
-      "reports": [
-        {
-          "key": "c90408805d25000db4",
-          "phase": "公开回应",
-          "published": "Fri, 27 Nov 2026 06:21:49 +0000",
-          "publisher": "news.mydramalist.com",
-          "rumor": false,
-          "source": "MyDramaList News",
-          "stage": "公开回应",
-          "trusted": false,
-          "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNcVdXSjRXOWV3endsTDhweUNpYU1NdG5DOXZhR0MzRlNwOE1lNHNRTGdwSlZpTU4zRXJGczNQWWY4cXE2ZjV1YmlBbUs0YXhZLUpXWXZGN01FN3NVdlR1NjlZcG4yd05hb1lwdjREYkFqRlBZZUgyR3c5cUQzYW0tRVFyaFJhNjhTaE14dzYtYXhJTzBHTXZGWGMxbWhHYmVhVkJ4bjhlY1ZZY2VBQXZBaWx3?oc=5"
-        }
-      ],
-      "stages": []
-    },
-    {
-      "anchors": [
-        "comments",
-        "criticism",
-        "disabling",
-        "discarded",
-        "draws",
-        "fan",
-        "found",
-        "further",
-        "korean",
-        "letters",
-        "musical",
-        "yeon"
-      ],
-      "concepts": [],
-      "first_seen": "Fri, 27 Nov 2026 15:26:17 +0000",
-      "id": "15cf2833de0620fa67",
-      "person": "Lee Dong",
-      "published": "Fri, 27 Nov 2026 10:03:31 +0000",
-      "reports": [
-        {
-          "key": "15cf2833de0620fa67",
-          "phase": "道歉回应",
-          "published": "Fri, 27 Nov 2026 10:03:31 +0000",
-          "publisher": "kagit.kr",
-          "rumor": false,
-          "source": "Kagit",
-          "stage": "道歉回应",
-          "trusted": false,
-          "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBUY1hwc1M5dzFMMkFSYWNKVzdWcG1qQnZ1TVE5UU9kZUgyUDNfa2g5Yl9MNi0tc1RiUldqdThZX0I2Rk9SQ1ItSEJ4LXpPZS1fNEhGcFAwTDJ1RFZIbEx2a3plckI?oc=5"
-        },
-        {
-          "key": "a17b2fd9e5a0b47084",
-          "phase": "争议线索",
-          "published": "Fri, 27 Nov 2026 12:15:12 +0000",
-          "publisher": "indiatimes.com",
-          "rumor": true,
-          "source": "Indiatimes",
-          "stage": "争议线索",
-          "trusted": false,
-          "url": "https://news.google.com/rss/articles/CBMigwJBVV95cUxQbFp4ZFhxZEVsT3FNa181RlRQeWhETUphQ1B2aHNCeTdhcjJuZVNfLTZ5enpXaTNNd1kxN2liWk9GdlBlRHZxamF3X2hrWVlLVEhabmpPZFVCY1A3Vm5vRHBVQndyLUhQNmIxemhkZ1djTW8zZERPT2gyazlGaC1FZEVfNFo0TE1vbm84S2hFaDFCQncyNHYyTjZfX0JncHJtdDZ4clczUEpUV0ZoT3dyd0hGMkYyOVV0NkNOMk4xUHBkTDVldWJIUlpZTnZrbFBaaWtiOFVZeHU0T2ptWmRRblBaeThnNWhnLXpJRXpMc19WT1kzd0wzTW10YjJZU2xBSUhn0gGDAkFVX3lxTFBsWnhkWHFkRWxPcU1rXzVGVFB5aERNSmFDUHZoc0J5N2FyMm5lU18tNnl6eldpM013WTE3aWJaT0Z2UGVEdnFqYXdfaGtZWUtUSFpuak9kVUJjUDdWbm9EcFVCd3ItSFA2YjF6aGRnV2NNbzNkRE9PaDJrOUZoLUVkRV80WjRMTW9ubzhLaEVoMUJCdzI0djJONl9fQmdwcm10NnhyVzNQSlRXRmhPd3J3SEYyRjI5VXQ2Q04yTjFQcGRMNWV1YkhSWllOdmtsUFppa2I4VVl4dTRPam1aZFFuUFp5OGc1aGcteklFekxzX1ZPWTN3TDNNbXRiMllTbEFJSGc?oc=5"
-        }
-      ],
-      "stages": []
-    },
-    {
-      "anchors": [
-        "业生",
-        "伤病",
-        "使我",
-        "前退",
-        "在伤",
-        "巴斯",
-        "役前",
-        "我提",
-        "我的",
-        "提前",
-        "斯滕",
-        "涯与",
-        "生涯",
-        "病迫",
-        "的职",
-        "相近",
-        "职业",
-        "范巴",
-        "迫使",
-        "退役"
-      ],
-      "concepts": [],
-      "first_seen": "Fri, 27 Nov 2026 15:26:17 +0000",
-      "id": "9cc8dfd5d9e866f7d9",
-      "person": "C罗",
-      "published": "Fri, 27 Nov 2026 10:37:00 +0000",
-      "reports": [
-        {
-          "key": "9cc8dfd5d9e866f7d9",
-          "phase": "突发事件",
-          "published": "Fri, 27 Nov 2026 10:37:00 +0000",
-          "publisher": "m.dongqiudi.com",
-          "rumor": false,
-          "source": "懂球帝",
-          "stage": "突发事件",
-          "trusted": false,
-          "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9YdnV0RUkzaFBSRGpmY2I0TTZVN3FkLVpZamNSUy1PWHJRS3Z6cURkSFM2VnVydTZRRjBROUtldWJoTEZqbE9ja0VQU3p1cEs3Yl9raVNibw?oc=5"
-        }
-      ],
-      "stages": []
-    },
-    {
-      "anchors": [
-        "亲去",
-        "去世",
-        "父亲",
-        "的父"
-      ],
-      "concepts": [],
-      "first_seen": "Fri, 27 Nov 2026 15:26:17 +0000",
-      "id": "5cc711af5c734f339a",
-      "person": "C罗",
-      "published": "Fri, 27 Nov 2026 10:55:00 +0000",
-      "reports": [
-        {
-          "key": "5cc711af5c734f339a",
-          "phase": "突发事件",
-          "published": "Fri, 27 Nov 2026 10:55:00 +0000",
-          "publisher": "m.dongqiudi.com",
-          "rumor": false,
-          "source": "懂球帝",
-          "stage": "突发事件",
-          "trusted": false,
-          "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9XZVlpeWY0bkNEaDJkOG9wLUVkSTVFNnYtS0h1UWV4ekNMRU9oN3dRTjh0TFpDVTRJUVF0ZVFndmhrQXhKZXlIMVg5azdjSlpOUHp1M1d4WQ?oc=5"
-        }
-      ],
-      "stages": []
-    },
-    {
-      "anchors": [
-        "calling",
-        "despite",
-        "griffin",
-        "kathy",
-        "mediocre",
-        "stands"
-      ],
-      "concepts": [],
-      "first_seen": "Fri, 27 Nov 2026 15:26:17 +0000",
-      "id": "05be4290c7deee543d",
-      "person": "泰勒斯威夫特",
-      "published": "Fri, 27 Nov 2026 12:03:35 +0000",
-      "reports": [
-        {
-          "key": "05be4290c7deee543d",
-          "phase": "争议线索",
-          "published": "Fri, 27 Nov 2026 12:03:35 +0000",
-          "publisher": "tribune.com.pk",
-          "rumor": false,
-          "source": "The Express Tribune",
-          "stage": "争议线索",
-          "trusted": false,
-          "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOaC1SWVpBY0ZreEZvMmEyOUsyZ01QOTI3c1JJaXUxUlA2RjVpelB5UlYyNTMxZ1pLTkRueTZubXVWWTVEVnUzZU5FOGlMRk5MSThGVW1UUGE0WmVxcDExTjlwTnRVb2QxMElzc0tQVlByMjZSemhpVC1pM00xMzJKdDFwLW1pVkxDNWpJTmtnelpGOE5ER3Yzb2VTZkRkZmttazEtVU9VS2dXM3ZHWFJFdFNKbkFYNl9PTVQ0MjNyWHVrM2_SAcsBQVVfeXFMTkpDZkN4aEtITHFFOUlkLXBjdGczX0pqdTdBWlFTN2dCRzlOSlVIeWcxSW44WEN5ZXRfejNwQkxqNGVtanlCUEktc1JuVEdubzBGT1hPc1lkbWY2WGdFZ2VVMW5KZWFEcFVoVTdacGZEcEoxQlNmb1F1Wm5JUWFvcjBnTTVFbHNBdFduX1RpY3RmeDg3MnJ3dmZrZUkyWEhia2dmSGZGZnFNV2xqdEpsQWRQWGlUbWdHa0pVTHpmQjdXUjFXVjdfYWg5bXc?oc=5"
-        }
-      ],
-      "stages": []
-    },
-    {
-      "anchors": [
-        "brazil",
-        "flight",
-        "mid",
-        "pitch",
-        "police",
-        "sessi",
-        "storm",
-        "top",
-        "training",
-        "video",
-        "watch"
-      ],
-      "concepts": [],
-      "first_seen": "Fri, 27 Nov 2026 15:26:17 +0000",
-      "id": "0a89b91e319df9e449",
-      "person": "David Correa",
-      "published": "Fri, 27 Nov 2026 12:37:00 +0000",
-      "reports": [
-        {
-          "key": "0a89b91e319df9e449",
-          "phase": "法律进展:被捕",
-          "published": "Fri, 27 Nov 2026 12:37:00 +0000",
-          "publisher": "timesofindia.indiatimes.com",
-          "rumor": false,
-          "source": "The Times of India",
-          "stage": "法律进展",
-          "trusted": false,
-          "url": "https://news.google.com/rss/articles/CBMizwJBVV95cUxPN2x6RUU2N1RidVVvbld1RlJQR3VTVVA1RWJkWVl5QzFHbDhOa3ZwVk0xdFJiWTZxcjYzaFMzRFBlRk5VSkRSRjBvRnVUV3Ewd2hOREVCN0VfbEY4aXpseVV3NTFwOEJwWXEzbTFDWUp4OElZbThrNl9VX2s0Mi00ODVsUjh6andteVg2QkNqRnpFUUl2M0haYktVLXJLLWpVZXp5RXlxWHgwc2NjVXp4TUNHQ1VId2ViR3RiUEgtT2VaS2h4MU9pQjJSUWlFNWFXV0FBSWI4RTMtczNNTm55RXhCU2pVd1lRNmJ3VlpEVlJwSTA3VngxWGNGalgtc0lwN1VOejZsenJEUzJIRUJmRnhNMmhiVHVVTlZyUHc0UlQ1eFNnSG8yeF9PZDBsWDFlODd0a2FTY0RlSW5RejctQVowclFnTnljQ0lueWRmVdIB1AJBVV95cUxNNUVhV3RNN09sa3FUeHJJWG5fT085ejFWU2JPUC1kX3EySkZVanZrWWJ5MncxZDVwTzUzUFNZM2NybnZSQ1Z1bUZFLWtTdVRqbnlXRkpncVhuczktck9IM1NhcDh5SGNNX0tPZmNEQWlQVEhMVDVxRmdpS3NFMlFpNDBOZ2Y1Smt3VEhhZ1dJRGxjWlBKV3pHSzBxSnZEX1YwdkYycDhKdk1pZW5hZ1dxMEc2aV9oa0RZUERZNktqa3ppMWZfNTJINnB5akNMay03bC11R1BfbUc2SnhELUxtcGxsM1Y3Y3pCMVFwLTdybmctSGt6TERoN2Q0bVM0SmZYa04wUDR3SHNNMngxQkZXejJ3SUpBSEcwbmVrSG9iaUtBTl96N3A2QkdrXzg1VHZoUzdCbjVic2lhOU81YjBKZC1yZUpuY3E1YnI5c3Z6c3MxX0Nz?oc=5"
-        }
-      ],
-      "stages": []
-    },
-    {
-      "anchors": [
-        "admitted",
-        "anyone",
-        "beat",
-        "behind",
-        "company",
-        "conceded",
-        "defeat",
-        "employees",
-        "fired",
-        "gpu",
-        "lagging",
-        "model",
-        "publicly",
-        "race",
-        "resources",
-        "rivals",
-        "them",
-        "warned",
-        "wastes",
-        "who"
-      ],
-      "concepts": [],
-      "first_seen": "Fri, 27 Nov 2026 15:26:17 +0000",
-      "id": "723473650068c88615",
-      "person": "马斯克",
-      "published": "Fri, 27 Nov 2026 12:51:27 +0000",
-      "reports": [
-        {
-          "key": "723473650068c88615",
-          "phase": "突发事件",
-          "published": "Fri, 27 Nov 2026 12:51:27 +0000",
-          "publisher": "eu.36kr.com",
-          "rumor": false,
-          "source": "36Kr",
-          "stage": "突发事件",
-          "trusted": false,
-          "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE14WTJXNVdQUlpQaDBmZmplOWE4VHAwSVFXaEM0UWVpMDBEa191cEdIdGFGT3RZalhkMHd3Z2JKLWp6X0tqZ0ZYUnhxcDhjUkVVY2Rv?oc=5"
-        }
-      ],
-      "stages": []
-    },
-    {
-      "anchors": [
-        "argentina",
-        "first",
-        "international",
-        "lionel",
-        "match",
-        "play",
-        "retirement",
-        "since"
-      ],
-      "concepts": [],
-      "first_seen": "Fri, 27 Nov 2026 15:26:17 +0000",
-      "id": "5f5b4165cde1eeb709",
-      "person": "梅西",
-      "published": "Fri, 27 Nov 2026 12:55:00 +0000",
-      "reports": [
-        {
-          "key": "5f5b4165cde1eeb709",
-          "phase": "突发事件",
-          "published": "Fri, 27 Nov 2026 12:55:00 +0000",
-          "publisher": "independent.co.uk",
-          "rumor": false,
-          "source": "The Independent",
-          "stage": "突发事件",
-          "trusted": false,
-          "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPV1V6R0tlQ0U4MWlxbHRBUzBOMzFZYmlOSjgtUHB6WDZUbENRaGFJdmxFZE1VS3dDNDlRRUlWdG9aT1BZdFJ4YlRCVnRwYzhoQkhJenp5NkxmYXVaRDAyZXNFbTZaRFV2bTFMU0ZVWVpxTTN1NDdTSmVlV3J3ay1tZU1XaUw1NnU4UnUtOUVibVMzUkNnMW4yU2I5R0lBaGFuNGR5R1ZQMFBZUQ?oc=5"
-        }
-      ],
-      "stages": []
-    },
-    {
-      "anchors": [
-        "between",
-        "carpool",
-        "corden",
-        "happened",
-        "host",
-        "james",
-        "karaoke",
-        "late",
-        "missing",
-        "night",
-        "show",
-        "unfollow",
-        "videos",
-        "what"
-      ],
-      "concepts": [],
-      "first_seen": "Fri, 27 Nov 2026 15:26:17 +0000",
-      "id": "67148dd4e4b2f47bc1",
-      "person": "阿黛尔",
-      "published": "Fri, 27 Nov 2026 13:24:28 +0000",
-      "reports": [
-        {
-          "key": "67148dd4e4b2f47bc1",
-          "phase": "争议线索",
-          "published": "Fri, 27 Nov 2026 13:24:28 +0000",
-          "publisher": "indiatimes.com",
-          "rumor": false,
-          "source": "Indiatimes",
-          "stage": "争议线索",
-          "trusted": false,
-          "url": "https://news.google.com/rss/articles/CBMinAJBVV95cUxPRXpxV3E4RWQ0SWhkNVlOWVZINFRUVkVvNW55b0JGbUNFWGk3X0JualpwMU03akNNSmM1eEJDVWFEaFhENE92TDRnbVVDLUY0WGo4cnZKMDk3c1U5T19vZ0tBZTFkZ0xNbzVIcTJTUEpfdHRvSVdJV3loSWw0bVNyWDdoY1JjOFd6TFVmQjJhdXVXVGY3SEJ3WUJPVm5tREwyczBVT2RoT3poRHhKMHlwTy1rVzQtX3dob01iRHoyTmlVUVdsWm9pSUJHdjNhQTdBWlI3bnAxdmVmbkUtZGt1OTlZMGtYMGc0YmhNVVJDdkFNYkx6Mm1hamRKcWJqbTlXOTdSakZ1Vzl5UnNxTDZpRl9BeUtlQVNLZlN3RNIBogJBVV95cUxPaDMzZllUNVRpbG9XaGUydkI2SkJfbkMxSzFtS2xNa0NJVU5RamNKb0RGY1VQdUtFaXVTOS10VlZySHhsN1NYUE9jMUhpQXNLblkyX2JIZDlINlNEVlpTY3BGTldxTTVPcU8zaEtScVF3OU9fcUFhU0Vqa2d2UTF4R21aaTROMXNmQmVwYnVTdW5EVmNCTEUtVXJVX3NZanQ3YW9XdWVXTlo5cnkzNDF4eWE3UlhzNGVFVlgxNWxYaEVWRUNWYjR6MUxJakVKcTN4eU1EYXItcTh5d2EyMWctNTk5NUs0QVl3YWwtVGRlR3M3X3RrQUhiWWNWUkdTV20tNHc4Mm5jRmtSaVRjVDBPZ0tfOU5SeU5zaGNVY1JLeTlYUQ?oc=5"
-        }
-      ],
-      "stages": []
-    },
-    {
-      "anchors": [
-        "haryanvi",
-        "impersonating",
-        "man",
-        "police",
-        "shamli"
-      ],
-      "concepts": [],
-      "first_seen": "Fri, 27 Nov 2026 15:26:17 +0000",
-      "id": "57d27b0af5981e8371",
-      "person": "Murder Accused Online",
-      "published": "Fri, 27 Nov 2026 14:34:16 +0000",
-      "reports": [
-        {
-          "key": "57d27b0af5981e8371",
-          "phase": "法律进展:被捕",
-          "published": "Fri, 27 Nov 2026 14:34:16 +0000",
-          "publisher": "rediff.com",
-          "rumor": false,
-          "source": "Rediff.com",
-          "stage": "法律进展",
-          "trusted": false,
-          "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQM3gxVVd2YnJCanlFMHVmaWtyZ0s3eTFmOGt5azRaSjFaRlFyTXNwLUhLVTlWYXFqRVA0c2VtNkZiT1VfdGhQWkRzM0VycHRMcE95TklHTlg0VHVPZ2dYX1NUVkE3dnZFc2NuaXkwRllKSExEOTVYMmdBbXB2Y3Z5UXNjazZON2ppMkFxRXptNm1oeTRoeTRic3VVem5ldE5aRnBjTmRfNNIBqgFBVV95cUxONWJUQUFVWXFhZ0NKLTNYMm1JMHFRODJaYVU3U3lFNDVaWWJvUXRucWtzVzVMMUZVYml0QWwySGdhbmk3X25KN2J4TmgzX2JMYlEtZEFQRDdfSFJsWHhmX0ZLQVVlVllLNEpWTXNhd3VfMGJRV292d1phRWlTcG5vcXV2c21uVlZRaUh4RDBlRXFzd1cxR2NqaWhpQTVWYzhtcGdMVXlIS1RoUQ?oc=5"
-        }
-      ],
-      "stages": []
-    },
-    {
-      "anchors": [
         "些营",
         "他退",
         "再颁",
@@ -980,6 +589,17 @@
           "stage": "公开回应",
           "trusted": false,
           "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE05YXN3ZmY0ZmsyS3RNY0ZuTXF6dHJfdWFVX0xieWZKMDBLOUhGemJLQmVEbFA2T1Q2aGJJeGJoSGNIc0F0cFp4NVdfOFczZE1tdDNv?oc=5"
+        },
+        {
+          "key": "6db01248ac6a38ba1e",
+          "phase": "突发事件",
+          "published": "Mon, 30 Nov 2026 16:14:04 +0000",
+          "publisher": "ew.com",
+          "rumor": false,
+          "source": "Entertainment Weekly",
+          "stage": "突发事件",
+          "trusted": false,
+          "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE51NzVYZ25CdHZFd1dBSjBZTzY2Y3Z4bUNmdUNwNUFFQ21heHdkNkc5NUlwaTVUd2lpaGVuQTNfRUw0b1YwU0Juc0hmcmI2UkZfcE5hSDE3WjNYTHJpU05KQnhsZnpvOEF0eExIb1NzdmNpdw?oc=5"
         }
       ],
       "stages": []
@@ -1304,6 +924,17 @@
           "stage": "公开回应",
           "trusted": false,
           "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQVzZIMjBMLWE1XzRQbHA4TDdtMXB3eGM1MzBlbDBlaDlTZE1ONzIydWpuUjNTM1ZzRHp3Ujl4VV9LLTBkUzItVmNaTE9HbUQ1YWlNVDgxY0hTd0RlV082VEQwNzVJbHZLTVZMdHBwS1BHODRYUTRCOVV6TWcwdDZ0eW02NjVkYTRJWldyWjNyLUxtR3RYTnQyUDZDUUVzaXpON0tkVQ?oc=5"
+        },
+        {
+          "key": "584d8db5f1d47b5b66",
+          "phase": "公开回应",
+          "published": "Mon, 30 Nov 2026 18:48:00 +0000",
+          "publisher": "fortune.com",
+          "rumor": false,
+          "source": "Fortune",
+          "stage": "公开回应",
+          "trusted": false,
+          "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNUHU5WjJJMHREd0pxSHN1QmJvUzRET1ZNeHhQZ2pwbFA5N18xZS1xTGgtdEh2aTBBRFotdTcwaElNRC1fdzJhTEU5c2FSMC1XekZUSUFCaldSR3Utb3JMVEwxbnhpOVpaSjBvVUJHWW83SDF3dzVZQ3VZTDJJek5qOWtYdEs4M0YwNkwzRHVPX04?oc=5"
         }
       ],
       "stages": []
@@ -1798,10 +1429,211 @@
         }
       ],
       "stages": []
+    },
+    {
+      "anchors": [
+        "asks",
+        "circuit",
+        "fraud",
+        "throw",
+        "twitter",
+        "verdict"
+      ],
+      "concepts": [],
+      "first_seen": "Mon, 30 Nov 2026 23:19:05 +0000",
+      "id": "b9c96771a82bf80f64",
+      "person": "马斯克",
+      "published": "Mon, 30 Nov 2026 14:18:02 +0000",
+      "reports": [
+        {
+          "key": "b9c96771a82bf80f64",
+          "phase": "法律进展:判决",
+          "published": "Mon, 30 Nov 2026 14:18:02 +0000",
+          "publisher": "masslawyersweekly.com",
+          "rumor": false,
+          "source": "Massachusetts Lawyers Weekly",
+          "stage": "法律进展",
+          "trusted": false,
+          "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOenRNNUNkSVNpQnc2VkxEZzAyUXBNZll2SXdubHNZTkw1b3d0VEhvZTF4dXNlc1k1Mnp2ekF4bmwxNTdXMnpRWjltcE5DS3FkUDNOS0o5MjBnckhMLWZzWVdDZWZrTEVDd1NybVNONUZHSkg5UWhIZHB1NVY5Ylg5dUFpaHdGUWo5cDNOalhYZzM4bnJiZEJDdmJYYTlJMWhpRWVhU05n?oc=5"
+        }
+      ],
+      "stages": []
+    },
+    {
+      "anchors": [
+        "spacex",
+        "临国",
+        "伊朗",
+        "会调",
+        "使用",
+        "军队",
+        "压力",
+        "反向",
+        "向使",
+        "否认",
+        "国会",
+        "并面",
+        "指遭",
+        "星链",
+        "朗军",
+        "查压",
+        "被指",
+        "认并",
+        "调查",
+        "遭伊",
+        "队反",
+        "面临"
+      ],
+      "concepts": [],
+      "first_seen": "Mon, 30 Nov 2026 23:19:05 +0000",
+      "id": "573ddf5462f0f4383d",
+      "person": "马斯克",
+      "published": "Mon, 30 Nov 2026 14:26:05 +0000",
+      "reports": [
+        {
+          "key": "573ddf5462f0f4383d",
+          "phase": "公开回应",
+          "published": "Mon, 30 Nov 2026 14:26:05 +0000",
+          "publisher": "original.ifeng.com",
+          "rumor": true,
+          "source": "凤凰网",
+          "stage": "公开回应",
+          "trusted": false,
+          "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE45VXJHeWl0VUM3MndOVFpoVmVJMGJaVlp4RC0zRmo0aXBXd1l2ZHd1XzBfQWlnNVhCV2pIY0lsbGxTSTlOMTRvYi1hRmkzV1AxUEE?oc=5"
+        }
+      ],
+      "stages": []
+    },
+    {
+      "anchors": [
+        "elimination",
+        "inter",
+        "lionel",
+        "miami",
+        "mls",
+        "next",
+        "plans",
+        "playoff",
+        "possible",
+        "retirement",
+        "what"
+      ],
+      "concepts": [],
+      "first_seen": "Mon, 30 Nov 2026 23:19:05 +0000",
+      "id": "d02e2a8d47c9f1a66c",
+      "person": "梅西",
+      "published": "Mon, 30 Nov 2026 15:53:09 +0000",
+      "reports": [
+        {
+          "key": "d02e2a8d47c9f1a66c",
+          "phase": "突发事件",
+          "published": "Mon, 30 Nov 2026 15:53:09 +0000",
+          "publisher": "sportingnews.com",
+          "rumor": false,
+          "source": "Sporting News",
+          "stage": "突发事件",
+          "trusted": false,
+          "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQcU9OVklDc2xxQjBXTER1dlo3WkMydlppbnlSRHlFMWNpOUYzTjJEX0Zqc09fUEFCZmozTUdKbnl5UTNNZjZDTzhVaHp2eFB3NGoyOUY4ZUYzbXdSV2lsTzZ4Nm9LM0U4cXlOMnY1YVlyaUJCRndycEtITFIxMVhEWFhIdDNzU1ZOUWpWdmZJTWFGYUxZTTA4ZGRfUHBlZFpKN0JKSmxqYWh5VGZYQURfOW5DZjNGUW4xdEl0YU5PZm9faVkwVVJnWDY1cnFJOXdY?oc=5"
+        }
+      ],
+      "stages": []
+    },
+    {
+      "anchors": [
+        "cheating",
+        "currency",
+        "director",
+        "fake",
+        "film",
+        "lakh",
+        "phony"
+      ],
+      "concepts": [],
+      "first_seen": "Mon, 30 Nov 2026 23:19:05 +0000",
+      "id": "583ccb47939afc18f6",
+      "person": "With Rs",
+      "published": "Mon, 30 Nov 2026 16:06:30 +0000",
+      "reports": [
+        {
+          "key": "583ccb47939afc18f6",
+          "phase": "法律进展:被捕",
+          "published": "Mon, 30 Nov 2026 16:06:30 +0000",
+          "publisher": "rediff.com",
+          "rumor": false,
+          "source": "Rediff.com",
+          "stage": "法律进展",
+          "trusted": false,
+          "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNZ0dMUHVoT18zR1ZzLTVZU1pPbFFEc2RwWkxtOW5WeldoZjVzSFNMaHZHMzA2ZW5XcXZZMmxUakwyOE1WeXVsekJ2TlFyeVJ6bjR3QzJueG9xWG9BVE1oSEZaMkh2RnNTencwZjAyNWJhT2lsYlNNTzNOakdNdVgtX2pNMlJ6U2VJeTRvZm9DWHkzSGFXN1Zjck53eXZ2X3hBdG5SUUpsbU9GSGs1Ml90NXJR0gG0AUFVX3lxTE5NZkw1aVdKOXpMTlMtaUNuWFlvZlNES2lIUUdiR0pabGNoa2kxT08ybjhycklwTjNzVl8xWFVDbjVIS0JvbEJpQk16ajBtT1duRlBtXzlPdGJ6WG51bW83Yl84bEpiOWNQVGRJNG5oWjU2VDBLZVJSSDRDUzhTV3pJdExFODAtc2tKTm1SbkYxRXZBNjV5SkZ1MDN0X2h5dnI1YWQzMFQ4ZnVmSFJtcDhQSlJXaA?oc=5"
+        }
+      ],
+      "stages": []
+    },
+    {
+      "anchors": [
+        "alaves",
+        "caught",
+        "clash",
+        "heated",
+        "hospital",
+        "kylian",
+        "loss"
+      ],
+      "concepts": [],
+      "first_seen": "Mon, 30 Nov 2026 23:19:05 +0000",
+      "id": "7ec89e43905fbe516b",
+      "person": "姆巴佩",
+      "published": "Mon, 30 Nov 2026 17:30:00 +0000",
+      "reports": [
+        {
+          "key": "7ec89e43905fbe516b",
+          "phase": "争议线索",
+          "published": "Mon, 30 Nov 2026 17:30:00 +0000",
+          "publisher": "si.com",
+          "rumor": false,
+          "source": "Sports Illustrated",
+          "stage": "争议线索",
+          "trusted": false,
+          "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPTldpQTl5REtNTTc0enI1cl9zekk3ZmdPNHVpcjVsVElPdXdua1lSX0dDVXY5bjFYY05XMEtPMGhCS20ycWlxVkxubm5PdmRKdFJoeHF1cE1EMC1rYXlKZGtqOUxQRzZ4cGVCV1pqcC16allrMWJRelRIY3gzSl9TOE9ISEE?oc=5"
+        }
+      ],
+      "stages": []
+    },
+    {
+      "anchors": [
+        "abrupt",
+        "arm",
+        "billionaire",
+        "mogul",
+        "revealing",
+        "shivon",
+        "split",
+        "tech",
+        "weeks",
+        "zilis"
+      ],
+      "concepts": [],
+      "first_seen": "Mon, 30 Nov 2026 23:19:05 +0000",
+      "id": "a299d51275a9f00ea2",
+      "person": "马斯克",
+      "published": "Mon, 30 Nov 2026 18:54:08 +0000",
+      "reports": [
+        {
+          "key": "a299d51275a9f00ea2",
+          "phase": "突发事件",
+          "published": "Mon, 30 Nov 2026 18:54:08 +0000",
+          "publisher": "People",
+          "rumor": false,
+          "source": "People.com",
+          "stage": "突发事件",
+          "trusted": true,
+          "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNMWk4ZGk2aE4xVFFxLUtTYkhNY1JhMWxteWZRYzBGZTFiM3VuQXl3LUwzaWtCMldJakFld2lEZW9ldDNGbVZXbEEyMUdYLXVlTGI5MXpORFRSdUFZX0ZERG5HRkFESXN2VGdxTVR3c2I4UEFmNGo5ZjZ5azZoZ1Ewb2drbGxWQXRrdWtMU1hmSjIwVFJ1bEtFbUNBUXI?oc=5"
+        }
+      ],
+      "stages": []
     }
   ],
   "initialized": true,
-  "last_run": "Mon, 30 Nov 2026 10:01:41 +0000",
+  "last_run": "Mon, 30 Nov 2026 23:19:05 +0000",
   "seen": [
     "03038cc5992eba28c0",
     "0a15cae305063cf406",
