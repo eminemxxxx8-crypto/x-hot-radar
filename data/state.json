@@ -2,303 +2,6 @@
   "events": [
     {
       "anchors": [
-        "不住",
-        "不起",
-        "伸手",
-        "发声",
-        "国女",
-        "地道",
-        "女歌",
-        "子伸",
-        "对不",
-        "对方",
-        "忍不",
-        "手发",
-        "手触",
-        "方跪",
-        "时被",
-        "歉时",
-        "歌手",
-        "泰国",
-        "男子",
-        "的忍",
-        "真的",
-        "碰胸",
-        "胸部",
-        "被踢",
-        "触碰",
-        "跪地",
-        "踢面",
-        "道歉",
-        "遭男",
-        "面部"
-      ],
-      "concepts": [],
-      "first_seen": "Sat, 28 Nov 2026 14:04:05 +0000",
-      "id": "6c7b7ad64629c45a61",
-      "person": "演唱会上",
-      "published": "Sat, 28 Nov 2026 08:34:27 +0000",
-      "reports": [
-        {
-          "key": "6c7b7ad64629c45a61",
-          "phase": "道歉回应",
-          "published": "Sat, 28 Nov 2026 08:34:27 +0000",
-          "publisher": "thepaper.cn",
-          "rumor": false,
-          "source": "ThePaper.cn",
-          "stage": "道歉回应",
-          "trusted": false,
-          "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9DTVhqQnZyMEpaTkgzNkUxWWdSd1pnOGZobHl0SGpJbDVfX1JtZmJ0cUU4MVQyRUU3UEd2Uklib05FN1otbFozVXctWWdHRXotRGlaMFprT1E5Zm5SaDc2Ug?oc=5"
-        },
-        {
-          "key": "021344ac744d253b13",
-          "phase": "道歉回应",
-          "published": "Sat, 28 Nov 2026 15:59:00 +0000",
-          "publisher": "i.ifeng.com",
-          "rumor": false,
-          "source": "凤凰网",
-          "stage": "道歉回应",
-          "trusted": false,
-          "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE9QbkRFS0dBY0JaNGhtb2p3NTdTNnJGenB3cnM5bTkzS0pDRGNNRW4zb1AzckQyRENDTVlSeXlNVE9FVVBmU1l1Qg?oc=5"
-        },
-        {
-          "key": "4de459ad465061d7cd",
-          "phase": "道歉回应",
-          "published": "Sun, 29 Nov 2026 05:58:19 +0000",
-          "publisher": "m.sohu.com",
-          "rumor": false,
-          "source": "Sohu",
-          "stage": "道歉回应",
-          "trusted": false,
-          "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNRnVxYnY3ZURlRzY1SjJhMlZNS0QwSFlxdkRMVzZLREp6dVpEWmFCdENoZTk5NUNwd1NacFIzMVlDdFN3TXVjNjV1SHJtOEozdVJUOTVvSjZCMUxPZXpfejBZX1IyRHFjaDA5UjNJd3ZnUFcxbmF1QUdPaGJqbm0yQ0w0R0FCcHh4MlE3QQ?oc=5"
-        },
-        {
-          "key": "24dc11bbe631703b9e",
-          "phase": "道歉回应",
-          "published": "Mon, 30 Nov 2026 04:25:37 +0000",
-          "publisher": "finance.sina.cn",
-          "rumor": false,
-          "source": "新浪财经_金融信息服务商",
-          "stage": "道歉回应",
-          "trusted": false,
-          "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNQ1dTLUMzcU05MWJma2QxSW9YWFQtWGZ5SlgwZkQ2YkJqMGpRSUFWSlFSNjhxTDNaRU1CU2VlN1hzWGk4aWRhSm1PQjkwU3dmdDJzWWtzZXNOaG4ySmNvYzJFdkdVOElzb2hHaVp2ckI3MXI0RFZoWDRjYUdHOTRQM2JlVQ?oc=5"
-        }
-      ],
-      "stages": []
-    },
-    {
-      "anchors": [
-        "dominates",
-        "goat",
-        "jalen",
-        "jordan",
-        "michael",
-        "pacers",
-        "rose",
-        "tweet",
-        "while"
-      ],
-      "concepts": [],
-      "first_seen": "Sat, 28 Nov 2026 14:04:05 +0000",
-      "id": "f1ef991b8e0a21961b",
-      "person": "詹姆斯",
-      "published": "Sat, 28 Nov 2026 10:37:20 +0000",
-      "reports": [
-        {
-          "key": "f1ef991b8e0a21961b",
-          "phase": "争议线索",
-          "published": "Sat, 28 Nov 2026 10:37:20 +0000",
-          "publisher": "basketballnetwork.net",
-          "rumor": false,
-          "source": "Basketball Network",
-          "stage": "争议线索",
-          "trusted": false,
-          "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOVHI1OEJmSjJYSFZsaTBDcnVIYUJ2LUVhNmpNY0xrTDlZM0dKVHg5QmIyNzIwQzRGMGp4a0hKaGJHREMwVXlKeUNaZ1NmX2l2R3dWQnJFRVh6WEd3YkRGcV9uMVk1dDYtNnp3SEo0Yjk1TzJYZHdZeTZYZGtva1lPbG1jR2xJblpTUUpkMENwSG5JZHE4Zm1leFdzdTluRVhHY1p3WWZLOV9yR1F1N0RHVS1hNTMwQUhNR3lpSUNqU0RoclU5Wk5jcUlpeUdzUVZLWEVFRA?oc=5"
-        }
-      ],
-      "stages": []
-    },
-    {
-      "anchors": [
-        "alleged",
-        "concert",
-        "does",
-        "face",
-        "harassm",
-        "harassment",
-        "sexual",
-        "thai",
-        "undo"
-      ],
-      "concepts": [
-        "sexual"
-      ],
-      "first_seen": "Sat, 28 Nov 2026 14:04:05 +0000",
-      "id": "16ff8a22728938b824",
-      "person": "Kicks Fan",
-      "published": "Sat, 28 Nov 2026 12:18:33 +0000",
-      "reports": [
-        {
-          "key": "16ff8a22728938b824",
-          "phase": "道歉回应",
-          "published": "Sat, 28 Nov 2026 12:18:33 +0000",
-          "publisher": "news18.com",
-          "rumor": true,
-          "source": "News18",
-          "stage": "道歉回应",
-          "trusted": false,
-          "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxQX3ZkM3dUdnJfVmtwVXRiLWVyeWhtNm1nRDNjbDRGaEtleEtiREpSNDhUdDZUTGpfZHVPemw2eS0tZjJGZEhFMy1MMFczZjFjRm9ScDJaLXJRcHBad0pzWmgwbzhRSzhOdkFVNUFMTXZ0ZWgtaTVSSUsydzZRc2Zmd0U5X3BaYWZ4c3NSZ0ZQZGRqbnhyMWE4cnFXRHJjV2dkVlQzMDJmVnJYZ05jQ1ZRbm1lYjhUc05nZlJIcTFYYy0yZ1NzYWJfZzFoX2J0TnQzUExNc3M2azBiVTJKNkM1dWd5MGdPNk8xbUlQVNIB8gFBVV95cUxOTUxFQkFXcDZfMTNqUGRFcFFyMkpLWTVtXzE4YXZQOWFPSUdZMks3bUxJT1Y0SjVqV2RJeGpBQ2tzTmp0TWZtN0RYRkVrZ0djUGh2YWx3UEcwLURsSHpkOVp6MnY0MDVSaWtZbHc4Snp4XzlDcTBNLVZaUUdlV29HcGlFVXp0eFRhM19OSlFqaWpWME00bGNSb2tmd2Q4bW1keTBxNVVPdDh3eDV2UXhqRDJSRXpVMnlwVFNBY29kSkJqRlJybEswX0l2RWdpNVRPT1pSRS1SX3JqSTVMZUtMU0lVZjgwUkhBc2hMVGJfakdXQQ?oc=5"
-        }
-      ],
-      "stages": []
-    },
-    {
-      "anchors": [
-        "出葡",
-        "国家",
-        "宣布",
-        "家队",
-        "布退",
-        "役赛",
-        "想请",
-        "执教",
-        "拉里",
-        "斯科",
-        "新闻",
-        "牙国",
-        "球新",
-        "科拉",
-        "萄牙",
-        "葡萄",
-        "请斯",
-        "赛想",
-        "足球",
-        "退出",
-        "退役",
-        "里执"
-      ],
-      "concepts": [],
-      "first_seen": "Sat, 28 Nov 2026 21:41:18 +0000",
-      "id": "beffd37732d9164141",
-      "person": "C罗",
-      "published": "Sat, 28 Nov 2026 14:49:00 +0000",
-      "reports": [
-        {
-          "key": "beffd37732d9164141",
-          "phase": "突发事件",
-          "published": "Sat, 28 Nov 2026 14:49:00 +0000",
-          "publisher": "m.dongqiudi.com",
-          "rumor": false,
-          "source": "懂球帝",
-          "stage": "突发事件",
-          "trusted": false,
-          "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBlWndyS0FLWGdOczhZTVJvVjNQSnMyaDdOazVyakoybjFQaGU3VlM0LWZ4RDJoT1lkT3o0a1hsMDNWVDk1eWFHeHFzLUZCZw?oc=5"
-        }
-      ],
-      "stages": []
-    },
-    {
-      "anchors": [
-        "adam",
-        "bryant",
-        "didn",
-        "friedland",
-        "funeral",
-        "kobe",
-        "pablo",
-        "torre",
-        "vanessa",
-        "want"
-      ],
-      "concepts": [],
-      "first_seen": "Sat, 28 Nov 2026 21:41:18 +0000",
-      "id": "b156f1f07396ad54cb",
-      "person": "詹姆斯",
-      "published": "Sat, 28 Nov 2026 15:54:51 +0000",
-      "reports": [
-        {
-          "key": "b156f1f07396ad54cb",
-          "phase": "争议线索",
-          "published": "Sat, 28 Nov 2026 15:54:51 +0000",
-          "publisher": "marca.com",
-          "rumor": false,
-          "source": "MARCA",
-          "stage": "争议线索",
-          "trusted": false,
-          "url": "https://news.google.com/rss/articles/CBMirgJBVV95cUxNUm14LS1SeEgwdGEzYmNwRGRYaVV1LVc3cTJ2aDBPQlRnazV3RnVjZzZvcDZLTDdJb2RGbjhPM05ITUJyai15ZUctdkNsSFJGNjNoM1BOOVhWbmt0RTd4UGQxU3ZDeUd6SThDSzJ5R2NSOGdqQUdQdF84Z25MOUVNVUVyaTM5a0Vaa0VnSFp3MEg3OXh1TzlOeEt4dE9uSDJCMEFsVWRPQ0sxeXJ4OTJDZmktTk91VV9pal9rOFdIeWZieldJb1BNeHNsQXFCRnBMYWh1TXpnTkxSX05TSFZERE5SenVKSzJmUXVIbDBackdHZTZVRmMzanBrTmlUNzl2NnpKbFpRNjhhVWxrellPeC14a2tKdjBUc2xwZ2tFZmlDWGdiZW8ySGw1Qnd5d9IBrgJBVV95cUxPTjF6cEJZVGRtWGgzYWJZMzEtMXR6OFZoaFNrUzlXOHNRbTBySjF3SGNGWWlvMkpGajhhNldIejJ6UGNxaVZNRU5xSTU4YXJ3aU44cG1DMGdab0dsSjZ2LXBoWnFVc3NPWHEzVERsbjZvTm1BLWRBZEQ3RE5Gd1ZLeU9XVGJmZnZwYXpGR1QxVU43dVgtTnlOYnpsbXl4M2JVRkdNeDJ2TTVhb2FjcElPc2w5RER0SnEzNlRTclJoMG5lTDZObTFkSUVzSUF3MjJNeVR6V3pWeTNGN0M5cnlIaG9JcUlqY2pHSmYzUFM1aDBic1BjcUxrWDlMQnF6R1BVY2ZJV21LM1ZxemR5aFgwVzlmRG9hdWJ0RWI1LUo0YUZLVGpNSDRjTEVCbGJaZw?oc=5"
-        },
-        {
-          "key": "99032c41e83d7f50a6",
-          "phase": "公开回应",
-          "published": "Mon, 30 Nov 2026 00:06:43 +0000",
-          "publisher": "twaslnews1.twaslnews.com",
-          "rumor": true,
-          "source": "شبكة تواصل الإخبارية",
-          "stage": "公开回应",
-          "trusted": false,
-          "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE05YXN3ZmY0ZmsyS3RNY0ZuTXF6dHJfdWFVX0xieWZKMDBLOUhGemJLQmVEbFA2T1Q2aGJJeGJoSGNIc0F0cFp4NVdfOFczZE1tdDNv?oc=5"
-        },
-        {
-          "key": "6db01248ac6a38ba1e",
-          "phase": "突发事件",
-          "published": "Mon, 30 Nov 2026 16:14:04 +0000",
-          "publisher": "ew.com",
-          "rumor": false,
-          "source": "Entertainment Weekly",
-          "stage": "突发事件",
-          "trusted": false,
-          "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE51NzVYZ25CdHZFd1dBSjBZTzY2Y3Z4bUNmdUNwNUFFQ21heHdkNkc5NUlwaTVUd2lpaGVuQTNfRUw0b1YwU0Juc0hmcmI2UkZfcE5hSDE3WjNYTHJpU05KQnhsZnpvOEF0eExIb1NzdmNpdw?oc=5"
-        },
-        {
-          "key": "8e869c149d8bab86ad",
-          "phase": "公开回应",
-          "published": "Tue, 01 Dec 2026 01:12:00 +0000",
-          "publisher": "sports.yahoo.com",
-          "rumor": false,
-          "source": "Yahoo Sports",
-          "stage": "公开回应",
-          "trusted": false,
-          "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOUWJJbTZrSVJlYjNKV05Id3NSU2J2N18wcnVtTXN3NWNrQ3hPbkZDakM2UHNEdWNyRWF2M2dxSGJxOURLU0czS2ZIeUpWQjhiTUM0SEwxN2I3ZVRZRTFVY1FvTm5zNHcwZk94T3NMUVhRRmFiaDkwSUpMbVpmQTMwOU1uS3M1c2wtMUxqdA?oc=5"
-        }
-      ],
-      "stages": []
-    },
-    {
-      "anchors": [
-        "champion",
-        "defends",
-        "fan",
-        "just",
-        "kenny",
-        "legend",
-        "nba",
-        "neal",
-        "shaquille",
-        "smith",
-        "time"
-      ],
-      "concepts": [],
-      "first_seen": "Sun, 29 Nov 2026 02:39:11 +0000",
-      "id": "e4e62a22db0fe0d9bc",
-      "person": "詹姆斯",
-      "published": "Sat, 28 Nov 2026 21:30:54 +0000",
-      "reports": [
-        {
-          "key": "e4e62a22db0fe0d9bc",
-          "phase": "争议线索",
-          "published": "Sat, 28 Nov 2026 21:30:54 +0000",
-          "publisher": "sports.yahoo.com",
-          "rumor": false,
-          "source": "Yahoo Sports",
-          "stage": "争议线索",
-          "trusted": false,
-          "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNWnRkU0xqSnJBZWgydnlJT0l1cXRrT1BIQ3VCbEpPRDJiQXk3Q0hxMHh3c2QzUXdoYVZyVEthR3J1Q2FIUmdDMmhNdWhhNWFmT2p2Y2NSN0g2RnowRDZVR3ladDc2VDdINGVOU1RqTmpXVnM0MTV3TUVnNWZJRy1yd2haMGo0eEpsekE?oc=5"
-        }
-      ],
-      "stages": []
-    },
-    {
-      "anchors": [
         "aaj",
         "firing",
         "incident",
@@ -1087,6 +790,17 @@
           "stage": "道歉回应",
           "trusted": false,
           "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9DaWx3SndsQnpTSy1ucU5WMzlQWVduV0V2amRqN19ERENXLU5ZQmRmNjBTRVYxMjJzaThkYkdQUUVVT2N5YmJiZXctV1dLLVJXc0ZURnVNTHdqM0x0QzdmMzdEUm9tMUtaaGfSAWpBVV95cUxPQ2lsd0p3bEJ6U0stbnFOVjM5UFlXbldFdmpkajdfRERDVy1OWUJkZjYwU0VWMTIyc2k4ZGJHUFFFVU9jeWJiYmV3LVdXSy1SV3NGVEZ1TUx3ajNMdEM3ZjM3RFJvbTFLWmhn?oc=5"
+        },
+        {
+          "key": "47b136b3d9998a62a5",
+          "phase": "争议线索",
+          "published": "Wed, 02 Dec 2026 10:41:01 +0000",
+          "publisher": "chosun.com",
+          "rumor": false,
+          "source": "조선일보",
+          "stage": "争议线索",
+          "trusted": false,
+          "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPbWo3NlM1YVliS2lSUVRmemRMa1ZmYWg5VDlyZS1nRFJVOUNOd1p0bWZzZFV1R25ZdWF4ZXNfSjljaEdybWR1YXQ1Vk83U24zc2FFUEdRRGtXeEdrYnhtQXhuWFFRZ3lrQjNJQmIwYjNpNVB0S1ZKaVBDZXladndnV2haU01KeGlWMjNNSFpR?oc=5"
         }
       ],
       "stages": []
@@ -1380,6 +1094,17 @@
           "stage": "道歉回应",
           "trusted": false,
           "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOYzk5MUJ0aDNrbWp3eTJzd215Q3BaVmpLVng4U0pMZ2oxMTRHWkgtZDNGeUk0UGdDdy1wSGcxMEVJeHNleERSMFRsSkNuOXlzcWxmcVQxQnk5ZVE5TGtyb191QUtBczJILUxTNmpKSEhkVkhUdW5tWkRsamFuR2sxN05SRm1XSDdlQXR6aldB?oc=5"
+        },
+        {
+          "key": "ac1875ed5a0b605bcc",
+          "phase": "道歉回应",
+          "published": "Wed, 02 Dec 2026 08:45:00 +0000",
+          "publisher": "chosun.com",
+          "rumor": false,
+          "source": "조선일보",
+          "stage": "道歉回应",
+          "trusted": false,
+          "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPcUVkQVVTbXhjRjVzdkJFWmhULU1oQmlaeWVZd2hQY3hyWWowWXNmZmRhaFROVG9GV3h0X3VSQWlwV051MlJTUGpYc0hsdUFUSDB2Vkp5VUUweXlDa3dEZWk3bHVtV01NTHdOam5wWEJWdjNEMjdKcktRQTNpN2ZaS2EzSDFNbTU1ZXdTQUx3?oc=5"
         }
       ],
       "stages": []
@@ -1775,10 +1500,44 @@
         }
       ],
       "stages": []
+    },
+    {
+      "anchors": [
+        "caught",
+        "crossfire",
+        "eun",
+        "gyeong",
+        "hee",
+        "hong",
+        "leniency",
+        "nam",
+        "petition",
+        "sang",
+        "wife"
+      ],
+      "concepts": [],
+      "first_seen": "Wed, 02 Dec 2026 10:43:27 +0000",
+      "id": "dd7658384e430c4691",
+      "person": "Yu Jun",
+      "published": "Wed, 02 Dec 2026 01:36:05 +0000",
+      "reports": [
+        {
+          "key": "dd7658384e430c4691",
+          "phase": "争议线索",
+          "published": "Wed, 02 Dec 2026 01:36:05 +0000",
+          "publisher": "mbiz.heraldcorp.com",
+          "rumor": false,
+          "source": "헤럴드경제",
+          "stage": "争议线索",
+          "trusted": false,
+          "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBadFNzU19ISi1JUlN0STZnb2Vya194NTVmXzYyT0pfbi00QkdtaGdzT2lXN0VFZ185X2xSeVRVTXNGY2o2RDI2eDh6T1FVYXlmSUV0THFDWQ?oc=5"
+        }
+      ],
+      "stages": []
     }
   ],
   "initialized": true,
-  "last_run": "Tue, 01 Dec 2026 11:57:35 +0000",
+  "last_run": "Wed, 02 Dec 2026 10:43:27 +0000",
   "seen": [
     "03038cc5992eba28c0",
     "0a15cae305063cf406",
