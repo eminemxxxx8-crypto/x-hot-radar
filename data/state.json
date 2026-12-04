@@ -479,10 +479,188 @@
         }
       ],
       "stages": []
+    },
+    {
+      "anchors": [
+        "advent",
+        "calendar",
+        "fun",
+        "hilariously",
+        "improved",
+        "pokes",
+        "scrunchie",
+        "set",
+        "sight",
+        "skims"
+      ],
+      "concepts": [],
+      "first_seen": "Fri, 04 Dec 2026 23:50:18 +0000",
+      "id": "9d6058851736029a6e",
+      "person": "金卡戴珊",
+      "published": "Fri, 04 Dec 2026 17:09:45 +0000",
+      "reports": [
+        {
+          "key": "9d6058851736029a6e",
+          "phase": "争议线索",
+          "published": "Fri, 04 Dec 2026 17:09:45 +0000",
+          "publisher": "yahoo.com",
+          "rumor": false,
+          "source": "Yahoo",
+          "stage": "争议线索",
+          "trusted": false,
+          "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNWTltcnBVNVJLa0UteXlkQ1d5WGFIQ3BKU0hFRU53Z25KeGoxaEliSFFQZVJ2LVc4b3Z2Zk54OUtZcUozd2tnTVFqbVdiUVdpaTBIX0E4X2ZYZ0NiakhKeTM1OFpBeGwxOGFBbnFTQXgzZHF3bnFybElJU0w5ekprMGdxU0xiVUd0MTI4R3ZzMGRaZUhhMHFyaHNzaFh2b3NFdFY2NmNqcngzUQ?oc=5"
+        }
+      ],
+      "stages": []
+    },
+    {
+      "anchors": [
+        "bible",
+        "blasphemous",
+        "book",
+        "brian",
+        "espn",
+        "james",
+        "king",
+        "title",
+        "windhorst"
+      ],
+      "concepts": [],
+      "first_seen": "Fri, 04 Dec 2026 23:50:18 +0000",
+      "id": "3334841e8cefaf08c7",
+      "person": "詹姆斯",
+      "published": "Fri, 04 Dec 2026 17:20:12 +0000",
+      "reports": [
+        {
+          "key": "3334841e8cefaf08c7",
+          "phase": "争议线索",
+          "published": "Fri, 04 Dec 2026 17:20:12 +0000",
+          "publisher": "churchleaders.com",
+          "rumor": false,
+          "source": "ChurchLeaders",
+          "stage": "争议线索",
+          "trusted": false,
+          "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOTFJaVUt0REVfUDE5YkIwMzNhMDBjaGFTOUJiWFNYckZydERHakE2YXFRUkoxMUs1S0dCNE1xVkZqcEEyeEJFaGpaYjlWRGt3UW9nSDQ0bmlpRXZVNXF3RTB2bm1UdkVyNmJiQ3g2a2JTU1ZDc1d2Q1V3NkVqbE1hMUg4b3lxcWdUZzUxRXV1dllXODE4dnM1V3Bydm9FbFVibmVKcTZJSTBUV0s3UlpwcUJPaW4?oc=5"
+        }
+      ],
+      "stages": []
+    },
+    {
+      "anchors": [
+        "city",
+        "crash",
+        "studio"
+      ],
+      "concepts": [],
+      "first_seen": "Fri, 04 Dec 2026 23:50:18 +0000",
+      "id": "54a0aaecfe13dbb374",
+      "person": "Jaime Pressly",
+      "published": "Fri, 04 Dec 2026 17:42:07 +0000",
+      "reports": [
+        {
+          "key": "54a0aaecfe13dbb374",
+          "phase": "法律进展:被捕",
+          "published": "Fri, 04 Dec 2026 17:42:07 +0000",
+          "publisher": "mynewsla.com",
+          "rumor": false,
+          "source": "MyNewsLA.com",
+          "stage": "法律进展",
+          "trusted": false,
+          "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxORVJnc1haTGcxQ0Ztb3U0M0w3cG41cHFyZWlPYkpHdzY3VWxsZFdnRW15STQyQmVYWURLcXZITEJObk53MS1ORjRjX05YSFBpZWpBRlhqV19OQ0pMS19tVVI4aGNBaGNvOGZCcVJwZUZQbGZOUXFoLWR4dnZaRlo3SV9CWFFWWFQ0dlF0MkRVbUxpMUxnOWVUUEtSY1p4QQ?oc=5"
+        }
+      ],
+      "stages": []
+    },
+    {
+      "anchors": [
+        "angeles",
+        "dui",
+        "los",
+        "suspicion"
+      ],
+      "concepts": [],
+      "first_seen": "Fri, 04 Dec 2026 23:50:18 +0000",
+      "id": "ce036a780401898652",
+      "person": "Jaime Pressly",
+      "published": "Fri, 04 Dec 2026 18:43:00 +0000",
+      "reports": [
+        {
+          "key": "ce036a780401898652",
+          "phase": "法律进展:被捕",
+          "published": "Fri, 04 Dec 2026 18:43:00 +0000",
+          "publisher": "cbs8.com",
+          "rumor": false,
+          "source": "cbs8.com",
+          "stage": "法律进展",
+          "trusted": false,
+          "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQZkZNX1ZXN3o4eFd4MjMwS0hkTWp4UlBqcHplOXVJVk94Y2NzOEFVMlVoMl96aGR0VGVDREtnekplOTBKTWdjUktxZTViSEVudWFtcVZPQ1h0UDl6dlBqU3pRM21DZTRaMEVTUlJFZkVFZG9Pdlpfbm1YTTYzOVZKTzhJd2hiWGtqU1E3ajJqbUktbW5pZ01HZU41cEJkMmx6Ymh1Q29KZGNHVnBndnRwZGhVc1dNaW9lZWJlRlFDVlhQVDVSd2lSTmFUTG5zeDk2UklJ?oc=5"
+        }
+      ],
+      "stages": []
+    },
+    {
+      "anchors": [
+        "aged",
+        "beau",
+        "daughter",
+        "dehydration",
+        "died",
+        "family",
+        "malnutrition"
+      ],
+      "concepts": [],
+      "first_seen": "Fri, 04 Dec 2026 23:50:18 +0000",
+      "id": "8bd131d74852a74bd5",
+      "person": "Lisa Maxwell",
+      "published": "Fri, 04 Dec 2026 18:54:47 +0000",
+      "reports": [
+        {
+          "key": "8bd131d74852a74bd5",
+          "phase": "突发事件",
+          "published": "Fri, 04 Dec 2026 18:54:47 +0000",
+          "publisher": "ladbible.com",
+          "rumor": false,
+          "source": "LADbible",
+          "stage": "突发事件",
+          "trusted": false,
+          "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPZ09SOE9FbGdiRWp3U3ZkOTlwLWpfUEdpeFdwSk1aYmFNczRzWlExRHVwMDhMZjlJa1Vldzk1MWhWbnd3dkU3RERJZW1xUE9QdDZReDVQODhkUjZQekJSdGprdkdhcm9qX29USTZKM1Z6bFBWcmlXbkxtVkVOd1ZmNWRiV2g3QUFWNGdqZlFSOFVwV0VVakNYbjBLcGRKQTU5T01Hem5PUm53R0llOWppVV9lbw?oc=5"
+        }
+      ],
+      "stages": []
+    },
+    {
+      "anchors": [
+        "criticize",
+        "dares",
+        "fair",
+        "inside",
+        "one",
+        "superstar",
+        "vanity"
+      ],
+      "concepts": [],
+      "first_seen": "Fri, 04 Dec 2026 23:50:18 +0000",
+      "id": "341c317644069496f5",
+      "person": "泰勒斯威夫特",
+      "published": "Fri, 04 Dec 2026 23:22:05 +0000",
+      "reports": [
+        {
+          "key": "341c317644069496f5",
+          "phase": "争议线索",
+          "published": "Fri, 04 Dec 2026 23:22:05 +0000",
+          "publisher": "ynetnews.com",
+          "rumor": false,
+          "source": "Ynetnews",
+          "stage": "争议线索",
+          "trusted": false,
+          "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9rbk41NUFQQVZ6ZXNQYkdSNDRHRFk0WGQ4bWJ5U3A0VEhLWkwxWE11eEhIRjIydjhTbTlwWmhHV3ZLeVBGRGRCUVdfbG5VVzdPYzBSampvSTZnV2NZYXN6Uw?oc=5"
+        }
+      ],
+      "stages": []
     }
   ],
   "initialized": true,
-  "last_run": "Fri, 04 Dec 2026 17:03:26 +0000",
+  "last_run": "Fri, 04 Dec 2026 23:50:18 +0000",
   "seen": [
     "03038cc5992eba28c0",
     "0a15cae305063cf406",
