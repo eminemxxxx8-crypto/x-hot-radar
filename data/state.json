@@ -2,40 +2,6 @@
   "events": [
     {
       "anchors": [
-        "caught",
-        "crossfire",
-        "eun",
-        "gyeong",
-        "hee",
-        "hong",
-        "leniency",
-        "nam",
-        "petition",
-        "sang",
-        "wife"
-      ],
-      "concepts": [],
-      "first_seen": "Wed, 02 Dec 2026 10:43:27 +0000",
-      "id": "dd7658384e430c4691",
-      "person": "Yu Jun",
-      "published": "Wed, 02 Dec 2026 01:36:05 +0000",
-      "reports": [
-        {
-          "key": "dd7658384e430c4691",
-          "phase": "争议线索",
-          "published": "Wed, 02 Dec 2026 01:36:05 +0000",
-          "publisher": "mbiz.heraldcorp.com",
-          "rumor": false,
-          "source": "헤럴드경제",
-          "stage": "争议线索",
-          "trusted": false,
-          "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBadFNzU19ISi1JUlN0STZnb2Vya194NTVmXzYyT0pfbi00QkdtaGdzT2lXN0VFZ185X2xSeVRVTXNGY2o2RDI2eDh6T1FVYXlmSUV0THFDWQ?oc=5"
-        }
-      ],
-      "stages": []
-    },
-    {
-      "anchors": [
         "万人",
         "人请",
         "仁勋",
@@ -657,10 +623,196 @@
         }
       ],
       "stages": []
+    },
+    {
+      "anchors": [
+        "两新",
+        "份名",
+        "召两",
+        "名单",
+        "后葡",
+        "役后",
+        "斯召",
+        "新人",
+        "新闻",
+        "热苏",
+        "牙首",
+        "球新",
+        "苏斯",
+        "萄牙",
+        "葡萄",
+        "足球",
+        "退役",
+        "首份"
+      ],
+      "concepts": [],
+      "first_seen": "Sat, 05 Dec 2026 13:59:07 +0000",
+      "id": "d60e8c2ead7ddc9f96",
+      "person": "C罗",
+      "published": "Sat, 05 Dec 2026 05:03:00 +0000",
+      "reports": [
+        {
+          "key": "d60e8c2ead7ddc9f96",
+          "phase": "突发事件",
+          "published": "Sat, 05 Dec 2026 05:03:00 +0000",
+          "publisher": "m.dongqiudi.com",
+          "rumor": false,
+          "source": "懂球帝",
+          "stage": "突发事件",
+          "trusted": false,
+          "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE5pdm5hVmhQVHkzMW5BUktEcUJ4NDlWSWFZSTBfRmpxWlpLVEtYQnBCVW9HbXpOWmpIMlhQOGtpQkpsS2tlbG90b2REbDRmQQ?oc=5"
+        }
+      ],
+      "stages": []
+    },
+    {
+      "anchors": [
+        "attack",
+        "debate",
+        "fatal",
+        "linked",
+        "ronaldo",
+        "sweden"
+      ],
+      "concepts": [],
+      "first_seen": "Sat, 05 Dec 2026 13:59:07 +0000",
+      "id": "314dd255650dddae8a",
+      "person": "梅西",
+      "published": "Sat, 05 Dec 2026 07:44:43 +0000",
+      "reports": [
+        {
+          "key": "314dd255650dddae8a",
+          "phase": "法律进展:起诉",
+          "published": "Sat, 05 Dec 2026 07:44:43 +0000",
+          "publisher": "heavy.com",
+          "rumor": false,
+          "source": "Heavy.com",
+          "stage": "法律进展",
+          "trusted": false,
+          "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPU2RNSkQyc0FwUFJCVWMxV0pIeEp4WVFQbmt5RDJjdXkwYjlDczZKcVJLZ0tXZmdGYWZCbWUyT0hyYVFYcVFvTUhzQ3FMeEdpakV2dDlONWttUXRWeDN4V21TaU9MTHdyZEtfVVpJTk93cjBSU3d1TW5WQXFrRmJqN3o2SjNUekFOQVBOSUFqWGZGLS1wNF81RUUwNzE?oc=5"
+        },
+        {
+          "key": "cfb9ecba6bd5435cc6",
+          "phase": "法律进展:起诉",
+          "published": "Sat, 05 Dec 2026 12:58:00 +0000",
+          "publisher": "timesofindia.indiatimes.com",
+          "rumor": false,
+          "source": "The Times of India",
+          "stage": "法律进展",
+          "trusted": false,
+          "url": "https://news.google.com/rss/articles/CBMizgJBVV95cUxNNXowVm10LUtBWFQ0eVB1TXQzX2lPb1JpNXpHZnJyNzk1MHV6ZTloVlN5VFBoal9JX2w3MkE4MUhhaGtWdE9NYWEtbnRYU2Q0RUc3UVdxemFRVDE4eHdXSF9KWDNZYUpXTTRqTHBJMWhGRHFDMl83QUFhWDVSZHlhYU5HcHlXWGxCcUplUjBYTDBwbmkzSUNON2o5bWN6dUdEQk1BNDRSelZlemhGR2FTc3E4VjlkRjJFR19RZDRGUE93ckZ0Y0toU3NpLWlKN0FYeW5DY2d4VW8tcGtJaVNqcDNjZkJ3S0labjNCWUxzcllCUDdtWUJwQW5uVURVWDBjN2dnSlVlY1lxTFA2ZFhYQmY5d29mUkNSWEl3dURGUm1iYko5R1R5Z0xHdy1KUzVZcVI5Z0JaS0p1aHcwT3BsaHhOcVZVNXJpenpMeTFB0gHTAkFVX3lxTFA1QXdCU2FTbXdjcmVwWkNQWmViQ2dIckw3ektnRVN2Tm1Dcmg1ckJ0S3F3R09OQW12aUtaSkI2aG5seGFhclRGb1RQWFh3djNVSkp4TDVvUUlNdzhmSTE2NVBZSWI2UW9BSzRiSXVVa2RIU1dCVkcyZVJ2SURsT0N0VzdmODJyUGtuYzBEcUVUM05lZVIybWhtNUJTMkF1ZlpibHVIMy1rOE11UnJKbWtMSWRXWDlVeGRGdlA3cE43SUF4RHNiTkxITHZSMGRCMGlTTmJSUkhyS0JzZlQ0Yk15Y0NybC04WEpNd2c1WnVUWGR2NnFpaURPUnNoVGUzLVdRUmc2ajIwWEdRdk1kMFh6Ynd2dHBwcjZTZW16SVphSEtKS012cldSWktPalZYY21VVUN2RlhYWEtFUkVFaDhXUmNzTzRZLVNQTnB3bHpYTjlZWQ?oc=5"
+        }
+      ],
+      "stages": []
+    },
+    {
+      "anchors": [
+        "争议",
+        "克斯",
+        "判是",
+        "利克",
+        "员称",
+        "引争",
+        "斯逃",
+        "新闻",
+        "朋友",
+        "牌引",
+        "球新",
+        "称裁",
+        "红牌",
+        "裁判",
+        "论员",
+        "评论",
+        "费利",
+        "足球",
+        "逃红"
+      ],
+      "concepts": [],
+      "first_seen": "Sat, 05 Dec 2026 13:59:07 +0000",
+      "id": "9a6567b1124799d8b2",
+      "person": "C罗",
+      "published": "Sat, 05 Dec 2026 12:05:00 +0000",
+      "reports": [
+        {
+          "key": "9a6567b1124799d8b2",
+          "phase": "争议线索",
+          "published": "Sat, 05 Dec 2026 12:05:00 +0000",
+          "publisher": "m.dongqiudi.com",
+          "rumor": false,
+          "source": "懂球帝",
+          "stage": "争议线索",
+          "trusted": false,
+          "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE1QZEl4MDFZNFBTUWpodmlaY3JiMDNFSm5tcU9aOXR0S2VUclRSaERVSy1weGRtSHBxYWdabDZCekdhb0Z6NzUtd2NTYUZIUQ?oc=5"
+        }
+      ],
+      "stages": []
+    },
+    {
+      "anchors": [
+        "because",
+        "bill",
+        "claim",
+        "died",
+        "dismisses",
+        "gates",
+        "horrendous",
+        "lie",
+        "one",
+        "usaid"
+      ],
+      "concepts": [],
+      "first_seen": "Sat, 05 Dec 2026 13:59:07 +0000",
+      "id": "82cd6f0344b9a5477b",
+      "person": "马斯克",
+      "published": "Sat, 05 Dec 2026 12:30:14 +0000",
+      "reports": [
+        {
+          "key": "82cd6f0344b9a5477b",
+          "phase": "突发事件",
+          "published": "Sat, 05 Dec 2026 12:30:14 +0000",
+          "publisher": "moneywise.com",
+          "rumor": false,
+          "source": "MoneyWise.com",
+          "stage": "突发事件",
+          "trusted": false,
+          "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQVDlyb282NmRieTE4RHlFejVPcGlKSzFjejFFNHg0QkE0OVJQWTFibmdMQXB5VzRpY2ZjMzM1blktMUFtdVY1bXJFNTZOVHNRYjVkV05Hcy0ydTFtdms5THYybnJYQklsczhrSWxjQ0tqM2RRN1F5a3JRZFVvdnVURlM2RQ?oc=5"
+        }
+      ],
+      "stages": []
+    },
+    {
+      "anchors": [
+        "argument",
+        "attemted",
+        "men",
+        "murder",
+        "resulted",
+        "ronaldo",
+        "stabbing"
+      ],
+      "concepts": [],
+      "first_seen": "Sat, 05 Dec 2026 13:59:07 +0000",
+      "id": "020cb72963de6aa15b",
+      "person": "梅西",
+      "published": "Sat, 05 Dec 2026 13:06:45 +0000",
+      "reports": [
+        {
+          "key": "020cb72963de6aa15b",
+          "phase": "法律进展:起诉",
+          "published": "Sat, 05 Dec 2026 13:06:45 +0000",
+          "publisher": "pulse.com.gh",
+          "rumor": false,
+          "source": "Pulse Ghana",
+          "stage": "法律进展",
+          "trusted": false,
+          "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOMFdXWHdDbGdobWJDX2JtUG1icWRCYVdUWTZlellFNkFTYXRwTFk1Zy1iRG41cmlqOWFCd1lvOFlFUWlYYkl0Ry16cC1OdFhnc0E2N3RUVzBNZ3pwbjA0cWRkVlpRSkdxYkdrcF9NM1YwYmtWek4xbS11ckhNc2c5LXRDb2c1c25YMXR5aFFyWG9IYnMxQkVpMklHbw?oc=5"
+        }
+      ],
+      "stages": []
     }
   ],
   "initialized": true,
-  "last_run": "Sat, 05 Dec 2026 04:55:44 +0000",
+  "last_run": "Sat, 05 Dec 2026 13:59:07 +0000",
   "seen": [
     "03038cc5992eba28c0",
     "0a15cae305063cf406",
