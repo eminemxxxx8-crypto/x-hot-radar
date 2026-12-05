@@ -809,10 +809,149 @@
         }
       ],
       "stages": []
+    },
+    {
+      "anchors": [
+        "baby",
+        "baggy",
+        "bump",
+        "chiefs",
+        "claims",
+        "hiding",
+        "michele",
+        "questions",
+        "spark",
+        "sweater",
+        "tafoya"
+      ],
+      "concepts": [],
+      "first_seen": "Sat, 05 Dec 2026 21:51:00 +0000",
+      "id": "e51bcbc5fa2d382af7",
+      "person": "泰勒斯威夫特",
+      "published": "Sat, 05 Dec 2026 15:28:25 +0000",
+      "reports": [
+        {
+          "key": "e51bcbc5fa2d382af7",
+          "phase": "争议线索",
+          "published": "Sat, 05 Dec 2026 15:28:25 +0000",
+          "publisher": "fashiontimes.co.uk",
+          "rumor": false,
+          "source": "Fashion Times UK",
+          "stage": "争议线索",
+          "trusted": false,
+          "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQZW1qMmhjejBYQlZHWHNobDJDR2xxQkxsVTNWdUktcUV2SnN6eGthMlRrSUtwSlhQa3dlN2dzWElIcVZralJDVzgtNHc3dER4RXd1QXA1WHpCUnhrVHIxVnoxZXZmMEhaMUdFQzdEYlJiT0lrLVA1ZmV2Wi1ySUw4aXRsaVRUOTZOWjUzV0w0WS1ldw?oc=5"
+        }
+      ],
+      "stages": []
+    },
+    {
+      "anchors": [
+        "atletico",
+        "diego",
+        "madrid",
+        "manager",
+        "remarks",
+        "simeone"
+      ],
+      "concepts": [],
+      "first_seen": "Sat, 05 Dec 2026 21:51:00 +0000",
+      "id": "396d2a268896255b50",
+      "person": "亚马尔",
+      "published": "Sat, 05 Dec 2026 15:42:27 +0000",
+      "reports": [
+        {
+          "key": "396d2a268896255b50",
+          "phase": "道歉回应",
+          "published": "Sat, 05 Dec 2026 15:42:27 +0000",
+          "publisher": "chosun.com",
+          "rumor": false,
+          "source": "조선일보",
+          "stage": "道歉回应",
+          "trusted": false,
+          "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPWE5qYUw5WEZCS2xEWkRtVGYwUjRObWh5Q25lV19DMkhVRWRHQXktaWQ1LXl4TXRrdjhRWmRuamo2cl9USGFWMVY5Uy0wVWVpVnQ3MmxfOEU0X1BuZFptV1pmMkNVS1dyVWZhS2Z6VzlpZElFT0tzVE8zR0pKaUJ2UWdXaDE4QQ?oc=5"
+        }
+      ],
+      "stages": []
+    },
+    {
+      "anchors": [
+        "mnewstv",
+        "争议",
+        "体制",
+        "内艺",
+        "制内",
+        "嘲讽",
+        "团引",
+        "声演",
+        "引争",
+        "术团",
+        "演员",
+        "相声",
+        "约谈",
+        "艺术",
+        "被约",
+        "讽体",
+        "谈嘲"
+      ],
+      "concepts": [],
+      "first_seen": "Sat, 05 Dec 2026 21:51:00 +0000",
+      "id": "776346903077b834b5",
+      "person": "郭德纲",
+      "published": "Sat, 05 Dec 2026 16:46:38 +0000",
+      "reports": [
+        {
+          "key": "776346903077b834b5",
+          "phase": "争议线索",
+          "published": "Sat, 05 Dec 2026 16:46:38 +0000",
+          "publisher": "mnewstv.com",
+          "rumor": false,
+          "source": "MNewsTV",
+          "stage": "争议线索",
+          "trusted": false,
+          "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE4teXg2R29JNkx4cHZTTkl6NHhFa0pZWXNiYVdFMG1ZZzVsTUQtRDhBOGFfeUNaSDZaajN6eV84SVJSNTBxa2ZWdHNBM1I0dnRZS2c?oc=5"
+        }
+      ],
+      "stages": []
+    },
+    {
+      "anchors": [
+        "babies",
+        "don",
+        "even",
+        "katie",
+        "kids",
+        "lots",
+        "miller",
+        "own",
+        "pregnancy",
+        "rumors",
+        "urging",
+        "watch",
+        "your"
+      ],
+      "concepts": [],
+      "first_seen": "Sat, 05 Dec 2026 21:51:00 +0000",
+      "id": "72a52cfad50538db71",
+      "person": "泰勒斯威夫特",
+      "published": "Sat, 05 Dec 2026 20:43:04 +0000",
+      "reports": [
+        {
+          "key": "72a52cfad50538db71",
+          "phase": "争议线索",
+          "published": "Sat, 05 Dec 2026 20:43:04 +0000",
+          "publisher": "aol.com",
+          "rumor": false,
+          "source": "AOL.com",
+          "stage": "争议线索",
+          "trusted": false,
+          "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPWFE4VTlGR0FnNnQzWlBoRDB1T2ItRXBRcEcwZGNaYnowSVF0Mm5ON3VZRU1nOXBvTTVMRDBBcHI2V2tJNTVncHo2LTZMbFZFeEhQR0hEQUwzSHBTRzZ6dUF2ejQxMDJzbzFlQXNIQ0VENFYyeW1DeTdRREk2UGRkcnhyTWE?oc=5"
+        }
+      ],
+      "stages": []
     }
   ],
   "initialized": true,
-  "last_run": "Sat, 05 Dec 2026 13:59:07 +0000",
+  "last_run": "Sat, 05 Dec 2026 21:51:00 +0000",
   "seen": [
     "03038cc5992eba28c0",
     "0a15cae305063cf406",
