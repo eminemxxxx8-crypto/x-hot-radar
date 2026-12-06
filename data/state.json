@@ -948,10 +948,168 @@
         }
       ],
       "stages": []
+    },
+    {
+      "anchors": [
+        "ali",
+        "case",
+        "fateh",
+        "fraud",
+        "khan",
+        "million",
+        "named",
+        "rahat"
+      ],
+      "concepts": [],
+      "first_seen": "Sun, 06 Dec 2026 11:02:16 +0000",
+      "id": "d6a5f10bb5ebedf743",
+      "person": "Denies Allegations",
+      "published": "Sun, 06 Dec 2026 03:03:06 +0000",
+      "reports": [
+        {
+          "key": "d6a5f10bb5ebedf743",
+          "phase": "公开回应",
+          "published": "Sun, 06 Dec 2026 03:03:06 +0000",
+          "publisher": "tnnenglish.com",
+          "rumor": false,
+          "source": "Tribal News Network",
+          "stage": "公开回应",
+          "trusted": false,
+          "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQaW9sdF9scTFUMW9iUk04b3VSdkp3TG1VcUpBRHpRU0IzZ3dXWVRjTzNQU3NYdXd4RU5PN2F1akIzd3RRVXBWUUFpZElEcm1zNVY2c21iTzdWQ0RxaFVIOUh3V2dwcUdrY0JMbFRfZjhkT1pjTEswRFlZR1pDVzIyZmRHWEJjT3AtTmZBVjFSM01HbTA0LXZJaDlKSXpvanc2WXd4OA?oc=5"
+        }
+      ],
+      "stages": []
+    },
+    {
+      "anchors": [
+        "人厨",
+        "华人",
+        "厨师",
+        "去世",
+        "发声",
+        "市长",
+        "师去",
+        "约市",
+        "纽约",
+        "长发"
+      ],
+      "concepts": [],
+      "first_seen": "Sun, 06 Dec 2026 11:02:16 +0000",
+      "id": "fa464d116fdabcc232",
+      "person": "马斯克",
+      "published": "Sun, 06 Dec 2026 04:27:14 +0000",
+      "reports": [
+        {
+          "key": "fa464d116fdabcc232",
+          "phase": "突发事件",
+          "published": "Sun, 06 Dec 2026 04:27:14 +0000",
+          "publisher": "news.ifeng.com",
+          "rumor": false,
+          "source": "凤凰网",
+          "stage": "突发事件",
+          "trusted": false,
+          "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE1wMS1XbENoZzZCc1VxNHkzSnhZNzdPRlBvSEwzUUpyR3ZSeWx6R2dHLWpXbmFZc1hoLWRqM3Rqd1hzZHZ2V1hySUV4WTA?oc=5"
+        },
+        {
+          "key": "03b42fa00703f9c636",
+          "phase": "突发事件",
+          "published": "Sun, 06 Dec 2026 05:41:41 +0000",
+          "publisher": "finance.sina.com.cn",
+          "rumor": false,
+          "source": "新浪财经",
+          "stage": "突发事件",
+          "trusted": false,
+          "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1oUHVlY3RFU3pPaUxQblZMdEdtdmpCbXo4ZFlhaFVneHowVlcwMVlTOGJ1NUlyM1JWVEJJb2N5VlBYN3llcmh4VHJvLWdvRTgzWnJpWnJTNGpSU09VX05xYVBUSDZicDVmRTk1TVRGSDVVcnRYSUlISw?oc=5"
+        },
+        {
+          "key": "15c73aa148668e7b54",
+          "phase": "突发事件",
+          "published": "Sun, 06 Dec 2026 05:47:34 +0000",
+          "publisher": "thepaper.cn",
+          "rumor": false,
+          "source": "ThePaper.cn",
+          "stage": "突发事件",
+          "trusted": false,
+          "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFA2SkFoLTE5Yk9XLWpGYkJlZDUyMTh3aG0tWVlTR1h5VTYzbS0xbjVzSG9kamJlVUkxRFFDRDFzSU5ycjVIV0xoQU5kZ0RPRjJnVW9Wc0lVZUVjZENpTG5pSQ?oc=5"
+        },
+        {
+          "key": "4778e0276f9a992944",
+          "phase": "突发事件",
+          "published": "Sun, 06 Dec 2026 08:14:35 +0000",
+          "publisher": "m.sohu.com",
+          "rumor": false,
+          "source": "Sohu",
+          "stage": "突发事件",
+          "trusted": false,
+          "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQbkxpTkI4aUVZbE9IX09nbVlqTWJ1WVlybjJsM3VFaUVaSTAzcGdiRDVScFMtMXViV3ZxR1c1THp3Wkp3ZmVPdUc2eHZYc0V4bnVnc0ZZdjZJb3pGTWZNQjh3aFRKNVkxLWFnaUZWbTRSQXpqcmFYNXFyUnZFWERhMmFtU0ZjTFdT?oc=5"
+        }
+      ],
+      "stages": []
+    },
+    {
+      "anchors": [
+        "boosie",
+        "decision",
+        "makes",
+        "rapper",
+        "retirement",
+        "revelation",
+        "stunning"
+      ],
+      "concepts": [],
+      "first_seen": "Sun, 06 Dec 2026 11:02:16 +0000",
+      "id": "139dfdbbb5d6c2ba38",
+      "person": "詹姆斯",
+      "published": "Sun, 06 Dec 2026 07:14:00 +0000",
+      "reports": [
+        {
+          "key": "139dfdbbb5d6c2ba38",
+          "phase": "突发事件",
+          "published": "Sun, 06 Dec 2026 07:14:00 +0000",
+          "publisher": "aol.com",
+          "rumor": false,
+          "source": "AOL.com",
+          "stage": "突发事件",
+          "trusted": false,
+          "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPMzFESnFTU2lQZHFndTdhWjd5REZhdWlWcjd1bmE4Q3Z3Q2xTTnpxQlY5R2dLdGZoSVhGV0ZuakhoZWJXM3ljdHN0UHZvY0JtQzZGd2VBNkNGQUFlQXVXejhiVWR1akJTRFFyZkkyWFgwTnhsUk54blo3aTJZeTVXeFJhUWtrT2NzY3VJ?oc=5"
+        }
+      ],
+      "stages": []
+    },
+    {
+      "anchors": [
+        "aged",
+        "chicago",
+        "devastated",
+        "dies",
+        "left",
+        "med",
+        "stars",
+        "tragically"
+      ],
+      "concepts": [],
+      "first_seen": "Sun, 06 Dec 2026 11:02:16 +0000",
+      "id": "2b45e31845a56f16aa",
+      "person": "Marlyne Barrett",
+      "published": "Sun, 06 Dec 2026 08:26:00 +0000",
+      "reports": [
+        {
+          "key": "2b45e31845a56f16aa",
+          "phase": "突发事件",
+          "published": "Sun, 06 Dec 2026 08:26:00 +0000",
+          "publisher": "mirror.co.uk",
+          "rumor": false,
+          "source": "The Mirror",
+          "stage": "突发事件",
+          "trusted": false,
+          "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPbkhQd2xlajFnU2lDeUFKbzFhZ0hENXVDdmJlb0FzNGsydDZFQ1hvNGEtRlJBVndRTkdZUTFPZ001OXRZX2xaWnNNLVZUX24yWmtNSS0wY29sajNVRFhvVG5iOHFwbnh6V3l2NGlrT3BORDRLZWIyTm5yQ21WNy1Tb044cmNCNmhIWXlESFZR0gGTAUFVX3lxTFBqVERjOWplUzh2Mnptei1fVGlDZkpfcDVEc2M0c21aQ19NVzlaNXNRejZ4dndJVVBGZnNxQ0VQTzhNSV9tQnFYWVZ1TTBIODhpcGpwZzN4aFljZE9YTi10bXJfbVJYajlDb0JOMnNzcUtNdTM5YkxhamxzNUREWWY3U0lpRUE4RDJlOHpORC0teE1Daw?oc=5"
+        }
+      ],
+      "stages": []
     }
   ],
   "initialized": true,
-  "last_run": "Sun, 06 Dec 2026 02:50:48 +0000",
+  "last_run": "Sun, 06 Dec 2026 11:02:16 +0000",
   "seen": [
     "03038cc5992eba28c0",
     "0a15cae305063cf406",
