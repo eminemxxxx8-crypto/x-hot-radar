@@ -1119,10 +1119,169 @@
         }
       ],
       "stages": []
+    },
+    {
+      "anchors": [
+        "alone",
+        "columbus",
+        "fired",
+        "home",
+        "never"
+      ],
+      "concepts": [],
+      "first_seen": "Mon, 07 Dec 2026 01:13:24 +0000",
+      "id": "b5ab8b1259585cd031",
+      "person": "Said Director Chris",
+      "published": "Sun, 06 Dec 2026 20:35:44 +0000",
+      "reports": [
+        {
+          "key": "b5ab8b1259585cd031",
+          "phase": "道歉回应",
+          "published": "Sun, 06 Dec 2026 20:35:44 +0000",
+          "publisher": "tmz.com",
+          "rumor": false,
+          "source": "TMZ",
+          "stage": "道歉回应",
+          "trusted": false,
+          "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOeVBMOWFHVVhxdTF4aENkckhIY0tZQ3pseURSNTJ6cVZYUHlMc0cySWJtUmp5TmtrR3lXZUxGS1BpVVVwaWJPMlB2WS10VjlNUTg1Z0ZaWDJUaTFGWlZUY2ZXd3BDZjJPc0pzYlQwQVRQTEQ0dzFfeHduSU45VFpEMGlzc1Fac3ZXa24w?oc=5"
+        }
+      ],
+      "stages": []
+    },
+    {
+      "anchors": [
+        "alone",
+        "chris",
+        "columbus",
+        "firing",
+        "him",
+        "home",
+        "never"
+      ],
+      "concepts": [],
+      "first_seen": "Mon, 07 Dec 2026 01:13:24 +0000",
+      "id": "1b82b38f06b0be5e34",
+      "person": "Daniel Roebuck",
+      "published": "Sun, 06 Dec 2026 21:56:15 +0000",
+      "reports": [
+        {
+          "key": "1b82b38f06b0be5e34",
+          "phase": "道歉回应",
+          "published": "Sun, 06 Dec 2026 21:56:15 +0000",
+          "publisher": "tribune.com.pk",
+          "rumor": false,
+          "source": "The Express Tribune",
+          "stage": "道歉回应",
+          "trusted": false,
+          "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNWG9UN19NekRndHhJbUhvM3VkcWtZazFzVFJwSk9vN1RqT0ZpSVBFdGdFUHQzWmphZnVtSk90N0l0ZHlPc0pDSXBYR3B0UDV5QkNsRXpvTWhyU3oxMTRVanFtTHNkVUZDQUxPeWMwTHJHN01KTGNRcXFTTVhxZGNLOFVpcWZxZkxsb0VPZDBLOXB6NmFaSXBWcnNZUW8tc19HYzBsd3BqX3Q0MWRPQmNWNDhvUVFqZ0JEZVBFedIBxAFBVV95cUxNcFF6aDhsRmI3LUxwQnllQmJpNk93b045NE1vcjNxajA4M3B1dkJ4aGJDZVVfUVlrYlJMUXZHdHNIMFFXbE5MNEtpY0ZJZEdFZThVcXh2dlBGemtTU2gwalJ1NjBFcWtzT2pGaDFFQ0loWThfVks2b0puYzFjQ0pyVlFRQXZzaHBfVXFHdVp4aTQyTFhINXo5YTRzMmlLa2llcE1QS3VJNEhPRE1Kbk9xZG5OTlZIeDB0c2tVTGFrXzBCVVNj?oc=5"
+        }
+      ],
+      "stages": []
+    },
+    {
+      "anchors": [
+        "adnan",
+        "claim",
+        "favoured",
+        "jastaniah",
+        "referee",
+        "retracts"
+      ],
+      "concepts": [],
+      "first_seen": "Mon, 07 Dec 2026 01:13:24 +0000",
+      "id": "5256ae7a1c682729fb",
+      "person": "C罗",
+      "published": "Sun, 06 Dec 2026 23:02:00 +0000",
+      "reports": [
+        {
+          "key": "5256ae7a1c682729fb",
+          "phase": "道歉回应",
+          "published": "Sun, 06 Dec 2026 23:02:00 +0000",
+          "publisher": "m.dongqiudi.com",
+          "rumor": false,
+          "source": "懂球帝",
+          "stage": "道歉回应",
+          "trusted": false,
+          "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE4xMmdzdzFkYXF4ai1NT0s5VXlkOUk1b0lXNUZOaHhjTG1nTjloVFdIRzFUa21Zd1kxRFcyRmhpNndMam43U3RtZ2VKUy0walE?oc=5"
+        }
+      ],
+      "stages": []
+    },
+    {
+      "anchors": [
+        "亚收",
+        "偏袒",
+        "公开",
+        "判偏",
+        "回裁",
+        "塔尼",
+        "尼亚",
+        "并公",
+        "开道",
+        "指控",
+        "控并",
+        "收回",
+        "斯塔",
+        "新闻",
+        "球新",
+        "裁判",
+        "贾斯",
+        "足球",
+        "道歉"
+      ],
+      "concepts": [],
+      "first_seen": "Mon, 07 Dec 2026 01:13:24 +0000",
+      "id": "b46b8ab49839966eda",
+      "person": "C罗",
+      "published": "Sun, 06 Dec 2026 23:02:00 +0000",
+      "reports": [
+        {
+          "key": "b46b8ab49839966eda",
+          "phase": "道歉回应",
+          "published": "Sun, 06 Dec 2026 23:02:00 +0000",
+          "publisher": "m.dongqiudi.com",
+          "rumor": false,
+          "source": "懂球帝",
+          "stage": "道歉回应",
+          "trusted": false,
+          "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBvSnNRTWNadEk2bDd5RmQ2Y1Fldy1aWS1tTUtueHl3VFhobGhFSXhuWkpYZU80U2xJVnZVc1VHb1lSQXBSQlctX05QN1RKZw?oc=5"
+        }
+      ],
+      "stages": []
+    },
+    {
+      "anchors": [
+        "bringing",
+        "disposal",
+        "dog",
+        "pet",
+        "plates",
+        "restaurant",
+        "resulting"
+      ],
+      "concepts": [],
+      "first_seen": "Mon, 07 Dec 2026 01:13:24 +0000",
+      "id": "4797ac268be5a29a24",
+      "person": "Faces Backlash",
+      "published": "Sun, 06 Dec 2026 23:18:11 +0000",
+      "reports": [
+        {
+          "key": "4797ac268be5a29a24",
+          "phase": "争议线索",
+          "published": "Sun, 06 Dec 2026 23:18:11 +0000",
+          "publisher": "news.sbs.co.kr",
+          "rumor": false,
+          "source": "SBS 뉴스",
+          "stage": "争议线索",
+          "trusted": false,
+          "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1CdE5DTmF3ODBTRXpGWHozZ1Vkbi1RR3hJc0lyZDhvT2JpdFJrbUowcXlDcVR2WHJuMFBxVGRza0RKZjNaNVVoU3JVQ1VnTHJKVmZiMng0RFdwVk5LVkhQcnNobG1YMUREc2VaSTNB0gFmQVVfeXFMT0VBSHB6QThXZUZHNWhQRUM3TU9ra0RuTDdXeE5RRlFzR3ZmTmRiZUktQkVackJoWVhOWTduU21IMHBWMjVJOUlMYTFxeWZIZVI1OFFxT2Q1VXVfYWxzT1JibWZMOHd3?oc=5"
+        }
+      ],
+      "stages": []
     }
   ],
   "initialized": true,
-  "last_run": "Sun, 06 Dec 2026 19:12:01 +0000",
+  "last_run": "Mon, 07 Dec 2026 01:13:24 +0000",
   "seen": [
     "03038cc5992eba28c0",
     "0a15cae305063cf406",
