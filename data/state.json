@@ -2,145 +2,6 @@
   "events": [
     {
       "anchors": [
-        "baby",
-        "baggy",
-        "bump",
-        "chiefs",
-        "claims",
-        "hiding",
-        "michele",
-        "questions",
-        "spark",
-        "sweater",
-        "tafoya"
-      ],
-      "concepts": [],
-      "first_seen": "Sat, 05 Dec 2026 21:51:00 +0000",
-      "id": "e51bcbc5fa2d382af7",
-      "person": "泰勒斯威夫特",
-      "published": "Sat, 05 Dec 2026 15:28:25 +0000",
-      "reports": [
-        {
-          "key": "e51bcbc5fa2d382af7",
-          "phase": "争议线索",
-          "published": "Sat, 05 Dec 2026 15:28:25 +0000",
-          "publisher": "fashiontimes.co.uk",
-          "rumor": false,
-          "source": "Fashion Times UK",
-          "stage": "争议线索",
-          "trusted": false,
-          "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQZW1qMmhjejBYQlZHWHNobDJDR2xxQkxsVTNWdUktcUV2SnN6eGthMlRrSUtwSlhQa3dlN2dzWElIcVZralJDVzgtNHc3dER4RXd1QXA1WHpCUnhrVHIxVnoxZXZmMEhaMUdFQzdEYlJiT0lrLVA1ZmV2Wi1ySUw4aXRsaVRUOTZOWjUzV0w0WS1ldw?oc=5"
-        }
-      ],
-      "stages": []
-    },
-    {
-      "anchors": [
-        "atletico",
-        "diego",
-        "madrid",
-        "manager",
-        "remarks",
-        "simeone"
-      ],
-      "concepts": [],
-      "first_seen": "Sat, 05 Dec 2026 21:51:00 +0000",
-      "id": "396d2a268896255b50",
-      "person": "亚马尔",
-      "published": "Sat, 05 Dec 2026 15:42:27 +0000",
-      "reports": [
-        {
-          "key": "396d2a268896255b50",
-          "phase": "道歉回应",
-          "published": "Sat, 05 Dec 2026 15:42:27 +0000",
-          "publisher": "chosun.com",
-          "rumor": false,
-          "source": "조선일보",
-          "stage": "道歉回应",
-          "trusted": false,
-          "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPWE5qYUw5WEZCS2xEWkRtVGYwUjRObWh5Q25lV19DMkhVRWRHQXktaWQ1LXl4TXRrdjhRWmRuamo2cl9USGFWMVY5Uy0wVWVpVnQ3MmxfOEU0X1BuZFptV1pmMkNVS1dyVWZhS2Z6VzlpZElFT0tzVE8zR0pKaUJ2UWdXaDE4QQ?oc=5"
-        }
-      ],
-      "stages": []
-    },
-    {
-      "anchors": [
-        "mnewstv",
-        "争议",
-        "体制",
-        "内艺",
-        "制内",
-        "嘲讽",
-        "团引",
-        "声演",
-        "引争",
-        "术团",
-        "演员",
-        "相声",
-        "约谈",
-        "艺术",
-        "被约",
-        "讽体",
-        "谈嘲"
-      ],
-      "concepts": [],
-      "first_seen": "Sat, 05 Dec 2026 21:51:00 +0000",
-      "id": "776346903077b834b5",
-      "person": "郭德纲",
-      "published": "Sat, 05 Dec 2026 16:46:38 +0000",
-      "reports": [
-        {
-          "key": "776346903077b834b5",
-          "phase": "争议线索",
-          "published": "Sat, 05 Dec 2026 16:46:38 +0000",
-          "publisher": "mnewstv.com",
-          "rumor": false,
-          "source": "MNewsTV",
-          "stage": "争议线索",
-          "trusted": false,
-          "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE4teXg2R29JNkx4cHZTTkl6NHhFa0pZWXNiYVdFMG1ZZzVsTUQtRDhBOGFfeUNaSDZaajN6eV84SVJSNTBxa2ZWdHNBM1I0dnRZS2c?oc=5"
-        }
-      ],
-      "stages": []
-    },
-    {
-      "anchors": [
-        "babies",
-        "don",
-        "even",
-        "katie",
-        "kids",
-        "lots",
-        "miller",
-        "own",
-        "pregnancy",
-        "rumors",
-        "urging",
-        "watch",
-        "your"
-      ],
-      "concepts": [],
-      "first_seen": "Sat, 05 Dec 2026 21:51:00 +0000",
-      "id": "72a52cfad50538db71",
-      "person": "泰勒斯威夫特",
-      "published": "Sat, 05 Dec 2026 20:43:04 +0000",
-      "reports": [
-        {
-          "key": "72a52cfad50538db71",
-          "phase": "争议线索",
-          "published": "Sat, 05 Dec 2026 20:43:04 +0000",
-          "publisher": "aol.com",
-          "rumor": false,
-          "source": "AOL.com",
-          "stage": "争议线索",
-          "trusted": false,
-          "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPWFE4VTlGR0FnNnQzWlBoRDB1T2ItRXBRcEcwZGNaYnowSVF0Mm5ON3VZRU1nOXBvTTVMRDBBcHI2V2tJNTVncHo2LTZMbFZFeEhQR0hEQUwzSHBTRzZ6dUF2ejQxMDJzbzFlQXNIQ0VENFYyeW1DeTdRREk2UGRkcnhyTWE?oc=5"
-        }
-      ],
-      "stages": []
-    },
-    {
-      "anchors": [
         "ali",
         "case",
         "fateh",
@@ -1943,6 +1804,17 @@
           "stage": "法律进展",
           "trusted": false,
           "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5MNWJFMDNpbW1wa3RTaVBJclZ6SHpKdWIwazV3NDFKQkhGMXFfXzNMLVFzaTFkcllEWFNDQUs4clhpSFlLLXZWMWFsRzVqV3VKSW02UWF4d1NIMmtkYlpBOXRnVGFwUWpTbDdYbXdKNGRlOVVHTGNiOVZCTURTQms?oc=5"
+        },
+        {
+          "key": "71a1311e5f50e2807f",
+          "phase": "法律进展:起诉",
+          "published": "Wed, 09 Dec 2026 01:28:00 +0000",
+          "publisher": "eet-china.com",
+          "rumor": false,
+          "source": "电子工程专辑EE Times China",
+          "stage": "法律进展",
+          "trusted": false,
+          "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBvUGRYSHBTZ1RHNXMxNmdETWRIazQzZUJNUkdvT2FrWXkyXzhsUTZNTWF3bkRxQnNWNHhQM0p6S1ZsRG9vcTRTVlI5U3VoaDI5Q1Zj?oc=5"
         }
       ],
       "stages": []
@@ -2072,6 +1944,17 @@
           "stage": "突发事件",
           "trusted": false,
           "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFB0b3ZnbzRZWWhpRjhlT1d2VDhxNkxQcXZ2THByM2NZWkZaaFJmTDZMdVNIZjU5UDdpV2pTSDJCMGhtbkQtbnJGdWdBZlNCNmJjSzk4aHhPWGtmT08yOGNrZWJVd1Q0cmti?oc=5"
+        },
+        {
+          "key": "7e2b6b3af7d4ca7b24",
+          "phase": "突发事件",
+          "published": "Tue, 08 Dec 2026 21:00:00 +0000",
+          "publisher": "si.com",
+          "rumor": false,
+          "source": "Sports Illustrated",
+          "stage": "突发事件",
+          "trusted": false,
+          "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNdVVFU21fcjRqaHViUUpaWE5WdHNzT3FtRUg4dnlYMnB4OWVZRnZBU0l5SVo3S2phX2xXRnZNMm1mOEFYYnNFdER2SlZLd1prVjRuZHhuU3c4VzgzcVYyTjhESGk2M2Z5b1VfM3BMUU5pZHRCcjRXdUVDTDBnNmItcV9uRHBBUQ?oc=5"
         }
       ],
       "stages": []
@@ -2628,10 +2511,255 @@
         }
       ],
       "stages": []
+    },
+    {
+      "anchors": [
+        "concerns",
+        "criticism",
+        "global",
+        "hamilton",
+        "hunger",
+        "lewis"
+      ],
+      "concepts": [],
+      "first_seen": "Wed, 09 Dec 2026 05:11:55 +0000",
+      "id": "643cef292ac1bcf27c",
+      "person": "马斯克",
+      "published": "Tue, 08 Dec 2026 21:55:58 +0000",
+      "reports": [
+        {
+          "key": "643cef292ac1bcf27c",
+          "phase": "公开回应",
+          "published": "Tue, 08 Dec 2026 21:55:58 +0000",
+          "publisher": "aa.com.tr",
+          "rumor": false,
+          "source": "Anadolu Ajansı",
+          "stage": "公开回应",
+          "trusted": false,
+          "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQN0JrSnd5YlNIT0UtckNKUGhBZzFNWFRZanQ1OGNDUGhSNEFkNWJpelhFM3d3RkIzMnNvaW1VaTNXbTQxSFdKN2JmMVZBSzVyejV0RTBaMjdnbHZ6M3pCa0d4RzNFTDRwOFhXU3p0RXJzUUNiRWdpUmszeUN5WXlJOXVDUEVlMEdUbnliaXk4SktLYV9VZ3RpVm1qM1JaTkRFUV9zVV9ReFdMSVFxVVNxYVJNMVd2Zw?oc=5"
+        }
+      ],
+      "stages": []
+    },
+    {
+      "anchors": [
+        "apologetic",
+        "goal",
+        "nassr",
+        "teammate"
+      ],
+      "concepts": [],
+      "first_seen": "Wed, 09 Dec 2026 05:11:55 +0000",
+      "id": "543e4db916706a9328",
+      "person": "C罗",
+      "published": "Tue, 08 Dec 2026 22:43:00 +0000",
+      "reports": [
+        {
+          "key": "543e4db916706a9328",
+          "phase": "公开回应",
+          "published": "Tue, 08 Dec 2026 22:43:00 +0000",
+          "publisher": "ESPN",
+          "rumor": false,
+          "source": "ESPN",
+          "stage": "公开回应",
+          "trusted": true,
+          "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNR3NGMXN4V0M3TFp5RVhEejB4RWl1UTZhZF9ZS3FuRkN2ZjMtM2MwWUtLMXFUV2ZsTHFNTVZab0gzc1BaVmwzMkRlYzhndXNKS0V6MS1ndmFTaWlWR1JrSlBXSWpNN1JLTHI1eG9mcVg4SktLcXQ5WHhQcUJtaU8xRlVkeDZMOUxRQmF5bGVRNzRSdjhIX3lzTmt3?oc=5"
+        }
+      ],
+      "stages": []
+    },
+    {
+      "anchors": [
+        "利雅",
+        "加姆",
+        "取胜",
+        "后向",
+        "姆迪",
+        "得胜",
+        "新闻",
+        "时破",
+        "球新",
+        "破门",
+        "胜利",
+        "补时",
+        "足球",
+        "迪补",
+        "道歉",
+        "门后",
+        "雅得"
+      ],
+      "concepts": [],
+      "first_seen": "Wed, 09 Dec 2026 05:11:55 +0000",
+      "id": "adb6916ff2723340ab",
+      "person": "C罗",
+      "published": "Tue, 08 Dec 2026 23:47:00 +0000",
+      "reports": [
+        {
+          "key": "adb6916ff2723340ab",
+          "phase": "道歉回应",
+          "published": "Tue, 08 Dec 2026 23:47:00 +0000",
+          "publisher": "m.dongqiudi.com",
+          "rumor": false,
+          "source": "懂球帝",
+          "stage": "道歉回应",
+          "trusted": false,
+          "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE5aT01EOW5kcFRKai1nUjA2Rnp5T3NlMnk1UmxMYmlybGdQVHh3OHdMT1pjZVZRZEZtZllMaUdjc2RLUEdYNHRqQWtaZ25vZw?oc=5"
+        }
+      ],
+      "stages": []
+    },
+    {
+      "anchors": [
+        "alexis",
+        "comments",
+        "demeaning",
+        "husband",
+        "ohanian",
+        "reddit",
+        "serena",
+        "williams"
+      ],
+      "concepts": [],
+      "first_seen": "Wed, 09 Dec 2026 05:11:55 +0000",
+      "id": "f02e2bb089f87c32b8",
+      "person": "泰勒斯威夫特",
+      "published": "Tue, 08 Dec 2026 23:49:13 +0000",
+      "reports": [
+        {
+          "key": "f02e2bb089f87c32b8",
+          "phase": "公开回应",
+          "published": "Tue, 08 Dec 2026 23:49:13 +0000",
+          "publisher": "yahoo.com",
+          "rumor": false,
+          "source": "Yahoo",
+          "stage": "公开回应",
+          "trusted": false,
+          "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxObHpzbkpfaDVHTGdFQnZkTkJlNGVma003SXZyRjhDcDhsYlBPc2VkbXowV280eE5YdUFrU3hPWWtkbDBYQzFJZ1BhVGx2TXFQdExzZTZEU3IyLXplNDFlMXRsT25YRlM1OHVwMmZ1X05xT2FubzlZNWlKRWdaVll3U0k3N1pHQTJFZzdidU5Scm1ub1dHQ1hvNVZWeXVVVEVFd3ctSk82UTY5TFFN?oc=5"
+        }
+      ],
+      "stages": []
+    },
+    {
+      "anchors": [
+        "going",
+        "hamilton",
+        "him",
+        "hypocrite",
+        "keep",
+        "lewis",
+        "speaking"
+      ],
+      "concepts": [],
+      "first_seen": "Wed, 09 Dec 2026 05:11:55 +0000",
+      "id": "02d684f6dd411dee14",
+      "person": "马斯克",
+      "published": "Wed, 09 Dec 2026 00:32:00 +0000",
+      "reports": [
+        {
+          "key": "02d684f6dd411dee14",
+          "phase": "公开回应",
+          "published": "Wed, 09 Dec 2026 00:32:00 +0000",
+          "publisher": "latimes.com",
+          "rumor": false,
+          "source": "Los Angeles Times",
+          "stage": "公开回应",
+          "trusted": false,
+          "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPaDJjWkpjNko5bnlrVlRxOWJNSmxjYjM3OEJxbnRFMFJNUzIxY280T2JUdDhxWlZBUXBXZjdPNWhUeUt2c2V5M1hCZTBoWHFJcWxwTkFsM3VRVTFZVmpHZGpVOTNSenZzVC1fZ2JhRGJYN2o5NWN6MVdvSHZQR2p6a01mN2Rya2NUcTcwQzZ4dDRweElxWU5xR29BN3JQYXktSmN2Qk9KOVNIOGFO?oc=5"
+        }
+      ],
+      "stages": []
+    },
+    {
+      "anchors": [
+        "争议",
+        "发争",
+        "引发",
+        "技术",
+        "术引",
+        "盗脸",
+        "脸技",
+        "融脸"
+      ],
+      "concepts": [],
+      "first_seen": "Wed, 09 Dec 2026 05:11:55 +0000",
+      "id": "d9fb026433e0ca2c91",
+      "person": "肖战",
+      "published": "Wed, 09 Dec 2026 01:52:59 +0000",
+      "reports": [
+        {
+          "key": "d9fb026433e0ca2c91",
+          "phase": "争议线索",
+          "published": "Wed, 09 Dec 2026 01:52:59 +0000",
+          "publisher": "ent.china.com",
+          "rumor": false,
+          "source": "中华网娱乐",
+          "stage": "争议线索",
+          "trusted": false,
+          "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1CWWhoakZpMWRWMWtzVG1aTVNwY1UzajVQWEhPQTc5YnV2cEZxS3BFWnpROUhlRHZBdDNITlFXRHNGUmFtcHhLeEd5S1c2VUV2a3NodWFJa3pVdlRvSFMwSVZmUG9uc3d3ankzelRLd3R1SGR4?oc=5"
+        }
+      ],
+      "stages": []
+    },
+    {
+      "anchors": [
+        "again",
+        "min",
+        "stalking",
+        "suspicion",
+        "woman"
+      ],
+      "concepts": [],
+      "first_seen": "Wed, 09 Dec 2026 05:11:55 +0000",
+      "id": "e74b790f434715db1b",
+      "person": "Hwang Jung",
+      "published": "Wed, 09 Dec 2026 02:55:00 +0000",
+      "reports": [
+        {
+          "key": "e74b790f434715db1b",
+          "phase": "法律进展:被捕",
+          "published": "Wed, 09 Dec 2026 02:55:00 +0000",
+          "publisher": "biz.chosun.com",
+          "rumor": false,
+          "source": "Chosunbiz",
+          "stage": "法律进展",
+          "trusted": false,
+          "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOWngtOThZcjY3VmhFR2FHVVRTSDZaaUVqNmQ5Qy1XMno0ZUwyMTJENTgwcy1zMDBPbXQxUDJpb00yMmtjVkVfWWxuMGlrNVc3VXFGOEV6WVU3UkwySnQ3ZUY5TGQ1TnRHQ1hDVjVkVndmRWF1cGdKNmlObVhDMjVJRzg3VllSaXIyOXV1V2FWb3UxMU4z0gGUAUFVX3lxTE5aeC05OFlyNjdWaEVHYUdVVFNINlppRWo2ZDlDLVcyejRlTDIxMkQ1ODBzLXMwME9tdDFQMmlvTTIya2NWRV9ZbG4waWs1VzdVcUY4RXpZVTdSTDJKdDdlRjlMZDVOdEdDWENWNWRWd2ZFYXVwZ0o2aU5tWEMyNUlHODdWWVJpcjI5dXVXYVZvdTExTjM?oc=5"
+        }
+      ],
+      "stages": []
+    },
+    {
+      "anchors": [
+        "case",
+        "firearms",
+        "involving",
+        "mastermind",
+        "punjab",
+        "woman"
+      ],
+      "concepts": [],
+      "first_seen": "Wed, 09 Dec 2026 05:11:55 +0000",
+      "id": "1592ddf8392fc31399",
+      "person": "Anjali Verma",
+      "published": "Wed, 09 Dec 2026 04:17:25 +0000",
+      "reports": [
+        {
+          "key": "1592ddf8392fc31399",
+          "phase": "法律进展:被捕",
+          "published": "Wed, 09 Dec 2026 04:17:25 +0000",
+          "publisher": "ndtv.com",
+          "rumor": false,
+          "source": "NDTV",
+          "stage": "法律进展",
+          "trusted": false,
+          "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNcHdZZ21HMzZrNjctZy1VQk9GVEh0N1pqNVhrcEQ0UzdoaWxJcmhWWFdmb0xLVTJQLVliSmpzTmw3a2JaOFZjTVNpd3N4WFR2Z3pBZ3JXUk5YMXdOam9EeU5IZWtSNDRUYjRVQnFLdVp6UWpOOF9Jb2Y2eHdPNGRiS3UxbmNWSzduaXNEcXVEM0VrZ3RQeHJSbTRsdnRfbnpZT2RnNlR6NkxteU0xLXVobjZ2SVlYWWtETURoR0RiQ0pZcEHSAcsBQVVfeXFMTlMwcDRLU3pwd3Nfc2I3M0I1OFZtZDdsYW1zbFhPQzNoNUtDZWtUNXBnODJkQUNCTnIydlR3b2txbHNpei1nNHhpQzlVYWJlLVR6d0I2NHk5RFJXNTRsMnJLY3N2NGJuOTNrSkV2Zi1jOWxEajZ5a2Y1V0ZYU214YXdKc0d4cjZHS2dnR2ZzR0hwQkhQZHdtQ3JuT3dZejQzNjB1UFFoM3htU2cwaGtUazgyOEJiZXZoTWJlZmNsVTFnd2FrTVFNTWJXTE0?oc=5"
+        }
+      ],
+      "stages": []
     }
   ],
   "initialized": true,
-  "last_run": "Tue, 08 Dec 2026 20:48:08 +0000",
+  "last_run": "Wed, 09 Dec 2026 05:11:55 +0000",
   "seen": [
     "03038cc5992eba28c0",
     "0a15cae305063cf406",
