@@ -2,164 +2,6 @@
   "events": [
     {
       "anchors": [
-        "ali",
-        "case",
-        "fateh",
-        "fraud",
-        "khan",
-        "million",
-        "named",
-        "rahat"
-      ],
-      "concepts": [],
-      "first_seen": "Sun, 06 Dec 2026 11:02:16 +0000",
-      "id": "d6a5f10bb5ebedf743",
-      "person": "Denies Allegations",
-      "published": "Sun, 06 Dec 2026 03:03:06 +0000",
-      "reports": [
-        {
-          "key": "d6a5f10bb5ebedf743",
-          "phase": "公开回应",
-          "published": "Sun, 06 Dec 2026 03:03:06 +0000",
-          "publisher": "tnnenglish.com",
-          "rumor": false,
-          "source": "Tribal News Network",
-          "stage": "公开回应",
-          "trusted": false,
-          "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQaW9sdF9scTFUMW9iUk04b3VSdkp3TG1VcUpBRHpRU0IzZ3dXWVRjTzNQU3NYdXd4RU5PN2F1akIzd3RRVXBWUUFpZElEcm1zNVY2c21iTzdWQ0RxaFVIOUh3V2dwcUdrY0JMbFRfZjhkT1pjTEswRFlZR1pDVzIyZmRHWEJjT3AtTmZBVjFSM01HbTA0LXZJaDlKSXpvanc2WXd4OA?oc=5"
-        }
-      ],
-      "stages": []
-    },
-    {
-      "anchors": [
-        "人厨",
-        "华人",
-        "厨师",
-        "去世",
-        "发声",
-        "市长",
-        "师去",
-        "约市",
-        "纽约",
-        "长发"
-      ],
-      "concepts": [],
-      "first_seen": "Sun, 06 Dec 2026 11:02:16 +0000",
-      "id": "fa464d116fdabcc232",
-      "person": "马斯克",
-      "published": "Sun, 06 Dec 2026 04:27:14 +0000",
-      "reports": [
-        {
-          "key": "fa464d116fdabcc232",
-          "phase": "突发事件",
-          "published": "Sun, 06 Dec 2026 04:27:14 +0000",
-          "publisher": "news.ifeng.com",
-          "rumor": false,
-          "source": "凤凰网",
-          "stage": "突发事件",
-          "trusted": false,
-          "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE1wMS1XbENoZzZCc1VxNHkzSnhZNzdPRlBvSEwzUUpyR3ZSeWx6R2dHLWpXbmFZc1hoLWRqM3Rqd1hzZHZ2V1hySUV4WTA?oc=5"
-        },
-        {
-          "key": "03b42fa00703f9c636",
-          "phase": "突发事件",
-          "published": "Sun, 06 Dec 2026 05:41:41 +0000",
-          "publisher": "finance.sina.com.cn",
-          "rumor": false,
-          "source": "新浪财经",
-          "stage": "突发事件",
-          "trusted": false,
-          "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1oUHVlY3RFU3pPaUxQblZMdEdtdmpCbXo4ZFlhaFVneHowVlcwMVlTOGJ1NUlyM1JWVEJJb2N5VlBYN3llcmh4VHJvLWdvRTgzWnJpWnJTNGpSU09VX05xYVBUSDZicDVmRTk1TVRGSDVVcnRYSUlISw?oc=5"
-        },
-        {
-          "key": "15c73aa148668e7b54",
-          "phase": "突发事件",
-          "published": "Sun, 06 Dec 2026 05:47:34 +0000",
-          "publisher": "thepaper.cn",
-          "rumor": false,
-          "source": "ThePaper.cn",
-          "stage": "突发事件",
-          "trusted": false,
-          "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFA2SkFoLTE5Yk9XLWpGYkJlZDUyMTh3aG0tWVlTR1h5VTYzbS0xbjVzSG9kamJlVUkxRFFDRDFzSU5ycjVIV0xoQU5kZ0RPRjJnVW9Wc0lVZUVjZENpTG5pSQ?oc=5"
-        },
-        {
-          "key": "4778e0276f9a992944",
-          "phase": "突发事件",
-          "published": "Sun, 06 Dec 2026 08:14:35 +0000",
-          "publisher": "m.sohu.com",
-          "rumor": false,
-          "source": "Sohu",
-          "stage": "突发事件",
-          "trusted": false,
-          "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQbkxpTkI4aUVZbE9IX09nbVlqTWJ1WVlybjJsM3VFaUVaSTAzcGdiRDVScFMtMXViV3ZxR1c1THp3Wkp3ZmVPdUc2eHZYc0V4bnVnc0ZZdjZJb3pGTWZNQjh3aFRKNVkxLWFnaUZWbTRSQXpqcmFYNXFyUnZFWERhMmFtU0ZjTFdT?oc=5"
-        }
-      ],
-      "stages": []
-    },
-    {
-      "anchors": [
-        "boosie",
-        "decision",
-        "makes",
-        "rapper",
-        "retirement",
-        "revelation",
-        "stunning"
-      ],
-      "concepts": [],
-      "first_seen": "Sun, 06 Dec 2026 11:02:16 +0000",
-      "id": "139dfdbbb5d6c2ba38",
-      "person": "詹姆斯",
-      "published": "Sun, 06 Dec 2026 07:14:00 +0000",
-      "reports": [
-        {
-          "key": "139dfdbbb5d6c2ba38",
-          "phase": "突发事件",
-          "published": "Sun, 06 Dec 2026 07:14:00 +0000",
-          "publisher": "aol.com",
-          "rumor": false,
-          "source": "AOL.com",
-          "stage": "突发事件",
-          "trusted": false,
-          "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPMzFESnFTU2lQZHFndTdhWjd5REZhdWlWcjd1bmE4Q3Z3Q2xTTnpxQlY5R2dLdGZoSVhGV0ZuakhoZWJXM3ljdHN0UHZvY0JtQzZGd2VBNkNGQUFlQXVXejhiVWR1akJTRFFyZkkyWFgwTnhsUk54blo3aTJZeTVXeFJhUWtrT2NzY3VJ?oc=5"
-        }
-      ],
-      "stages": []
-    },
-    {
-      "anchors": [
-        "aged",
-        "chicago",
-        "devastated",
-        "dies",
-        "left",
-        "med",
-        "stars",
-        "tragically"
-      ],
-      "concepts": [],
-      "first_seen": "Sun, 06 Dec 2026 11:02:16 +0000",
-      "id": "2b45e31845a56f16aa",
-      "person": "Marlyne Barrett",
-      "published": "Sun, 06 Dec 2026 08:26:00 +0000",
-      "reports": [
-        {
-          "key": "2b45e31845a56f16aa",
-          "phase": "突发事件",
-          "published": "Sun, 06 Dec 2026 08:26:00 +0000",
-          "publisher": "mirror.co.uk",
-          "rumor": false,
-          "source": "The Mirror",
-          "stage": "突发事件",
-          "trusted": false,
-          "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPbkhQd2xlajFnU2lDeUFKbzFhZ0hENXVDdmJlb0FzNGsydDZFQ1hvNGEtRlJBVndRTkdZUTFPZ001OXRZX2xaWnNNLVZUX24yWmtNSS0wY29sajNVRFhvVG5iOHFwbnh6V3l2NGlrT3BORDRLZWIyTm5yQ21WNy1Tb044cmNCNmhIWXlESFZR0gGTAUFVX3lxTFBqVERjOWplUzh2Mnptei1fVGlDZkpfcDVEc2M0c21aQ19NVzlaNXNRejZ4dndJVVBGZnNxQ0VQTzhNSV9tQnFYWVZ1TTBIODhpcGpwZzN4aFljZE9YTi10bXJfbVJYajlDb0JOMnNzcUtNdTM5YkxhamxzNUREWWY3U0lpRUE4RDJlOHpORC0teE1Daw?oc=5"
-        }
-      ],
-      "stages": []
-    },
-    {
-      "anchors": [
         "boosie",
         "claims",
         "him",
@@ -1955,6 +1797,17 @@
           "stage": "突发事件",
           "trusted": false,
           "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNdVVFU21fcjRqaHViUUpaWE5WdHNzT3FtRUg4dnlYMnB4OWVZRnZBU0l5SVo3S2phX2xXRnZNMm1mOEFYYnNFdER2SlZLd1prVjRuZHhuU3c4VzgzcVYyTjhESGk2M2Z5b1VfM3BMUU5pZHRCcjRXdUVDTDBnNmItcV9uRHBBUQ?oc=5"
+        },
+        {
+          "key": "ebc5becbef3442c0f2",
+          "phase": "突发事件",
+          "published": "Wed, 09 Dec 2026 13:33:41 +0000",
+          "publisher": "goal.com",
+          "rumor": false,
+          "source": "Goal.com",
+          "stage": "突发事件",
+          "trusted": false,
+          "url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxOcHBaZzZOT1dxOW1YV1h1bjdpYlY0OERmWm5ZOFVXaWJ5VlN2ZmtLWVVhVmhpbDd6d1lVNFZUWDNJWVozc3lXdjdCSTBXSWVMZklfNFFaQTRyNVJ2bGgzQmVUaXEyTWdCay03dGtfNGs5ZlZWTGMxWVJtQ3RCNVo2TjdWNWFiVHU3bHdMa0lPWDRwaV9kQ2lWcWlxbHpLbWF2eWplTjdGN0RXV290bTNPNm9BRGZoVXBTYWdBUVFhTUZZbVU3Z0FJb1c5Z0xNc2tmbzBtWUkzY1prWERqOG9xX2JwdVZKU3c4azRnUGVoaGViOEJfQXc?oc=5"
         }
       ],
       "stages": []
@@ -2564,6 +2417,17 @@
           "stage": "公开回应",
           "trusted": true,
           "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNR3NGMXN4V0M3TFp5RVhEejB4RWl1UTZhZF9ZS3FuRkN2ZjMtM2MwWUtLMXFUV2ZsTHFNTVZab0gzc1BaVmwzMkRlYzhndXNKS0V6MS1ndmFTaWlWR1JrSlBXSWpNN1JLTHI1eG9mcVg4SktLcXQ5WHhQcUJtaU8xRlVkeDZMOUxRQmF5bGVRNzRSdjhIX3lzTmt3?oc=5"
+        },
+        {
+          "key": "9a2e022563a0c8b6d5",
+          "phase": "道歉回应",
+          "published": "Wed, 09 Dec 2026 07:15:19 +0000",
+          "publisher": "indiatoday.in",
+          "rumor": false,
+          "source": "India Today",
+          "stage": "道歉回应",
+          "trusted": false,
+          "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQSUlueE9hVEI1SEtmcVB5VEY3VWEzVUFkSVo0VHA4STl4d0dQeFl1Z0N3QW42N3J4V2xtelBsNUVET1FReXR2aW5vclNxbVpQbGU1Vzh4SXVILXBxelRYTjJXZC1RT3VNUUs1U3lmYjBjVFZNNUJnRG1xdWJFZ2lhTjFGZEZUa0R2WmEzZ05pNnBoSFBsc090YzRZMzRrMy15U2owY0Zta2ZwT1U1Z3fSAbMBQVVfeXFMT3BacnhiWHhzaWVpb0tMSXNxRWx2Vm5pRkhNeTBTcU5IYVFvdjFlTzc0anY0UXBFeUpROW1abldzMk4zaEt6aXRmeEdObGh1MlR5cEFhVWVyeU1nRk9KQU9oZ3pIMXF6b001bFNoYV91YW9DZFd4VTM0c2FPUEU3dEgxaG9kVWtMM2FMX3FnWFJtNGhpMjJiOHRGMGpIcXRDdWlhNGxLbGMzZTh0bTVENy1Pbm8?oc=5"
         }
       ],
       "stages": []
@@ -2665,6 +2529,17 @@
           "stage": "公开回应",
           "trusted": false,
           "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPaDJjWkpjNko5bnlrVlRxOWJNSmxjYjM3OEJxbnRFMFJNUzIxY280T2JUdDhxWlZBUXBXZjdPNWhUeUt2c2V5M1hCZTBoWHFJcWxwTkFsM3VRVTFZVmpHZGpVOTNSenZzVC1fZ2JhRGJYN2o5NWN6MVdvSHZQR2p6a01mN2Rya2NUcTcwQzZ4dDRweElxWU5xR29BN3JQYXktSmN2Qk9KOVNIOGFO?oc=5"
+        },
+        {
+          "key": "47a5e7935e0d3335ff",
+          "phase": "公开回应",
+          "published": "Wed, 09 Dec 2026 12:27:04 +0000",
+          "publisher": "sports.yahoo.com",
+          "rumor": false,
+          "source": "Yahoo Sports",
+          "stage": "公开回应",
+          "trusted": false,
+          "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNbXdwT2pZOUJEQkd2WENKMElrVUlfeUZ0ajhDNkhMU2NTQk9COHFNbVI5ajFlc29KZy1OQXRlZ01ZQlRGTV9uME5OSUZEV0FSVkZRVnprVnhoNEpHN1A2alpIWFFva3BrWGFvRm9IYTZlRUw5eWtCWmlLYUdOUi1SQ01IaFdrc2YyQ0x0TmxQcw?oc=5"
         }
       ],
       "stages": []
@@ -2756,10 +2631,256 @@
         }
       ],
       "stages": []
+    },
+    {
+      "anchors": [
+        "embarrassed",
+        "heartwarming",
+        "instead",
+        "message",
+        "old",
+        "sends",
+        "teammate",
+        "who",
+        "year"
+      ],
+      "concepts": [],
+      "first_seen": "Wed, 09 Dec 2026 18:58:50 +0000",
+      "id": "e22891f47967db7be3",
+      "person": "C罗",
+      "published": "Wed, 09 Dec 2026 10:26:00 +0000",
+      "reports": [
+        {
+          "key": "e22891f47967db7be3",
+          "phase": "道歉回应",
+          "published": "Wed, 09 Dec 2026 10:26:00 +0000",
+          "publisher": "timesofindia.indiatimes.com",
+          "rumor": false,
+          "source": "The Times of India",
+          "stage": "道歉回应",
+          "trusted": false,
+          "url": "https://news.google.com/rss/articles/CBMi0gJBVV95cUxOS0hzQnJCTzJJb3FnVHdYRlBwb040cTNGalg5algycG4xbzZTbWVVcEtiUDNZT2pjZlRuSkN5WHR2ejZpSjNXTlZCQWU3NlNSZTNwTWlPWHA3WW5TNXVIeDJBMUh0Z3d2NTl3bmx6Mmg1QzdSTi00NDBndnNqRkVfWjF5WnhIYUpPaWRzN1ZVejV2ZHNjZElPTlJSMnZkX3AzMkpDcjU1d2trNGotVVFYejlSUHlzLXl2a3IzQlZrNEc4N1J4Q09KLURLUmhndTVFUXoxc19OSU9oYXZCNTRFS3h2b2htS0tEZnUyYTdJQ3JWUWdNUXIydEhTQlpiX1ZjbTdBT1hGcUxLZFhyZmVSTmk3U3Z4ck9mSUFNYi16clJ6SDdwTGd0b3Zmamx5Z2xaNWZ1blNhVVA3OWlqOFhva1Y1OVdld1p3cWhUYzdhcG1Vd9IB1wJBVV95cUxQV0p0Zms2QXM4bUZ5NGlFMXR6dEw2ZTg1YWxPVW5iZDQzSXkyTjBJTlo4a2EzYmUxbS05OU5CUXhPbHd5ZXJzMXJLS3c4cnZTd0RjaUVJRmgya2R5RkVZZU4td3V0eGhLQzBEUnVCN21mTkduWWE5NVNsdklaYzBveDNQd1RZbUFkZUEya1NlQUMwMHRRaXRxb2t3YjcxSm1nWjJoMkpVV3pFQU5Jc3pzcjVJMkl3VXltQk5TQ1lkdGpLdnhYd3lURm14RUFWbUU2NzRYMVpDVUVJT3hvY3ByQWVEZjdLWFlsbnlBYjJVbUpjLUhFVUdVcmNlN1pFZHF2MEtEUkkyU081RURfWUs4TjhwNWNhYUtUOGh0TGpVVmxsTGpBVHBBNk5nX25FU0FfeU5Udkw0amMtN3lWYmNBSmVCZVhoaFRfREg4c1lOTGFwMDFFbTJF?oc=5"
+        }
+      ],
+      "stages": []
+    },
+    {
+      "anchors": [
+        "husband",
+        "son"
+      ],
+      "concepts": [],
+      "first_seen": "Wed, 09 Dec 2026 18:58:50 +0000",
+      "id": "5477b4cf372a35e653",
+      "person": "Naseebo Lal",
+      "published": "Wed, 09 Dec 2026 10:34:08 +0000",
+      "reports": [
+        {
+          "key": "5477b4cf372a35e653",
+          "phase": "法律进展:被捕",
+          "published": "Wed, 09 Dec 2026 10:34:08 +0000",
+          "publisher": "thepakistanconnect.com",
+          "rumor": false,
+          "source": "Pakistan Connect",
+          "stage": "法律进展",
+          "trusted": false,
+          "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE0zaVFsYUpibnZkNWdvTkZrbmtTbVhrZDZlMlpuZ2VFd0EzQm5CTUNGRE5YQXUybkpkc2FLWmRBcU5iZW13VUFOd0ItRlZxZU14WnFGNERYQWFPSmVSWDI2QktpOXVNSldpUDA0YUNmN2Q0Y1d2V0JwYTBoa3M?oc=5"
+        },
+        {
+          "key": "86b0a838fee4b350a8",
+          "phase": "法律进展:被捕",
+          "published": "Wed, 09 Dec 2026 11:16:20 +0000",
+          "publisher": "bloompakistan.com",
+          "rumor": false,
+          "source": "Bloom Pakistan",
+          "stage": "法律进展",
+          "trusted": false,
+          "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9lUko4UXkwck1DNDJIUGlxeUxYLVY0VjJOWndWQ2R1bVRSOUVxbU5RYkI5RnQ5VFN3OHBKakgxRDdPcS1DTnJ2TzJBYlhJS2dYbkE4MUtLZUZlcGhRWXFMa19aQ1pQcXRxMVFfTU5OUTlIM0dJdWRXbTUxQQ?oc=5"
+        },
+        {
+          "key": "ca8a89529cc84b4203",
+          "phase": "法律进展:被捕",
+          "published": "Wed, 09 Dec 2026 12:18:17 +0000",
+          "publisher": "urdupoint.com",
+          "rumor": false,
+          "source": "UrduPoint",
+          "stage": "法律进展",
+          "trusted": false,
+          "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQSXNVcjBPVk4yQm5YWENhb1RmeFFBTjJjbUVnN29kNTBLdjh6OHVoU04zcEh3RlNmWkxuMk9WZWFoZEVuWEpmaS1KZXlMSkhYUlREaV81UnlqTEk2UElRd2hMNEdkUlg5T3BoVzNyRTBrc2xWMjVEV2FpR1RaazhabjVCTmlzYnl6dzBaQ1ZKXzdyQm4wWkFGeGF6b0djbzA5?oc=5"
+        },
+        {
+          "key": "748313aee4dc72d34c",
+          "phase": "法律进展:被捕",
+          "published": "Wed, 09 Dec 2026 13:13:12 +0000",
+          "publisher": "aiknewshd.tv",
+          "rumor": false,
+          "source": "Aik News",
+          "stage": "法律进展",
+          "trusted": false,
+          "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1OaTRLUVpsZXU3TC1aVDdxOEdmMm5zc09fZ3ozVDQ4RW9Kc3NJdTJIV3JjV29hdDJpVGw3eVJKdG1GekJLRmNiTzY5ZFVyM1Vy?oc=5"
+        },
+        {
+          "key": "5fc12e12d617c7e153",
+          "phase": "法律进展:被捕",
+          "published": "Wed, 09 Dec 2026 14:19:30 +0000",
+          "publisher": "minutemirror.com.pk",
+          "rumor": false,
+          "source": "Minute Mirror",
+          "stage": "法律进展",
+          "trusted": false,
+          "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNQ2E4Yks0NVJhTV9TbHJnbDdlZFZyZGd0Q2xtNUtUWlZYVHlfSzNfc3doalZ2MFVZZk1mSDYya0hVTHJ2SXFHX0tYdUpTTERxTGRNV1VsRWwtcVJnVWREWXc0RlJKUDZIRHF1MHVoYU9ndUxpNkQ4Q2lTbk5ZOGxGbFBmMzVySll5VzBKVDh4cWZNSWRuYXN1M1c4REpfYzQ3QTVWMEo1UEU0Sm1BeDZTejAxYzRoYlc2YS04a2dUVkpCbS1RcmJxMjZFbFBqblFP?oc=5"
+        },
+        {
+          "key": "acfb0d00a2e1cf8ef4",
+          "phase": "法律进展:被捕",
+          "published": "Wed, 09 Dec 2026 14:23:00 +0000",
+          "publisher": "geo.tv",
+          "rumor": false,
+          "source": "Geo News",
+          "stage": "法律进展",
+          "trusted": false,
+          "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxObkFJdFVUb1MzREUxbDQ2OFlKT1BRcmlEV3BKTUxXWk9FbFFVN1U0QUpkcGVGeThoQnZfdmMzdXdtMmlSTHNuTm9yRVd1UnIxNmw4T2plWWE0ZmV2YkxSWWJQV3Y0OWZtM1BXOWVFdkxnVEZmOVV6U1dYV2xZdktHZVFUc0ROLTBKYzlkc3RJdmZya191N3NNX3VWcDFXTy00bDR3eFZLT1UtdTVnUkE?oc=5"
+        },
+        {
+          "key": "9cd32bd80354199490",
+          "phase": "法律进展:被捕",
+          "published": "Wed, 09 Dec 2026 14:34:26 +0000",
+          "publisher": "dialoguepakistan.com",
+          "rumor": false,
+          "source": "Dialogue Pakistan",
+          "stage": "法律进展",
+          "trusted": false,
+          "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQMENvME5HdkZKTXlsRUQ5OGRDOUdvTkFSMjR6NzVVYjA5SUhiaE5taHNxQmJwM2RMWGpqQWlkbXNQZHNCNHNLMzFnVDY4V2hURXh0Ny1WWDZDUjVJTFQ3U1ZqQTEwVXFzQk1paFB6OWJ1SW9LSTZmdFR2WEhkVXMycDI2cTkxRzdBU1lIUmQwaU5GM05fTjZESWFFWTVVNEVabFE?oc=5"
+        }
+      ],
+      "stages": []
+    },
+    {
+      "anchors": [
+        "arts",
+        "culture",
+        "dies",
+        "egyptian",
+        "screens"
+      ],
+      "concepts": [],
+      "first_seen": "Wed, 09 Dec 2026 18:58:50 +0000",
+      "id": "add6f0c34ac8497c47",
+      "person": "Fadia Okasha",
+      "published": "Wed, 09 Dec 2026 11:47:39 +0000",
+      "reports": [
+        {
+          "key": "add6f0c34ac8497c47",
+          "phase": "突发事件",
+          "published": "Wed, 09 Dec 2026 11:47:39 +0000",
+          "publisher": "english.ahram.org.eg",
+          "rumor": false,
+          "source": "Ahram Online",
+          "stage": "突发事件",
+          "trusted": false,
+          "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQN1hhT2dPX25FNHdCOTBSVlZSR0FGXzk0RGt4NElFRHNKSmVyQ1NPU0VOQ05yMmNNTVlZbEtfY2VsSERiV0xyQWdIZWJHeF9XcEh6V2YwS1kxczYyV1A5eHJsWURpd1VONXNqWEV3WnYyN3lEVFdmLW1LSFcwZ0dQd3JISlVua21VX2t4U0hQTFUzck5heU16VkNNVU5OQVFZeGRLX3FlN0EzVjl0?oc=5"
+        }
+      ],
+      "stages": []
+    },
+    {
+      "anchors": [
+        "apologise",
+        "appears",
+        "crazy",
+        "dynamic",
+        "goal",
+        "goes",
+        "him",
+        "mate",
+        "reaction",
+        "scoring",
+        "team",
+        "viral"
+      ],
+      "concepts": [],
+      "first_seen": "Wed, 09 Dec 2026 18:58:50 +0000",
+      "id": "3b2d0ffe051f284566",
+      "person": "C罗",
+      "published": "Wed, 09 Dec 2026 14:25:00 +0000",
+      "reports": [
+        {
+          "key": "3b2d0ffe051f284566",
+          "phase": "道歉回应",
+          "published": "Wed, 09 Dec 2026 14:25:00 +0000",
+          "publisher": "thesun.co.uk",
+          "rumor": false,
+          "source": "The Sun",
+          "stage": "道歉回应",
+          "trusted": false,
+          "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQOENtNDRzMG1DQ0x3SUNWYXF5dmFKTzU5ZHVfMk50MjIxbV80RHFBUWJQVU9PZFh6aEdvV25vcXZNZDFXcU1LSGl4a3FKbV8xZ1hEZFZqY21valhHcThLVzNoaUZwRVFxTHhfLTJJcUxOc25Rb2pFT2RsdEZzZG01R284VDNISmI5SUdIT2RzTQ?oc=5"
+        }
+      ],
+      "stages": []
+    },
+    {
+      "anchors": [
+        "kerala",
+        "man",
+        "mumbai",
+        "residence",
+        "stalking",
+        "stealing",
+        "trespassing"
+      ],
+      "concepts": [],
+      "first_seen": "Wed, 09 Dec 2026 18:58:50 +0000",
+      "id": "a1c09d354fe44de0bc",
+      "person": "Janhvi Kapoor",
+      "published": "Wed, 09 Dec 2026 15:15:00 +0000",
+      "reports": [
+        {
+          "key": "a1c09d354fe44de0bc",
+          "phase": "法律进展:被捕",
+          "published": "Wed, 09 Dec 2026 15:15:00 +0000",
+          "publisher": "timesofindia.indiatimes.com",
+          "rumor": false,
+          "source": "The Times of India",
+          "stage": "法律进展",
+          "trusted": false,
+          "url": "https://news.google.com/rss/articles/CBMiygJBVV95cUxNMzhjZnJUNzdjTy1DOUdQcXNuRWZNM1pSUGpBSFpXS2hhNXg0dGNtSmJzTVRmRVhXejhpcjdpbHhuUHA0ZGFVRk5VV0luTFN1OERXaUQ2RThUUkdyUEo3VDFDT1hnWEJ1NFE2Rzk4V3hnNXAxSHJyOE5aUnVXSTdSckVSWFFmcGgyd1pkV3Z0WlJzY0xvVEVwdmx5LWpwQmF0OU16bmNXX2JVUU9NS19xUlZWakZWWGFoWmRKWTJROUZRZ0JuMy1tVHVRVmdFUTRoMmNMZVR4MHltTHNtTUJ6ZWJQMTFwc1RoTk9uWk1MVFNWWE9kR2ZiMU9UQU9NaUU4UF9iejd4b3lKQUM0SmFnaU9KU0tFMUF3ZXhSV09JcXFmWU5qX2RGbXVKdHpyTnVpNHlTcFlFc0NxVWM0S0wtQW5xV0lySVYzeGfSAc8CQVVfeXFMUDNwNTIwWEZTa0hSZmZrS2tRQ0lTbHRRWE9VbFlZcDNZSldkZDlkOElTYnVWR05uMXU4M2RyLXg3T1pNSW14aldDRDFEenBqSEdGcl9WYUc5dDlqcVlvU1FJVndHY29HajV5Y0VzWHQzdjFnYUZsNklYUnlzbmFsc3VIQkZqN2w3ZW5oSTEzUzBWbnRZQjlqRld4S3hKeTVMdDZueXkwNzBVVzJpWnp2U0RqcmNfRmNER2VzZDVCeWhBcGN0c1dBMTRzSk5vX25tcjZubExEQXVoTkxCczZVeTNZZnRrUmY1bU1nTmNCc0EtWXp6T3lJWmpITE1xQW9QNjYzT2Vua1FpNDNQdkgzRDMyWnRLTkVTWUFxc0MwSnFZTVdsb1AyVU81THZyc1psbkpZaXRsZXBudndTY1JYTjZOT0FIVVMxMF9aWng0aFk?oc=5"
+        }
+      ],
+      "stages": []
+    },
+    {
+      "anchors": [
+        "deserves",
+        "horry",
+        "jersey",
+        "lakers",
+        "retirement",
+        "robert",
+        "statue"
+      ],
+      "concepts": [],
+      "first_seen": "Wed, 09 Dec 2026 18:58:50 +0000",
+      "id": "6f8ff7d31c586bd7b8",
+      "person": "詹姆斯",
+      "published": "Wed, 09 Dec 2026 18:30:00 +0000",
+      "reports": [
+        {
+          "key": "6f8ff7d31c586bd7b8",
+          "phase": "突发事件",
+          "published": "Wed, 09 Dec 2026 18:30:00 +0000",
+          "publisher": "hoopshype.com",
+          "rumor": false,
+          "source": "HoopsHype",
+          "stage": "突发事件",
+          "trusted": false,
+          "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxPSklsWXNndHNlNVh0bnZaWURsNVRkbVRqV3VvU2FhYU9pSnVBTDF1WkpXXy02YjdSTjFSWUZnOHBQLU56NkF3dVJjdTViT3ozX2dhZW5nNFh6Z3JSc20wb0JrN2lOYktFSFZGMXRUX3RTQ1BpQXp1b0dINTVoc1BqcnluOUJza3VfMGM5TWM3c3ZZNlZ0cWxuQ1JPX0FEREdoSVg5a2h5QXVSX2ZWWGh0Z3Z4V3J1MWRwVnlyc0Y4Q3l4d3VOVG5JNzVnVTZKQzBsODlJZnVxcFRJLTlDRnZVc3JWNVpvaTV3SUFETDItcWZuZw?oc=5"
+        }
+      ],
+      "stages": []
     }
   ],
   "initialized": true,
-  "last_run": "Wed, 09 Dec 2026 05:11:55 +0000",
+  "last_run": "Wed, 09 Dec 2026 18:58:50 +0000",
   "seen": [
     "03038cc5992eba28c0",
     "0a15cae305063cf406",
