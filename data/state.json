@@ -2,363 +2,6 @@
   "events": [
     {
       "anchors": [
-        "boosie",
-        "claims",
-        "him",
-        "last",
-        "nba",
-        "plans",
-        "rapper",
-        "retirement",
-        "time",
-        "told"
-      ],
-      "concepts": [],
-      "first_seen": "Sun, 06 Dec 2026 19:12:01 +0000",
-      "id": "05211c8b97f4e29aee",
-      "person": "詹姆斯",
-      "published": "Sun, 06 Dec 2026 11:40:00 +0000",
-      "reports": [
-        {
-          "key": "05211c8b97f4e29aee",
-          "phase": "突发事件",
-          "published": "Sun, 06 Dec 2026 11:40:00 +0000",
-          "publisher": "hitc.com",
-          "rumor": false,
-          "source": "HITC",
-          "stage": "突发事件",
-          "trusted": false,
-          "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOUUFRNmYwckh5QnhtSWxhV3cyLWN6NFU3d1NtM2tTcUtvZ3BwbDFPXzJDemFDM2NSQVJRZFgtS0Vfekp4TmNROGFoT0hZalVIVURpU0psSkpsQ3V3MGNFeFFMN2Nld2V1NGRscExwZnJvTmQwV1g0RkNEUDJTNGs2b0NPRVlESFh1d3pnMmh2cjhaSnE4TEx4azIyYWRvX0Noekc5U3lyTkNGLXZBNzJXOGMzdlFDeWNmTEE?oc=5"
-        },
-        {
-          "key": "aa2b41f482529e06f2",
-          "phase": "突发事件",
-          "published": "Sun, 06 Dec 2026 12:10:00 +0000",
-          "publisher": "sports.yahoo.com",
-          "rumor": false,
-          "source": "Yahoo Sports",
-          "stage": "突发事件",
-          "trusted": false,
-          "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxORTBoNWVYYWtrTHJsVHBjcFNIS0JlWGZoeW1YaEdlOEgyNG5ZZ3NjODNKN25penFQTEstUVNWaGhhbXEwcVN1VHpHLXlpQjd4Z1RETVMtdkVDR3JjQ3hTYWVOY0hLR1EzM2RMS2lEMzdGQzRXbU5jOE9ibkRzdEZ3VXllZ21SNTMwbnhr?oc=5"
-        }
-      ],
-      "stages": []
-    },
-    {
-      "anchors": [
-        "behind",
-        "comes",
-        "icon",
-        "light",
-        "rap",
-        "retirement",
-        "revelation",
-        "scenes",
-        "supposed",
-        "surprising",
-        "timeline"
-      ],
-      "concepts": [],
-      "first_seen": "Sun, 06 Dec 2026 19:12:01 +0000",
-      "id": "838ed4839c5408cb7a",
-      "person": "詹姆斯",
-      "published": "Sun, 06 Dec 2026 12:32:36 +0000",
-      "reports": [
-        {
-          "key": "838ed4839c5408cb7a",
-          "phase": "突发事件",
-          "published": "Sun, 06 Dec 2026 12:32:36 +0000",
-          "publisher": "newsbreak.com",
-          "rumor": false,
-          "source": "NewsBreak: Local News & Alerts",
-          "stage": "突发事件",
-          "trusted": false,
-          "url": "https://news.google.com/rss/articles/CBMikAJBVV95cUxQZVRfZGI2Z0VLTzdrdlE5Q2dxcGN4OEJBMTRSU3dCTHNJRlBLdU9HWFV6dlc3UllxQjJ5RW5aQ19fRXJYZm5INHNSWno2eXRCRUN4RnE2cGZMZHZpT3FWZEV1VG1pMThNcTFXakdyUktnMTJwWlpnWHFXbXh3UFM2VXduOTRFNlZ1dzk4Y3ZaWXM1cWh0dmhOaGFLU1NMQzRqT1hUNVZaVENOcHdRVWIxUW1DOVNHcm8wOTNrU0lqcGJXSldZVUtkNWt0OHQtMjRVM2pLbi1mLVZtTzIzUDZDZ1JnT1RUQXMxXzl2RjlBbnBBQlk5dGVockZXaGNlLVQ4VzktR1R1YjlwTVdCWnZFTQ?oc=5"
-        }
-      ],
-      "stages": []
-    },
-    {
-      "anchors": [
-        "alone",
-        "being",
-        "chris",
-        "columbus",
-        "fired",
-        "home",
-        "received"
-      ],
-      "concepts": [],
-      "first_seen": "Sun, 06 Dec 2026 19:12:01 +0000",
-      "id": "451d302a51332ab08a",
-      "person": "Claims He Hasn",
-      "published": "Sun, 06 Dec 2026 17:05:37 +0000",
-      "reports": [
-        {
-          "key": "451d302a51332ab08a",
-          "phase": "道歉回应",
-          "published": "Sun, 06 Dec 2026 17:05:37 +0000",
-          "publisher": "People",
-          "rumor": false,
-          "source": "People.com",
-          "stage": "道歉回应",
-          "trusted": true,
-          "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQbExKYmwySGJtV3hhUDZpd0xTU05VZW8yWk5yQmpVZHBHZXNSbWtzWGpHWmEteERDX2xIcU4xNFpiZG5aM3ZHZ1lyb1RDMTJULTFIYk9GNkV4MnAwd1ZOMWdIamh5S01RRWpIRGtja2FTSEtFd0FnRVFRUXM5X3NzdmphbzZELUhDTGM3dVY2bGUydTg1RGpIT3I3TWFDSHdmS0xOQnprUUJvV3VaQ1ZVelZaS3hJeDdLOG9VVVUzRU5USlk?oc=5"
-        }
-      ],
-      "stages": []
-    },
-    {
-      "anchors": [
-        "celebrity",
-        "chiefs",
-        "city",
-        "game",
-        "kansas",
-        "kelce",
-        "shifts",
-        "spotlight",
-        "travis"
-      ],
-      "concepts": [],
-      "first_seen": "Sun, 06 Dec 2026 19:12:01 +0000",
-      "id": "5522a8e5f047bb3fc6",
-      "person": "泰勒斯威夫特",
-      "published": "Sun, 06 Dec 2026 17:12:44 +0000",
-      "reports": [
-        {
-          "key": "5522a8e5f047bb3fc6",
-          "phase": "争议线索",
-          "published": "Sun, 06 Dec 2026 17:12:44 +0000",
-          "publisher": "sports.ndtv.com",
-          "rumor": false,
-          "source": "NDTV Sports",
-          "stage": "争议线索",
-          "trusted": false,
-          "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOX2huVzdRREFydXVfdE9WSExEVFBfYW9Lc2pFQlRhWlVMb2F5WW9GUVJnM28xU2VQN08ybmxDX09oZUNVS3dtNE9yLVBVS0QtSGlQRHVsUWRkb2JJcGRqR2E5UDJ1ZC11NjNmZmJST2lYZGhaZjRyLTZORzNWcEpuZm9SZUxCcU9PWHh1d3VOTFNKcGlRUndSQ2tVMkpBZDI1SDJGVXhIc3VWS3gtUE1GOEROZ0JGdE5wT0t0TmRKb3NveGdCNmVrLV9ab3RlbjJ2?oc=5"
-        }
-      ],
-      "stages": []
-    },
-    {
-      "anchors": [
-        "athletic",
-        "live",
-        "lot",
-        "madrid",
-        "mourinho",
-        "people",
-        "prefer",
-        "real",
-        "reality",
-        "reignites",
-        "rotten",
-        "update",
-        "var"
-      ],
-      "concepts": [],
-      "first_seen": "Sun, 06 Dec 2026 19:12:01 +0000",
-      "id": "5efbe8a3913a7bd547",
-      "person": "姆巴佩",
-      "published": "Sun, 06 Dec 2026 18:08:00 +0000",
-      "reports": [
-        {
-          "key": "5efbe8a3913a7bd547",
-          "phase": "争议线索",
-          "published": "Sun, 06 Dec 2026 18:08:00 +0000",
-          "publisher": "sports.yahoo.com",
-          "rumor": false,
-          "source": "Yahoo Sports",
-          "stage": "争议线索",
-          "trusted": false,
-          "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQXzVtTGNhZWtoQ1E2R09RSUlpUlVmRVFlSjVsdGk2b0xjczktczVBNUN6YjM0VTNRelJQRGx3QjVpbHdwUFMwLXNjTEFfQmg0ZDRMdGoyNXB2M04xNDFSRVFCWEYyS2dOVHBnajhXQUNGdEpFVjJQNUFSMDFmbFVkR2FEMndlV2o3MUx0eHVSSkwyRnVJRUVn?oc=5"
-        }
-      ],
-      "stages": []
-    },
-    {
-      "anchors": [
-        "alone",
-        "columbus",
-        "fired",
-        "home",
-        "never"
-      ],
-      "concepts": [],
-      "first_seen": "Mon, 07 Dec 2026 01:13:24 +0000",
-      "id": "b5ab8b1259585cd031",
-      "person": "Said Director Chris",
-      "published": "Sun, 06 Dec 2026 20:35:44 +0000",
-      "reports": [
-        {
-          "key": "b5ab8b1259585cd031",
-          "phase": "道歉回应",
-          "published": "Sun, 06 Dec 2026 20:35:44 +0000",
-          "publisher": "tmz.com",
-          "rumor": false,
-          "source": "TMZ",
-          "stage": "道歉回应",
-          "trusted": false,
-          "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOeVBMOWFHVVhxdTF4aENkckhIY0tZQ3pseURSNTJ6cVZYUHlMc0cySWJtUmp5TmtrR3lXZUxGS1BpVVVwaWJPMlB2WS10VjlNUTg1Z0ZaWDJUaTFGWlZUY2ZXd3BDZjJPc0pzYlQwQVRQTEQ0dzFfeHduSU45VFpEMGlzc1Fac3ZXa24w?oc=5"
-        }
-      ],
-      "stages": []
-    },
-    {
-      "anchors": [
-        "alone",
-        "chris",
-        "columbus",
-        "firing",
-        "him",
-        "home",
-        "never"
-      ],
-      "concepts": [],
-      "first_seen": "Mon, 07 Dec 2026 01:13:24 +0000",
-      "id": "1b82b38f06b0be5e34",
-      "person": "Daniel Roebuck",
-      "published": "Sun, 06 Dec 2026 21:56:15 +0000",
-      "reports": [
-        {
-          "key": "1b82b38f06b0be5e34",
-          "phase": "道歉回应",
-          "published": "Sun, 06 Dec 2026 21:56:15 +0000",
-          "publisher": "tribune.com.pk",
-          "rumor": false,
-          "source": "The Express Tribune",
-          "stage": "道歉回应",
-          "trusted": false,
-          "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNWG9UN19NekRndHhJbUhvM3VkcWtZazFzVFJwSk9vN1RqT0ZpSVBFdGdFUHQzWmphZnVtSk90N0l0ZHlPc0pDSXBYR3B0UDV5QkNsRXpvTWhyU3oxMTRVanFtTHNkVUZDQUxPeWMwTHJHN01KTGNRcXFTTVhxZGNLOFVpcWZxZkxsb0VPZDBLOXB6NmFaSXBWcnNZUW8tc19HYzBsd3BqX3Q0MWRPQmNWNDhvUVFqZ0JEZVBFedIBxAFBVV95cUxNcFF6aDhsRmI3LUxwQnllQmJpNk93b045NE1vcjNxajA4M3B1dkJ4aGJDZVVfUVlrYlJMUXZHdHNIMFFXbE5MNEtpY0ZJZEdFZThVcXh2dlBGemtTU2gwalJ1NjBFcWtzT2pGaDFFQ0loWThfVks2b0puYzFjQ0pyVlFRQXZzaHBfVXFHdVp4aTQyTFhINXo5YTRzMmlLa2llcE1QS3VJNEhPRE1Kbk9xZG5OTlZIeDB0c2tVTGFrXzBCVVNj?oc=5"
-        }
-      ],
-      "stages": []
-    },
-    {
-      "anchors": [
-        "adnan",
-        "claim",
-        "favoured",
-        "jastaniah",
-        "referee",
-        "retracts"
-      ],
-      "concepts": [],
-      "first_seen": "Mon, 07 Dec 2026 01:13:24 +0000",
-      "id": "5256ae7a1c682729fb",
-      "person": "C罗",
-      "published": "Sun, 06 Dec 2026 23:02:00 +0000",
-      "reports": [
-        {
-          "key": "5256ae7a1c682729fb",
-          "phase": "道歉回应",
-          "published": "Sun, 06 Dec 2026 23:02:00 +0000",
-          "publisher": "m.dongqiudi.com",
-          "rumor": false,
-          "source": "懂球帝",
-          "stage": "道歉回应",
-          "trusted": false,
-          "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE4xMmdzdzFkYXF4ai1NT0s5VXlkOUk1b0lXNUZOaHhjTG1nTjloVFdIRzFUa21Zd1kxRFcyRmhpNndMam43U3RtZ2VKUy0walE?oc=5"
-        },
-        {
-          "key": "855ad633b4319ecc59",
-          "phase": "道歉回应",
-          "published": "Mon, 07 Dec 2026 15:21:00 +0000",
-          "publisher": "m.dongqiudi.com",
-          "rumor": false,
-          "source": "懂球帝",
-          "stage": "道歉回应",
-          "trusted": false,
-          "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1DZF9Oc0xDU3JuNzlncGxjT2diYVBfRTlMeUhPTHZyX3VGWHJPUVUzZkdueEFTYU5sUjRDM2ZsLUZlRHZjZXlfWUU0SEJjYU0?oc=5"
-        }
-      ],
-      "stages": []
-    },
-    {
-      "anchors": [
-        "亚收",
-        "偏袒",
-        "公开",
-        "判偏",
-        "回裁",
-        "塔尼",
-        "尼亚",
-        "并公",
-        "开道",
-        "指控",
-        "控并",
-        "收回",
-        "斯塔",
-        "新闻",
-        "球新",
-        "裁判",
-        "贾斯",
-        "足球",
-        "道歉"
-      ],
-      "concepts": [],
-      "first_seen": "Mon, 07 Dec 2026 01:13:24 +0000",
-      "id": "b46b8ab49839966eda",
-      "person": "C罗",
-      "published": "Sun, 06 Dec 2026 23:02:00 +0000",
-      "reports": [
-        {
-          "key": "b46b8ab49839966eda",
-          "phase": "道歉回应",
-          "published": "Sun, 06 Dec 2026 23:02:00 +0000",
-          "publisher": "m.dongqiudi.com",
-          "rumor": false,
-          "source": "懂球帝",
-          "stage": "道歉回应",
-          "trusted": false,
-          "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBvSnNRTWNadEk2bDd5RmQ2Y1Fldy1aWS1tTUtueHl3VFhobGhFSXhuWkpYZU80U2xJVnZVc1VHb1lSQXBSQlctX05QN1RKZw?oc=5"
-        },
-        {
-          "key": "3c108731219b676a80",
-          "phase": "道歉回应",
-          "published": "Mon, 07 Dec 2026 15:21:00 +0000",
-          "publisher": "m.dongqiudi.com",
-          "rumor": false,
-          "source": "懂球帝",
-          "stage": "道歉回应",
-          "trusted": false,
-          "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE1GMjlRd3c0WGl4LWhQREswOGtWZktwSV9xYlVnNnVCSk9rUXdUTGNuQjNyX0pWblNORDdOTkpqR05ZZ2ZxRHpGVmtLUEc3Zw?oc=5"
-        }
-      ],
-      "stages": []
-    },
-    {
-      "anchors": [
-        "bringing",
-        "disposal",
-        "dog",
-        "pet",
-        "plates",
-        "restaurant",
-        "resulting"
-      ],
-      "concepts": [],
-      "first_seen": "Mon, 07 Dec 2026 01:13:24 +0000",
-      "id": "4797ac268be5a29a24",
-      "person": "Faces Backlash",
-      "published": "Sun, 06 Dec 2026 23:18:11 +0000",
-      "reports": [
-        {
-          "key": "4797ac268be5a29a24",
-          "phase": "争议线索",
-          "published": "Sun, 06 Dec 2026 23:18:11 +0000",
-          "publisher": "news.sbs.co.kr",
-          "rumor": false,
-          "source": "SBS 뉴스",
-          "stage": "争议线索",
-          "trusted": false,
-          "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1CdE5DTmF3ODBTRXpGWHozZ1Vkbi1RR3hJc0lyZDhvT2JpdFJrbUowcXlDcVR2WHJuMFBxVGRza0RKZjNaNVVoU3JVQ1VnTHJKVmZiMng0RFdwVk5LVkhQcnNobG1YMUREc2VaSTNB0gFmQVVfeXFMT0VBSHB6QThXZUZHNWhQRUM3TU9ra0RuTDdXeE5RRlFzR3ZmTmRiZUktQkVackJoWVhOWTduU21IMHBWMjVJOUlMYTFxeWZIZVI1OFFxT2Q1VXVfYWxzT1JibWZMOHd3?oc=5"
-        }
-      ],
-      "stages": []
-    },
-    {
-      "anchors": [
         "bharatanatyam",
         "bollywood",
         "dance",
@@ -2599,6 +2242,17 @@
           "stage": "法律进展",
           "trusted": false,
           "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOWngtOThZcjY3VmhFR2FHVVRTSDZaaUVqNmQ5Qy1XMno0ZUwyMTJENTgwcy1zMDBPbXQxUDJpb00yMmtjVkVfWWxuMGlrNVc3VXFGOEV6WVU3UkwySnQ3ZUY5TGQ1TnRHQ1hDVjVkVndmRWF1cGdKNmlObVhDMjVJRzg3VllSaXIyOXV1V2FWb3UxMU4z0gGUAUFVX3lxTE5aeC05OFlyNjdWaEVHYUdVVFNINlppRWo2ZDlDLVcyejRlTDIxMkQ1ODBzLXMwME9tdDFQMmlvTTIya2NWRV9ZbG4waWs1VzdVcUY4RXpZVTdSTDJKdDdlRjlMZDVOdEdDWENWNWRWd2ZFYXVwZ0o2aU5tWEMyNUlHODdWWVJpcjI5dXVXYVZvdTExTjM?oc=5"
+        },
+        {
+          "key": "8d0694c618a789b7d0",
+          "phase": "法律进展:被捕",
+          "published": "Wed, 09 Dec 2026 23:34:54 +0000",
+          "publisher": "news.sbs.co.kr",
+          "rumor": false,
+          "source": "SBS 뉴스",
+          "stage": "法律进展",
+          "trusted": false,
+          "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE55V3lacW92T3ExajUzMmlCU1Zuc0daQkhORkVEdVdqOWtfaDc0clNtSUVNNFJmaXZnYk5ZRHExUTJMd0dHR19rMFhkQ2dHbU5NN0ZfNXdSMF9DdjJsaHhwd3dtU0JLZFBfc2FlNFR30gFmQVVfeXFMTy11NHNIRGViS2s5eW13eUhFSV9TTXd4NGx5NWRBNXN3LWl1ZGJ1bEFOd1J1cWo4ZWtyQm9EeXo0U1NvWDNJWDMwRUZoWGczRnhHLUJzZ1pfQzR6eXpwOVJFWFlXVmtR?oc=5"
         }
       ],
       "stages": []
@@ -2877,10 +2531,68 @@
         }
       ],
       "stages": []
+    },
+    {
+      "anchors": [
+        "man",
+        "social",
+        "spider"
+      ],
+      "concepts": [],
+      "first_seen": "Thu, 10 Dec 2026 08:12:16 +0000",
+      "id": "c2281c4cf1c1702b18",
+      "person": "Asks For Forgiveness",
+      "published": "Wed, 09 Dec 2026 22:20:22 +0000",
+      "reports": [
+        {
+          "key": "c2281c4cf1c1702b18",
+          "phase": "争议线索",
+          "published": "Wed, 09 Dec 2026 22:20:22 +0000",
+          "publisher": "thedirect.com",
+          "rumor": false,
+          "source": "The Direct",
+          "stage": "争议线索",
+          "trusted": false,
+          "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE53UmFkVmQ5T3dwQ0JkTHQ0U09lM1prYmJ1YzhnSVc0SlRUNlNMdC1jYm15Qjluc0xkUzFDSlQ0bzlscGVoanA0MTl6QVN2WElKb3p0YXJLQ1lsbHlTamE3RFFrUzhUcU5BSTdobk94dGlvdlFuTkhPcjJERmtfWlk?oc=5"
+        }
+      ],
+      "stages": []
+    },
+    {
+      "anchors": [
+        "decide",
+        "ever",
+        "lessons",
+        "lionel",
+        "masia",
+        "retirement",
+        "than",
+        "uses",
+        "year"
+      ],
+      "concepts": [],
+      "first_seen": "Thu, 10 Dec 2026 08:12:16 +0000",
+      "id": "2a64ad085c88f359b5",
+      "person": "梅西",
+      "published": "Thu, 10 Dec 2026 00:17:00 +0000",
+      "reports": [
+        {
+          "key": "2a64ad085c88f359b5",
+          "phase": "突发事件",
+          "published": "Thu, 10 Dec 2026 00:17:00 +0000",
+          "publisher": "m.dongqiudi.com",
+          "rumor": false,
+          "source": "懂球帝",
+          "stage": "突发事件",
+          "trusted": false,
+          "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1WaTN0dy0zclpiWmNnTkJlSjhmMjJTZUx5dm9PYXlpTklYS0xfUE05cWE5alZuYXFjSnp4OERndmVWSnQ1VjJxdFlYSm5OVXM?oc=5"
+        }
+      ],
+      "stages": []
     }
   ],
   "initialized": true,
-  "last_run": "Wed, 09 Dec 2026 18:58:50 +0000",
+  "last_run": "Thu, 10 Dec 2026 08:12:16 +0000",
   "seen": [
     "03038cc5992eba28c0",
     "0a15cae305063cf406",
