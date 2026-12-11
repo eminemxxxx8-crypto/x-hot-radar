@@ -2,361 +2,6 @@
   "events": [
     {
       "anchors": [
-        "世后",
-        "亲去",
-        "入足",
-        "去世",
-        "后我",
-        "我无",
-        "投入",
-        "无法",
-        "父亲",
-        "足球"
-      ],
-      "concepts": [],
-      "first_seen": "Tue, 08 Dec 2026 08:31:06 +0000",
-      "id": "f07f96eada9666ab0e",
-      "person": "梅西",
-      "published": "Mon, 07 Dec 2026 23:22:00 +0000",
-      "reports": [
-        {
-          "key": "f07f96eada9666ab0e",
-          "phase": "突发事件",
-          "published": "Mon, 07 Dec 2026 23:22:00 +0000",
-          "publisher": "m.dongqiudi.com",
-          "rumor": false,
-          "source": "懂球帝",
-          "stage": "突发事件",
-          "trusted": false,
-          "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5HbnVwNlc0d3dHR1A4TFpoeEc2OHBBQmlSZHRxYWJsZXcybjBrc3BsZUxCY01ZMkVNUFN2ajNrLU83YmtNN3Q4YUJNOXRsZWhPTlpIMHNibw?oc=5"
-        }
-      ],
-      "stages": []
-    },
-    {
-      "anchors": [
-        "absence",
-        "bigfoot",
-        "bryant",
-        "clarify",
-        "damn",
-        "kobe",
-        "legends",
-        "memorial",
-        "vanessa"
-      ],
-      "concepts": [],
-      "first_seen": "Tue, 08 Dec 2026 08:31:06 +0000",
-      "id": "ca26f5bc23317bcdea",
-      "person": "詹姆斯",
-      "published": "Tue, 08 Dec 2026 04:44:00 +0000",
-      "reports": [
-        {
-          "key": "ca26f5bc23317bcdea",
-          "phase": "争议线索",
-          "published": "Tue, 08 Dec 2026 04:44:00 +0000",
-          "publisher": "sports.yahoo.com",
-          "rumor": false,
-          "source": "Yahoo Sports",
-          "stage": "争议线索",
-          "trusted": false,
-          "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNR1NZemhob3Jvbk5FN3JiZzVXNmR0WWdjQTlLQUxvTGNrcWwtUHJfbWdiSWN0U1JGNzYwcV83aEg0dVRoYzJrMjNCdWNXOE1BdlYxMXFUbC13bkM0LXBCdUY5UVh2RndPWUVpbS1MZ0FDRkQtS3Z6S3dZZExWUmZkaEttV0RtSlU?oc=5"
-        }
-      ],
-      "stages": []
-    },
-    {
-      "anchors": [
-        "alleged",
-        "kidnap",
-        "plot",
-        "police",
-        "teenagers"
-      ],
-      "concepts": [],
-      "first_seen": "Tue, 08 Dec 2026 08:31:06 +0000",
-      "id": "aa9be45e4943299f04",
-      "person": "姆巴佩",
-      "published": "Tue, 08 Dec 2026 04:50:00 +0000",
-      "reports": [
-        {
-          "key": "aa9be45e4943299f04",
-          "phase": "法律进展:被捕",
-          "published": "Tue, 08 Dec 2026 04:50:00 +0000",
-          "publisher": "biz.chosun.com",
-          "rumor": true,
-          "source": "Chosunbiz",
-          "stage": "法律进展",
-          "trusted": false,
-          "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPZndhTHQ0ZUlkN2xzcE9aaDhuN19WVzF6Zm1iR0NwakVkMHlIZ0M3UTgtLUhLSlVOTkNfNk0yWkduUkRmYVhKbkEwMVB4cUFpNHpsVFM1YzV3SUtjc2JfQnNRWnBGNjBVZ0w3SkNtNlRXb2xocTRvaEl1UkhadWcwdW83Qkl6RV9hTG9xNjF1VjNtaXPSAZMBQVVfeXFMT2Z3YUx0NGVJZDdsc3BPWmg4bjdfVlcxemZtYkdDcGpFZDB5SGdDN1E4LS1IS0pVTk5DXzZNMlpHblJEZmFYSm5BMDFQeHFBaTR6bFRTNWM1d0lLY3NiX0JzUVpwRjYwVWdMN0pDbTZUV29saHE0b2hJdVJIWnVnMHVvN0JJekVfYUxvcTYxdVYzbWlz?oc=5"
-        }
-      ],
-      "stages": []
-    },
-    {
-      "anchors": [
-        "bjp",
-        "india",
-        "insufficient",
-        "leader",
-        "leave"
-      ],
-      "concepts": [],
-      "first_seen": "Tue, 08 Dec 2026 08:31:06 +0000",
-      "id": "314d182be68078fc1b",
-      "person": "Imran Khan",
-      "published": "Tue, 08 Dec 2026 05:02:20 +0000",
-      "reports": [
-        {
-          "key": "314d182be68078fc1b",
-          "phase": "道歉回应",
-          "published": "Tue, 08 Dec 2026 05:02:20 +0000",
-          "publisher": "english.varthabharati.in",
-          "rumor": false,
-          "source": "Vartha Bharati",
-          "stage": "道歉回应",
-          "trusted": false,
-          "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQX2JLWkxwZ2JzRm80c1RMb1FUc0diQ2VDYlljSDdTRE9kNG9sYUcwa3liakpUdkszSEtrd3YtRjdCdnE0Rm45X2wycGszMFZKZ25ueWd6SF9ubkk1Z0J3dTZ1ZWFRdWR0ajZ1YW94eXJvM0tvdy1XbjdzYWtfQk5KTE1vVHJfWHk5WXI1WG1Cdmw3U3ZSMnE1d3EyQXJicHNndUtuWm5fd2loS3VtV3VaTUVpd2wwMDBadGhBetIBwgFBVV95cUxNdzZNRnpCX2tkcHRaLXFkUzVZV2hmMVVwUTdESzVmbEhmSjJRc2t2TWl1eXhXM1lrLVJncjNOanBMQUJ3Y3lGMGRBazhDU0J1QUpVM2JvNXRPaXJjemRWczNmT0FOUTdXYVJOS0dOOXpiczk1bXZzbnF3TmEyOExLbzg1dnlsX0hwMERIUE5LR1lYMnRsalpncmxGMmp0QnU3ZmVneHlKOXV0Y3ZITjhRMUtkUE9Odmx2S2VBOXRRZ2liZw?oc=5"
-        },
-        {
-          "key": "5bcf956a22bab4f34f",
-          "phase": "道歉回应",
-          "published": "Tue, 08 Dec 2026 07:02:55 +0000",
-          "publisher": "hindustantimes.com",
-          "rumor": false,
-          "source": "Hindustan Times",
-          "stage": "道歉回应",
-          "trusted": false,
-          "url": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxNbXFiZkVVUFBRYnF5TFJTOHM4RV9qdFFNbUV3UFJpRkVpa3dpZTBkajlwVXVDYmM4Nm1tLTJLYnV6NEFpMWtUR0VMOHViVnAwTmQwNV90ZGZxZUZKQXRwaDdldF90TTZ1UG90MVdBLXlvdVhDeGFEb0dRWnBHczk3RFdydzc4Si1sWk1CTy04cjJBR1FPUklIUENXWG1OUjN3TW9XZVZNanpOcXQtMmk5TTRNa1VRVThmUGV3Z2FwV2Vxc1R5dFE3b1c4eE5CUm9sLU9KVDBCSlJaU3FPS3RqejRmckpjZVNkLWsxdWNLUy1lcDI5NU5BU3MwMNIBgAJBVV95cUxNcFQ3YXgtb01zd285ZGI0UWtoM1h4Vk55eDlhcTcwMjJFN1JqSzg5ZUJ3WjR5bFRwVXNla1F4a1FfQXNvSGJDU0djU1VDNDBxZUROMmVHRWNVR1RnVUdNYU42eFRNWko5MVdvNHB1Vm4yRldLY1FoTjlxbDJKdUNqNmN1VWVmUXFXODFlaU5XcTMzZzczOV90b3JKemYxVDZQQWh2dWNvODNvSW42LXg1MjBiYzktVGlkQnc2SWFuN1QyNU9sTVlYYTA4Nk5WZEc1RmF3Ukk3NnkwdHRHa2tPQk1HZEJtUUhoVDYyWmdJeVNfbUllM0pKUFoyMFBTOEtN?oc=5"
-        }
-      ],
-      "stages": []
-    },
-    {
-      "anchors": [
-        "grok",
-        "下公",
-        "公司",
-        "其盗",
-        "指控",
-        "控其",
-        "文章",
-        "旗下",
-        "时报",
-        "用文",
-        "盗用",
-        "章训",
-        "约时",
-        "纽约",
-        "训练",
-        "起诉"
-      ],
-      "concepts": [],
-      "first_seen": "Tue, 08 Dec 2026 08:31:06 +0000",
-      "id": "a0de71db9b53132cc5",
-      "person": "马斯克",
-      "published": "Tue, 08 Dec 2026 05:58:17 +0000",
-      "reports": [
-        {
-          "key": "a0de71db9b53132cc5",
-          "phase": "法律进展:起诉",
-          "published": "Tue, 08 Dec 2026 05:58:17 +0000",
-          "publisher": "36kr.com",
-          "rumor": false,
-          "source": "36Kr",
-          "stage": "法律进展",
-          "trusted": false,
-          "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5pLU83VjMxd2h6V3hQZU96RVh5eWtObVV2aUtzY25JMnJZd1dZWXZWekFOQ1cyaGw5UzlFYXRNVE9SVl9uckIzV1ZhSjhtczVhc2FoVWZHemxQVUgzeVNQQw?oc=5"
-        },
-        {
-          "key": "2dcdf80eb74f8b03eb",
-          "phase": "法律进展:起诉",
-          "published": "Tue, 08 Dec 2026 06:25:25 +0000",
-          "publisher": "tech.ifeng.com",
-          "rumor": false,
-          "source": "凤凰网科技",
-          "stage": "法律进展",
-          "trusted": false,
-          "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTFBJc0o1UWlsZjlBeTVHNzF0T3h1SHVEZVpqeFdqTk5tWkdaS1hnb1Q4a2FRelQtckpVeXNVYzdpSXlOR2IzaURONzAwb08?oc=5"
-        },
-        {
-          "key": "1bf5b0f275aad2f021",
-          "phase": "法律进展:起诉",
-          "published": "Tue, 08 Dec 2026 11:44:26 +0000",
-          "publisher": "es.tradingview.com",
-          "rumor": false,
-          "source": "TradingView",
-          "stage": "法律进展",
-          "trusted": false,
-          "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5MNWJFMDNpbW1wa3RTaVBJclZ6SHpKdWIwazV3NDFKQkhGMXFfXzNMLVFzaTFkcllEWFNDQUs4clhpSFlLLXZWMWFsRzVqV3VKSW02UWF4d1NIMmtkYlpBOXRnVGFwUWpTbDdYbXdKNGRlOVVHTGNiOVZCTURTQms?oc=5"
-        },
-        {
-          "key": "71a1311e5f50e2807f",
-          "phase": "法律进展:起诉",
-          "published": "Wed, 09 Dec 2026 01:28:00 +0000",
-          "publisher": "eet-china.com",
-          "rumor": false,
-          "source": "电子工程专辑EE Times China",
-          "stage": "法律进展",
-          "trusted": false,
-          "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBvUGRYSHBTZ1RHNXMxNmdETWRIazQzZUJNUkdvT2FrWXkyXzhsUTZNTWF3bkRxQnNWNHhQM0p6S1ZsRG9vcTRTVlI5U3VoaDI5Q1Zj?oc=5"
-        }
-      ],
-      "stages": []
-    },
-    {
-      "anchors": [
-        "com",
-        "investing",
-        "亿美",
-        "供者",
-        "侵权",
-        "公司",
-        "十亿",
-        "司侵",
-        "提供",
-        "数十",
-        "旗下",
-        "时报",
-        "索赔",
-        "约时",
-        "纽约",
-        "美元",
-        "赔数",
-        "起诉"
-      ],
-      "concepts": [],
-      "first_seen": "Tue, 08 Dec 2026 08:31:06 +0000",
-      "id": "ab2671f85540518c81",
-      "person": "马斯克",
-      "published": "Tue, 08 Dec 2026 07:05:00 +0000",
-      "reports": [
-        {
-          "key": "ab2671f85540518c81",
-          "phase": "法律进展:起诉",
-          "published": "Tue, 08 Dec 2026 07:05:00 +0000",
-          "publisher": "cn.investing.com",
-          "rumor": false,
-          "source": "英为财情 Investing.com",
-          "stage": "法律进展",
-          "trusted": false,
-          "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBVSlBIRUI4V3Vwb2lUVWJYRDZlcTI4Q2F0R1UxdTFrR2p1NDRraDVwZlF2THdEZWJwSWtiZjlSY1RsN3Y4TFcwZTQtTTVWWWxWMHFiWl9sLTdQU0staS1HQWdsVjBTQmVOQVFTSWVqSVk?oc=5"
-        }
-      ],
-      "stages": []
-    },
-    {
-      "anchors": [
-        "enjoy",
-        "football",
-        "hard",
-        "opens",
-        "possible",
-        "retirement"
-      ],
-      "concepts": [],
-      "first_seen": "Tue, 08 Dec 2026 08:31:06 +0000",
-      "id": "2e066830795099fdb6",
-      "person": "梅西",
-      "published": "Tue, 08 Dec 2026 07:06:48 +0000",
-      "reports": [
-        {
-          "key": "2e066830795099fdb6",
-          "phase": "突发事件",
-          "published": "Tue, 08 Dec 2026 07:06:48 +0000",
-          "publisher": "pulse.ng",
-          "rumor": false,
-          "source": "Pulse Nigeria",
-          "stage": "突发事件",
-          "trusted": false,
-          "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPS3haY1JoWXR6algzb0cwN2NLd1RBb2xrVE9vVm9tS0V4eFFTdmRSV1lQd0VZY0g0czNkT1ptYUtYR3pGaGVTSUs0b3NydDJSd0hueG5SaXg3VElFS0VYVUE5am5fbnVVZGZvM1JUTWNMbzFNbkdCeEZMUDhrWUp0QlgzOEFSc1U2X1FGb1FaaDF5QW9yaGpCd3RmSTd2LXVsSHpEZmU1djZnVVpsb2FtSjZOQkh6cjAtNlM0?oc=5"
-        }
-      ],
-      "stages": []
-    },
-    {
-      "anchors": [
-        "defends",
-        "photo",
-        "showbiz",
-        "tvb",
-        "unhappy",
-        "wedding",
-        "wife"
-      ],
-      "concepts": [],
-      "first_seen": "Tue, 08 Dec 2026 08:31:06 +0000",
-      "id": "aa802494577759336b",
-      "person": "Matthew Ho",
-      "published": "Tue, 08 Dec 2026 07:30:15 +0000",
-      "reports": [
-        {
-          "key": "aa802494577759336b",
-          "phase": "争议线索",
-          "published": "Tue, 08 Dec 2026 07:30:15 +0000",
-          "publisher": "nst.com.my",
-          "rumor": false,
-          "source": "NST Online",
-          "stage": "争议线索",
-          "trusted": false,
-          "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQSlg0bFZNTnVJTnNOTGhwNC1hV2JsVjBtcVAzcjBzMXlxaXRvMjBpWUtiWjlfdVV1Z2RvVDVjWHpRYnBUa1E3eERLQzktRFRPaFhWdGlkYjh4TXlkeExTZEFRblZMSkVDdVhCUjQ2Q2hwc0k2NUV1NW5ORjVDT0lTc2hrUjR3Q3VaeU9XTGhzTXViQ1BCNkhjeGo2clJLZW1QRFpENWdDeUpfXzhRRy1wOUFNdzJ3Q0VsQ2fSAb8BQVVfeXFMTzlaeVNLbFhFclJVR2RrVUNJVG0tWjZXZzFseVZYSmVnYTJxSjV0MTFtNklaaVRuTldvazM4eDRoY3VET3JwT2l4N19JMXZtM18tUjNpUFZJVENPaTRlU1dUM25uUzVYeU1vMEt6UFFQNy1jQ3Z2bVJWRUNlVTQxY09xRkYyM2t6UUtNV0Q0NWF0bGtwa2NvbmRZdlJvUk5OaXJwbGxJLTNXZUFydnZqRmctM0lDalV4UlBqQmczcVU?oc=5"
-        }
-      ],
-      "stages": []
-    },
-    {
-      "anchors": [
-        "inter",
-        "miami",
-        "plans",
-        "retirement",
-        "season",
-        "weighs"
-      ],
-      "concepts": [],
-      "first_seen": "Tue, 08 Dec 2026 08:31:06 +0000",
-      "id": "19c1872b0e59a8c36e",
-      "person": "梅西",
-      "published": "Tue, 08 Dec 2026 08:19:50 +0000",
-      "reports": [
-        {
-          "key": "19c1872b0e59a8c36e",
-          "phase": "突发事件",
-          "published": "Tue, 08 Dec 2026 08:19:50 +0000",
-          "publisher": "demokratis.co.id",
-          "rumor": false,
-          "source": "Demokratis.co.id",
-          "stage": "突发事件",
-          "trusted": false,
-          "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFB0b3ZnbzRZWWhpRjhlT1d2VDhxNkxQcXZ2THByM2NZWkZaaFJmTDZMdVNIZjU5UDdpV2pTSDJCMGhtbkQtbnJGdWdBZlNCNmJjSzk4aHhPWGtmT08yOGNrZWJVd1Q0cmti?oc=5"
-        },
-        {
-          "key": "7e2b6b3af7d4ca7b24",
-          "phase": "突发事件",
-          "published": "Tue, 08 Dec 2026 21:00:00 +0000",
-          "publisher": "si.com",
-          "rumor": false,
-          "source": "Sports Illustrated",
-          "stage": "突发事件",
-          "trusted": false,
-          "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNdVVFU21fcjRqaHViUUpaWE5WdHNzT3FtRUg4dnlYMnB4OWVZRnZBU0l5SVo3S2phX2xXRnZNMm1mOEFYYnNFdER2SlZLd1prVjRuZHhuU3c4VzgzcVYyTjhESGk2M2Z5b1VfM3BMUU5pZHRCcjRXdUVDTDBnNmItcV9uRHBBUQ?oc=5"
-        },
-        {
-          "key": "ebc5becbef3442c0f2",
-          "phase": "突发事件",
-          "published": "Wed, 09 Dec 2026 13:33:41 +0000",
-          "publisher": "goal.com",
-          "rumor": false,
-          "source": "Goal.com",
-          "stage": "突发事件",
-          "trusted": false,
-          "url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxOcHBaZzZOT1dxOW1YV1h1bjdpYlY0OERmWm5ZOFVXaWJ5VlN2ZmtLWVVhVmhpbDd6d1lVNFZUWDNJWVozc3lXdjdCSTBXSWVMZklfNFFaQTRyNVJ2bGgzQmVUaXEyTWdCay03dGtfNGs5ZlZWTGMxWVJtQ3RCNVo2TjdWNWFiVHU3bHdMa0lPWDRwaV9kQ2lWcWlxbHpLbWF2eWplTjdGN0RXV290bTNPNm9BRGZoVXBTYWdBUVFhTUZZbVU3Z0FJb1c5Z0xNc2tmbzBtWUkzY1prWERqOG9xX2JwdVZKU3c4azRnUGVoaGViOEJfQXc?oc=5"
-        }
-      ],
-      "stages": []
-    },
-    {
-      "anchors": [
         "公开",
         "员公",
         "布鲁",
@@ -1611,6 +1256,28 @@
           "stage": "突发事件",
           "trusted": false,
           "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1XM3NUcy1LeW90SDM1cFUtX0VSSVY2SjNLN3NIZ3RVTjhvcnBNcGdJeHlhdGdUY2lYS3ZKc1ZYejlPbVhDLTQwcUl5SmJIT2pCV1VINHd3LUpvZk5sX0xmaWVHajRqbWxka3lXUnB3?oc=5"
+        },
+        {
+          "key": "92e92acf452e6e4521",
+          "phase": "突发事件",
+          "published": "Fri, 11 Dec 2026 12:10:00 +0000",
+          "publisher": "biz.chosun.com",
+          "rumor": false,
+          "source": "Chosunbiz",
+          "stage": "突发事件",
+          "trusted": false,
+          "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFAtNklkdFBPczdDdUl4MGJCSkhRbjREQkhaZTl5akltV3l4VmI5NGhWS0FpRnZaZmVxVVVMNDUtRkQ3QThod1JSOE9ZSHBDU1VQdDBSRk5FQ0E2blBXYWhQV1pjVnU1UDhHWmtGWWJkQnVncU5XU0hmeUJ2dFFrVkHSAZMBQVVfeXFMTTRQUXk5amxOTEQ2Y2JMal9YYlEzVmZiZGlBZF90Q3pLX3h5UW40M2ZjNFk5aHJyMGZwRmRfd3pyQnM2OWlvd2lMSzVJZ0pVcUx5QlI0dmh4LTdlang2cTc3djVGUTc2cEZwRzhBc3luOXJ5Z18wYWlNMEhDNUYwWnVLNFYyblB4bW5DTk5hTmw1Q0k4?oc=5"
+        },
+        {
+          "key": "695a40eafe353188f4",
+          "phase": "突发事件",
+          "published": "Fri, 11 Dec 2026 12:18:13 +0000",
+          "publisher": "chosun.com",
+          "rumor": false,
+          "source": "조선일보",
+          "stage": "突发事件",
+          "trusted": false,
+          "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPbVk1QjVUZGZya3lFQmhUdFdQNXZnQmFFLTZQTk5oeC11Q2t1QTJqVktGeEt4OXgyanpsdEJ2R3NxOS16ejdMbTB1VS1INHdCbmhJbE1hS0ctd1prUmJfMWNVQW9zTHF3NXBvUHRXdHZjNXhfNjN1VU1ZcjN0all5TGJrWk5kUQ?oc=5"
         }
       ],
       "stages": []
@@ -1643,10 +1310,179 @@
         }
       ],
       "stages": []
+    },
+    {
+      "anchors": [
+        "体坛",
+        "体育",
+        "别季",
+        "合体",
+        "告别",
+        "坛告",
+        "多尼",
+        "尼相",
+        "年体",
+        "新闻",
+        "相继",
+        "继退",
+        "综合",
+        "罗多",
+        "育新",
+        "退役"
+      ],
+      "concepts": [],
+      "first_seen": "Fri, 11 Dec 2026 17:06:20 +0000",
+      "id": "ac4ca2902460b68a2f",
+      "person": "梅西",
+      "published": "Fri, 11 Dec 2026 05:50:00 +0000",
+      "reports": [
+        {
+          "key": "ac4ca2902460b68a2f",
+          "phase": "突发事件",
+          "published": "Fri, 11 Dec 2026 05:50:00 +0000",
+          "publisher": "m.dongqiudi.com",
+          "rumor": false,
+          "source": "懂球帝",
+          "stage": "突发事件",
+          "trusted": false,
+          "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBqNEVON2hHQ2xOWGhEWUYtdmYzai1uTFdOMHY1RXkyX2h5Wl9zSFRpOGZDR0huZ3hndjlFY0xDVVdNZ3p4MVlqby13TFh3dw?oc=5"
+        }
+      ],
+      "stages": []
+    },
+    {
+      "anchors": [
+        "french",
+        "journalist",
+        "one",
+        "rejecting"
+      ],
+      "concepts": [],
+      "first_seen": "Fri, 11 Dec 2026 17:06:20 +0000",
+      "id": "4604ededd3cb680cd0",
+      "person": "姆巴佩",
+      "published": "Fri, 11 Dec 2026 07:04:54 +0000",
+      "reports": [
+        {
+          "key": "4604ededd3cb680cd0",
+          "phase": "公开回应",
+          "published": "Fri, 11 Dec 2026 07:04:54 +0000",
+          "publisher": "goal.com",
+          "rumor": false,
+          "source": "Goal.com",
+          "stage": "公开回应",
+          "trusted": false,
+          "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPeWVSZHpXX1FpRENwRlZaR2RMai1VdXg2TDNsQ2NQal9IRFoxQXlTaGJvUlBNamRZQkhFWTVVTU9oOV9Kbk9qQlRtdmtFUEg4VTR2UlZ1V0V1bmxWZE5pVnp6blRWZl9fSEkxNUxEcVVjUEI4OXhRRkxNM3R0X29JZzZjeW9QQndCSjBtUDU4cjdNN0FWMURwcDNaV0EtWXRhem1FOEhlaUhLY1NsaTVTanBYTGQ1bHhIcmhSamkybjNWODZucUdYUW1odmNlcGVtTFFKTA?oc=5"
+        }
+      ],
+      "stages": []
+    },
+    {
+      "anchors": [
+        "beautiful",
+        "country",
+        "festival",
+        "hornbill",
+        "nagaland"
+      ],
+      "concepts": [],
+      "first_seen": "Fri, 11 Dec 2026 17:06:20 +0000",
+      "id": "4c2f0bc13536c08dae",
+      "person": "Shruti Haasan",
+      "published": "Fri, 11 Dec 2026 11:32:00 +0000",
+      "reports": [
+        {
+          "key": "4c2f0bc13536c08dae",
+          "phase": "争议线索",
+          "published": "Fri, 11 Dec 2026 11:32:00 +0000",
+          "publisher": "bignewsnetwork.com",
+          "rumor": false,
+          "source": "Big News Network.com",
+          "stage": "争议线索",
+          "trusted": false,
+          "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQcUdvVk5yQlFSNXFYYTVPeUFUemt5cklvaWktVDhRcXNXMnozQTQ4LWtndHllSE9TSXZnNEtjNXp4cWRxWmlaRXk0T092MG02RV92MFhPTnl0Y3hsaWZDNGdmeHhfaW50TUpwM2pPQkpYTWZNcVFTT0FNU1VVTGZ3aWoxdUprSk1rZDFEREttX3Bnbl8tWDJ1NzNFUUJQY1JNbUREVTdwWHhSRWVBaUNFT1kzbmYyRzhDU2dPU29PRF9pNXRQVHBwTl9qN1RnVjFuOUdaX21UdnNuWW8?oc=5"
+        }
+      ],
+      "stages": []
+    },
+    {
+      "anchors": [
+        "aaa",
+        "don",
+        "hate",
+        "hyeri",
+        "please",
+        "replay"
+      ],
+      "concepts": [],
+      "first_seen": "Fri, 11 Dec 2026 17:06:20 +0000",
+      "id": "a33e227ec19b53a004",
+      "person": "Urges Fans",
+      "published": "Fri, 11 Dec 2026 12:05:54 +0000",
+      "reports": [
+        {
+          "key": "a33e227ec19b53a004",
+          "phase": "道歉回应",
+          "published": "Fri, 11 Dec 2026 12:05:54 +0000",
+          "publisher": "timesnownews.com",
+          "rumor": false,
+          "source": "Times Now",
+          "stage": "道歉回应",
+          "trusted": false,
+          "url": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxOR0ZnN29XQUNEa0RPNlZKUWYxaUQtcF8xaHg3a2Y4ZC1FN1oyNzJKSUJVX1JkM3BveGRydlItZjhkSTZQVjlLMGoydFB3T1p6QTNtc3JMcHpVc0tpSlQtT3VSa2U5d2NyRWtTbDZfWEVUVVdPT3J0eExwclNwUVd1UlVJZFQ2dDFqcHhpN1JHTEFHV1ZFblI4ek5YU2t6QkNQOVNiTC1ZeVBhbWlBVUtGNzhCQmduNkNXY3pHN0NFTkRXSmJnVnFSa2dQZWt0RVRtNHhsOGZZZElUb19IT2FjQkdmdzdfQmRWbFhiTTgwQ2J1U2pp0gH6AUFVX3lxTE5YX1pMNGN3NUZ2Q0xORlYtUmRGcmFiVXJfellBR1o0OE84c0Z4QW5NazM1MHlzcjBpd1dSdmRFRmhvZ25ZSTJDMVM4WXBPdVFFU1VLdkFwS1V2R0J4dWFmQWdjR2NURWxnaXhuOFA3WnZaZ2szVXE5WlNtUUNTWTRSWEY5aDZVd1ZqNHpxakZlaEsxQi1VLXVuaHd0YmpCcGNLUTVvNFNDa0JCZmJCTHIzT3A5Y0RhQmc1SWd2QUQxcU9xNVRPMS1KRUt6NlF1M1NnZFdUQVJPTDZyYldhQXJxb2U4WGdqZ3BneWFRY2wyZWxoXzhDbmxFMmc?oc=5"
+        }
+      ],
+      "stages": []
+    },
+    {
+      "anchors": [
+        "争议",
+        "双星",
+        "开玩",
+        "忘恩",
+        "恩负",
+        "手指",
+        "批忘",
+        "指队",
+        "挑衅",
+        "星手",
+        "暗讽",
+        "标开",
+        "牙双",
+        "玩笑",
+        "疑暗",
+        "萄牙",
+        "葡萄",
+        "袖标",
+        "讽挑",
+        "负义",
+        "遭批",
+        "长袖",
+        "队长"
+      ],
+      "concepts": [],
+      "first_seen": "Fri, 11 Dec 2026 17:06:20 +0000",
+      "id": "59358d424561e9c541",
+      "person": "C罗",
+      "published": "Fri, 11 Dec 2026 14:20:23 +0000",
+      "reports": [
+        {
+          "key": "59358d424561e9c541",
+          "phase": "争议线索",
+          "published": "Fri, 11 Dec 2026 14:20:23 +0000",
+          "publisher": "m.qie.tv",
+          "rumor": false,
+          "source": "企鹅体育",
+          "stage": "争议线索",
+          "trusted": false,
+          "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5PZjIwZGtDajhVZE00ZV9ZWVVYcHZKeEg2RlJ5a2JNUm45ejBRVW51ekFPc29CajZENW1sTDd5OTBWeWJ3TmRvWTk1V1hacU9tLWhTcDhqMHVXZXY3dUxYNQ?oc=5"
+        }
+      ],
+      "stages": []
     }
   ],
   "initialized": true,
-  "last_run": "Fri, 11 Dec 2026 01:34:39 +0000",
+  "last_run": "Fri, 11 Dec 2026 17:06:20 +0000",
   "seen": [
     "03038cc5992eba28c0",
     "0a15cae305063cf406",
