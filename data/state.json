@@ -2,64 +2,6 @@
   "events": [
     {
       "anchors": [
-        "man",
-        "social",
-        "spider"
-      ],
-      "concepts": [],
-      "first_seen": "Thu, 10 Dec 2026 08:12:16 +0000",
-      "id": "c2281c4cf1c1702b18",
-      "person": "Asks For Forgiveness",
-      "published": "Wed, 09 Dec 2026 22:20:22 +0000",
-      "reports": [
-        {
-          "key": "c2281c4cf1c1702b18",
-          "phase": "争议线索",
-          "published": "Wed, 09 Dec 2026 22:20:22 +0000",
-          "publisher": "thedirect.com",
-          "rumor": false,
-          "source": "The Direct",
-          "stage": "争议线索",
-          "trusted": false,
-          "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE53UmFkVmQ5T3dwQ0JkTHQ0U09lM1prYmJ1YzhnSVc0SlRUNlNMdC1jYm15Qjluc0xkUzFDSlQ0bzlscGVoanA0MTl6QVN2WElKb3p0YXJLQ1lsbHlTamE3RFFrUzhUcU5BSTdobk94dGlvdlFuTkhPcjJERmtfWlk?oc=5"
-        }
-      ],
-      "stages": []
-    },
-    {
-      "anchors": [
-        "decide",
-        "ever",
-        "lessons",
-        "lionel",
-        "masia",
-        "retirement",
-        "than",
-        "uses",
-        "year"
-      ],
-      "concepts": [],
-      "first_seen": "Thu, 10 Dec 2026 08:12:16 +0000",
-      "id": "2a64ad085c88f359b5",
-      "person": "梅西",
-      "published": "Thu, 10 Dec 2026 00:17:00 +0000",
-      "reports": [
-        {
-          "key": "2a64ad085c88f359b5",
-          "phase": "突发事件",
-          "published": "Thu, 10 Dec 2026 00:17:00 +0000",
-          "publisher": "m.dongqiudi.com",
-          "rumor": false,
-          "source": "懂球帝",
-          "stage": "突发事件",
-          "trusted": false,
-          "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1WaTN0dy0zclpiWmNnTkJlSjhmMjJTZUx5dm9PYXlpTklYS0xfUE05cWE5alZuYXFjSnp4OERndmVWSnQ1VjJxdFlYSm5OVXM?oc=5"
-        }
-      ],
-      "stages": []
-    },
-    {
-      "anchors": [
         "assam",
         "chants",
         "disrupt",
@@ -446,6 +388,17 @@
           "stage": "公开回应",
           "trusted": false,
           "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9pQ1NTeE85MFNlWGtpQndUNnA3WnM3aE5GQ3Zvd0RsbGJOdHA4Y29GZnBIVFlPNURseHpyQ1dZbFdoY2VtRm5JMkhSUTQ5b0Z6R0V1Vg?oc=5"
+        },
+        {
+          "key": "2c9240429f015e1815",
+          "phase": "公开回应",
+          "published": "Sun, 13 Dec 2026 02:26:21 +0000",
+          "publisher": "tech.ifeng.com",
+          "rumor": true,
+          "source": "凤凰网科技",
+          "stage": "公开回应",
+          "trusted": false,
+          "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE0talp3OXJJZmhOUW1PWFlEdXAyWUxfVGVveTlOQjhLVU9TOWk4Tk0yN3JfNERhN0JkeUxTWU95Y25xd0JGNDFlMlExOV8?oc=5"
         }
       ],
       "stages": []
@@ -760,10 +713,235 @@
         }
       ],
       "stages": []
+    },
+    {
+      "anchors": [
+        "msn",
+        "一起",
+        "互相",
+        "亚雷",
+        "心互",
+        "想和",
+        "成就",
+        "我挺",
+        "挺想",
+        "有私",
+        "没有",
+        "相成",
+        "私心",
+        "苏亚",
+        "起退",
+        "退役",
+        "雷斯"
+      ],
+      "concepts": [],
+      "first_seen": "Sun, 13 Dec 2026 13:50:07 +0000",
+      "id": "3961414950ad6d7a05",
+      "person": "梅西",
+      "published": "Sun, 13 Dec 2026 02:31:45 +0000",
+      "reports": [
+        {
+          "key": "3961414950ad6d7a05",
+          "phase": "突发事件",
+          "published": "Sun, 13 Dec 2026 02:31:45 +0000",
+          "publisher": "m.qie.tv",
+          "rumor": false,
+          "source": "企鹅体育",
+          "stage": "突发事件",
+          "trusted": false,
+          "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFB3RklrRVU5UThtV2wtekdPY3lqSHhHWFRhUXE5a2htLVYtUkZ2MmhQVzhSajVKWEdQSEE1YWpzTnlsbEprV0M4cHhnUHBQVjhCeXFlVXFJa1NpV3kwczFhOA?oc=5"
+        }
+      ],
+      "stages": []
+    },
+    {
+      "anchors": [
+        "一到",
+        "个月",
+        "临一",
+        "停赛",
+        "六个",
+        "出国",
+        "到六",
+        "可能",
+        "国家",
+        "处罚",
+        "家队",
+        "擅自",
+        "月停",
+        "能面",
+        "自退",
+        "葡媒",
+        "赛处",
+        "退出",
+        "队集",
+        "集训",
+        "面临"
+      ],
+      "concepts": [],
+      "first_seen": "Sun, 13 Dec 2026 13:50:07 +0000",
+      "id": "d0c51f791cd7169e18",
+      "person": "C罗",
+      "published": "Sun, 13 Dec 2026 02:37:31 +0000",
+      "reports": [
+        {
+          "key": "d0c51f791cd7169e18",
+          "phase": "突发事件",
+          "published": "Sun, 13 Dec 2026 02:37:31 +0000",
+          "publisher": "m.qie.tv",
+          "rumor": false,
+          "source": "企鹅体育",
+          "stage": "突发事件",
+          "trusted": false,
+          "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBQVl9LQjB4aUN4c0YxemJGRDRjSUdLakpBSGtyQkZuRTJzaHN1ZFYxeXMxYk1mck9EV29YVWF2bGc1U2syWHR4aW9MMU9JMVVFWEMxbjVsb0Z0dWFIYTMwYw?oc=5"
+        }
+      ],
+      "stages": []
+    },
+    {
+      "anchors": [
+        "不适",
+        "人员",
+        "会开",
+        "传紧",
+        "体不",
+        "体鞠",
+        "作人",
+        "前惊",
+        "医观",
+        "发身",
+        "取消",
+        "台集",
+        "员登",
+        "唱会",
+        "场前",
+        "工作",
+        "开场",
+        "急取",
+        "惊传",
+        "成都",
+        "演唱",
+        "男人",
+        "留医",
+        "登台",
+        "突发",
+        "紧急",
+        "致歉",
+        "观察",
+        "身体",
+        "躬致",
+        "适留",
+        "都演",
+        "集体",
+        "鞠躬"
+      ],
+      "concepts": [],
+      "first_seen": "Sun, 13 Dec 2026 13:50:07 +0000",
+      "id": "cc53d3672544392c85",
+      "person": "王嘉尔",
+      "published": "Sun, 13 Dec 2026 05:51:49 +0000",
+      "reports": [
+        {
+          "key": "cc53d3672544392c85",
+          "phase": "道歉回应",
+          "published": "Sun, 13 Dec 2026 05:51:49 +0000",
+          "publisher": "newswav.com",
+          "rumor": false,
+          "source": "Newswav",
+          "stage": "道歉回应",
+          "trusted": false,
+          "url": "https://news.google.com/rss/articles/CBMiwwRBVV95cUxQYkI2OG1MYVU4N0lJUmQ0NFMxTFRuN3JRc2F1b0ctRGhhSWdhZTBMck55bEJDQndmQm1CYW4xVnhxaGNSQUN1N2c3blJXV29Jc1pFTU9EbUpMZURzNTBHc3hyd2R0eTE4dmNRck5vb3VpWjBSLTVZZUloNHRxUEZoVWg1akJlVFR5TDhfcEtLajBvdzMwLUoxWTIxU3N5V1FRVS03Wi0tS3Z5WEpJNmFjNE1qSHAxWV9SekZocmhpTTd5bUZkeTc3VEpwSUp1MXM5bUw0aHEyU1VXeGdQMlExeGNhVjZfRXZnVDFLYVZhaG10NTRNZHhVenVsQUxldjdDMVFKMHZMNnVfWUZGbUlmRzNiZU80MC1PWkN6dS1vYURUMXJXcXdMMDlRY0t3b05oOXFiYy1xYUVRbXVIcEtUc2tMTDRqVi1GbDN1X1o4MjZkUkNEMFRPVmc2ejJPNV80ZjF2Znd1ak11RDV2RmxRcFVCaXBmZm9ETjlhYVNULWtwRHRoWFR6RXVsaWxYMFN0dzdGYTR0cklFWDk2ODdIY0VPdWhqaVF6VllBcjdBdHFRbG9yOC1LT1hUMFc5cjEyZmIybzAzdk1aNnItX1VyVHNEUi14aXk4SXZpOXJiMWYtbE13Z2x5UnowMWx3TEdfelFkLUpzMldJbDFtSkxlOEpSeVl3NVpycm1ZUkFkUzR1dWhxWERuMW9ZZWdWZkRGLV93Y2dGdk4xTUY0Wm5Nb3FSdmNaZXRFcjdJWW9aSXdzNm8?oc=5"
+        }
+      ],
+      "stages": []
+    },
+    {
+      "anchors": [
+        "fairy",
+        "jaehyung",
+        "opens",
+        "suneung"
+      ],
+      "concepts": [],
+      "first_seen": "Sun, 13 Dec 2026 13:50:07 +0000",
+      "id": "3a7f1e61c3271e16fa",
+      "person": "Yeom Jung",
+      "published": "Sun, 13 Dec 2026 10:55:38 +0000",
+      "reports": [
+        {
+          "key": "3a7f1e61c3271e16fa",
+          "phase": "争议线索",
+          "published": "Sun, 13 Dec 2026 10:55:38 +0000",
+          "publisher": "starnewskorea.com",
+          "rumor": false,
+          "source": "스타뉴스",
+          "stage": "争议线索",
+          "trusted": false,
+          "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9NQUtBYWV5aEVIdDBTWS1xUjBYQ1pyVk5fdjlwdnNKNG9kMnZMSlFwR3dwLWJ4QktJT3FHMzRhbWFxUFhjbEQzRlJ6d3ROVVdLZWZJc1dNMWNzR1BKbjl0WnpFOHB0NGtmdDFQeWtDdjBDQ1RCYVBV?oc=5"
+        }
+      ],
+      "stages": []
+    },
+    {
+      "anchors": [
+        "college",
+        "exam",
+        "opens"
+      ],
+      "concepts": [],
+      "first_seen": "Sun, 13 Dec 2026 13:50:07 +0000",
+      "id": "7ded253fcab3707a69",
+      "person": "Yeom Jeong",
+      "published": "Sun, 13 Dec 2026 11:08:54 +0000",
+      "reports": [
+        {
+          "key": "7ded253fcab3707a69",
+          "phase": "争议线索",
+          "published": "Sun, 13 Dec 2026 11:08:54 +0000",
+          "publisher": "chosun.com",
+          "rumor": false,
+          "source": "조선일보",
+          "stage": "争议线索",
+          "trusted": false,
+          "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPMFlPQXgzbk9HX3lHREh4X1dHVlNUa2xzQXFYbTNMaTd6TGdzUTVhYkI2TEgyU0Y0akJjNWJENkpOb1E2bGxCVnhHLUNCVlVsWUFYZ3dBbWlWaWVzVTNIU1l3OWh5eTJpUkVNQXlLbWN0SmYyX3ZWRFFJQ3hHSlZoY0NaVFM4dGpBQUJMMlVB?oc=5"
+        }
+      ],
+      "stages": []
+    },
+    {
+      "anchors": [
+        "artists",
+        "celebratory",
+        "dead",
+        "fire",
+        "firing",
+        "folk",
+        "jodhpur",
+        "wedding"
+      ],
+      "concepts": [],
+      "first_seen": "Sun, 13 Dec 2026 13:50:07 +0000",
+      "id": "4017298f4fe6c3c8bf",
+      "person": "Jaswant Khan Shot",
+      "published": "Sun, 13 Dec 2026 11:36:00 +0000",
+      "reports": [
+        {
+          "key": "4017298f4fe6c3c8bf",
+          "phase": "法律进展:被捕",
+          "published": "Sun, 13 Dec 2026 11:36:00 +0000",
+          "publisher": "theopenpress.in",
+          "rumor": false,
+          "source": "theopenpress.in",
+          "stage": "法律进展",
+          "trusted": false,
+          "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOZGYxLUU2eEx5bWN4S2tnR1I2X2xRUFN4V04ySXBROUg0ZnRYYjA5N0NxRzFsNlVILTNFdlJfa1VLQ0RmVnpXTWtzQk1qb2Mzd0hnWXl6N3FfM3BSYlBFcWFvc3FlaTloS3QxN2ZvOWx1MGdsOU9RdzBUZEhvYkQ5T1ZOUlBCazFMaFBTbXFUOE5wbDRlYlBPZXRic3I2M2pzX2Jj?oc=5"
+        }
+      ],
+      "stages": []
     }
   ],
   "initialized": true,
-  "last_run": "Sun, 13 Dec 2026 00:35:04 +0000",
+  "last_run": "Sun, 13 Dec 2026 13:50:07 +0000",
   "seen": [
     "03038cc5992eba28c0",
     "0a15cae305063cf406",
