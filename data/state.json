@@ -2,182 +2,6 @@
   "events": [
     {
       "anchors": [
-        "assam",
-        "chants",
-        "disrupt",
-        "garg",
-        "show",
-        "zubeen"
-      ],
-      "concepts": [],
-      "first_seen": "Fri, 11 Dec 2026 01:34:39 +0000",
-      "id": "b623f893e101030569",
-      "person": "Abhijeet Bhattacharya",
-      "published": "Thu, 10 Dec 2026 14:41:11 +0000",
-      "reports": [
-        {
-          "key": "b623f893e101030569",
-          "phase": "法律进展:被捕",
-          "published": "Thu, 10 Dec 2026 14:41:11 +0000",
-          "publisher": "ndtv.com",
-          "rumor": false,
-          "source": "NDTV",
-          "stage": "法律进展",
-          "trusted": false,
-          "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPZVFSSXZkZzd5Q1NocWotelFsd3k2UlFxZVNncUpGSmxIVnVjeTUzMTZQNVF0ZnpxaGI0eWdwMjh2TF9NQ3N0X0pTaWVUMl9HaTN5SDVMRjZjUFZ0Mmx6RTdVQjN0YXhSLVhYR0dKLV9SckhWSmdXdjAzZDF1QURaazhUV0RKd3ZsM0xTWWp0bTNYRm9neVZFalV1dldyWUtiSUZtUlhhdFdPbjROS01xSk5ZY3B0NjVrU1HSAcIBQVVfeXFMTXcxeGp6aXdWWm9vWFJFS05XaElzMWplU3U4bUlmR0VUMDdvd2ZMcW5ITGFscmM2VWlRTGlCeWQxUnZVSUR6Xzl0M0VNU2hLUUJaX25aODZ0NV9KRU5DRG80Y2hVbXlqcnZNSEZ5cDNHOE9Fc2MtazBrUjVfckZsWkpub1AzZTA0YlpfQTBHeVFWaEF0TVhkZlo2c2RHMFJNOXFoTUZrWWNFQVk1RGFIU3czR2FRbXM3SmViMUJ1Tzl4TlE?oc=5"
-        }
-      ],
-      "stages": []
-    },
-    {
-      "anchors": [
-        "出战",
-        "同场",
-        "将出",
-        "役赛",
-        "战特",
-        "斯退",
-        "星将",
-        "智星",
-        "朴智",
-        "特维",
-        "维斯",
-        "退役",
-        "韩媒"
-      ],
-      "concepts": [],
-      "first_seen": "Fri, 11 Dec 2026 01:34:39 +0000",
-      "id": "b275bc9295cdfcf79f",
-      "person": "梅西",
-      "published": "Thu, 10 Dec 2026 20:46:00 +0000",
-      "reports": [
-        {
-          "key": "b275bc9295cdfcf79f",
-          "phase": "突发事件",
-          "published": "Thu, 10 Dec 2026 20:46:00 +0000",
-          "publisher": "m.dongqiudi.com",
-          "rumor": false,
-          "source": "懂球帝",
-          "stage": "突发事件",
-          "trusted": false,
-          "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5rdEZVZWJuY2Y5MUFqbTFoVmNYeHBvNWpsTUVZa3VHRThBSS00Z3JMUVBkRmloNE5Qc2ZrczNKeGhDWnBqczRTN05fU2p6TXJoUmNPVlhDNA?oc=5"
-        }
-      ],
-      "stages": []
-    },
-    {
-      "anchors": [
-        "bib",
-        "dress",
-        "looks",
-        "mess",
-        "prada",
-        "pregnancy",
-        "speculation"
-      ],
-      "concepts": [],
-      "first_seen": "Fri, 11 Dec 2026 01:34:39 +0000",
-      "id": "07b90f566d31c77abf",
-      "person": "泰勒斯威夫特",
-      "published": "Thu, 10 Dec 2026 21:31:00 +0000",
-      "reports": [
-        {
-          "key": "07b90f566d31c77abf",
-          "phase": "争议线索",
-          "published": "Thu, 10 Dec 2026 21:31:00 +0000",
-          "publisher": "indiatimes.com",
-          "rumor": false,
-          "source": "Indiatimes",
-          "stage": "争议线索",
-          "trusted": false,
-          "url": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxObUMxTVg5M2IzVDE4OWl0MHpBU2k3emxaZmU5aHR5czJCUnQwN3VyQlNHcjFDY2NTQkZWMHN3NXNaM2FPeXVwVzdPRVRDQnhuckoyRlRHSFoycVVOejA4aXl3M2FQaXdXSzZueXVHaVdSLTJ0RVl5SmxSTmNPMVhXZGNpTFVxQUxKZ29JbG04LTN0YVR2RV9EY3NmY21QTVhGaE11WTRmY0c5UWZQaXlUc21MSUpHYkVhWjdjRWZMUjZmYmtSUTItcGNoMmtRVHVVcThnZTh6QzVPUjRrckVmaVFJcWNsajRmUGNyMU1fbkgwd3ZaRE1XRE0tXzZjQdIBgwJBVV95cUxNWmZTUTc2NHM3Y0JsbXczQnQ1b203RHFySkpOQm1kMXZGbVd1MXZaU3VVSV9uckcydmxQMGluVmFlTnFyYkJCRFYzT1kyWEZRSTZZMWZIblZmbUlBRnVzcU9jMnQ0OWdPbEdhTEdPbWNMQlVKWnM0RjNoMHJZN19WM2NzVVhYWlFrNURqTEZWaGdYVERVcl9qVFEySmV5b0RSWGNrZEpmWFVmU0xkOVhTYzI0dEdkcThkWUtleHlLdHgwZW01WS1Gd19Yd1NlbjVFSlk1Zm5QTmpZQ19DQXhMUGJLUW40STlyZk5QeGJTRzdhX2IxTHZ4ZkFLNjEwMlBFRGNj?oc=5"
-        }
-      ],
-      "stages": []
-    },
-    {
-      "anchors": [
-        "alongside",
-        "match",
-        "park",
-        "play",
-        "retirement",
-        "sung",
-        "tevez"
-      ],
-      "concepts": [],
-      "first_seen": "Fri, 11 Dec 2026 01:34:39 +0000",
-      "id": "f8c627d7f3d6b7d70c",
-      "person": "梅西",
-      "published": "Thu, 10 Dec 2026 23:25:00 +0000",
-      "reports": [
-        {
-          "key": "f8c627d7f3d6b7d70c",
-          "phase": "突发事件",
-          "published": "Thu, 10 Dec 2026 23:25:00 +0000",
-          "publisher": "news.sbs.co.kr",
-          "rumor": false,
-          "source": "news.sbs.co.kr",
-          "stage": "突发事件",
-          "trusted": false,
-          "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1XM3NUcy1LeW90SDM1cFUtX0VSSVY2SjNLN3NIZ3RVTjhvcnBNcGdJeHlhdGdUY2lYS3ZKc1ZYejlPbVhDLTQwcUl5SmJIT2pCV1VINHd3LUpvZk5sX0xmaWVHajRqbWxka3lXUnB3?oc=5"
-        },
-        {
-          "key": "92e92acf452e6e4521",
-          "phase": "突发事件",
-          "published": "Fri, 11 Dec 2026 12:10:00 +0000",
-          "publisher": "biz.chosun.com",
-          "rumor": false,
-          "source": "Chosunbiz",
-          "stage": "突发事件",
-          "trusted": false,
-          "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFAtNklkdFBPczdDdUl4MGJCSkhRbjREQkhaZTl5akltV3l4VmI5NGhWS0FpRnZaZmVxVVVMNDUtRkQ3QThod1JSOE9ZSHBDU1VQdDBSRk5FQ0E2blBXYWhQV1pjVnU1UDhHWmtGWWJkQnVncU5XU0hmeUJ2dFFrVkHSAZMBQVVfeXFMTTRQUXk5amxOTEQ2Y2JMal9YYlEzVmZiZGlBZF90Q3pLX3h5UW40M2ZjNFk5aHJyMGZwRmRfd3pyQnM2OWlvd2lMSzVJZ0pVcUx5QlI0dmh4LTdlang2cTc3djVGUTc2cEZwRzhBc3luOXJ5Z18wYWlNMEhDNUYwWnVLNFYyblB4bW5DTk5hTmw1Q0k4?oc=5"
-        },
-        {
-          "key": "695a40eafe353188f4",
-          "phase": "突发事件",
-          "published": "Fri, 11 Dec 2026 12:18:13 +0000",
-          "publisher": "chosun.com",
-          "rumor": false,
-          "source": "조선일보",
-          "stage": "突发事件",
-          "trusted": false,
-          "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPbVk1QjVUZGZya3lFQmhUdFdQNXZnQmFFLTZQTk5oeC11Q2t1QTJqVktGeEt4OXgyanpsdEJ2R3NxOS16ejdMbTB1VS1INHdCbmhJbE1hS0ctd1prUmJfMWNVQW9zTHF3NXBvUHRXdHZjNXhfNjN1VU1ZcjN0all5TGJrWk5kUQ?oc=5"
-        }
-      ],
-      "stages": []
-    },
-    {
-      "anchors": [
-        "awards",
-        "blame",
-        "ceremony",
-        "conduct",
-        "korean",
-        "south"
-      ],
-      "concepts": [],
-      "first_seen": "Fri, 11 Dec 2026 01:34:39 +0000",
-      "id": "3d3c1d1b34723f5c52",
-      "person": "Hyeri Apologizes",
-      "published": "Fri, 11 Dec 2026 00:02:59 +0000",
-      "reports": [
-        {
-          "key": "3d3c1d1b34723f5c52",
-          "phase": "道歉回应",
-          "published": "Fri, 11 Dec 2026 00:02:59 +0000",
-          "publisher": "mk.co.kr",
-          "rumor": false,
-          "source": "매일경제",
-          "stage": "道歉回应",
-          "trusted": false,
-          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1FUVM1VnBWbUlLWFhWVXhIV0J5ODliUDVYWU54d3BjUjNuc1lDMHFLQWpxQW9obGhFTUg2LTRWN3pKRmpuRVNDbTExU3FEdVRnOE0wTTZR?oc=5"
-        }
-      ],
-      "stages": []
-    },
-    {
-      "anchors": [
         "体坛",
         "体育",
         "别季",
@@ -851,6 +675,17 @@
           "stage": "道歉回应",
           "trusted": false,
           "url": "https://news.google.com/rss/articles/CBMiwwRBVV95cUxQYkI2OG1MYVU4N0lJUmQ0NFMxTFRuN3JRc2F1b0ctRGhhSWdhZTBMck55bEJDQndmQm1CYW4xVnhxaGNSQUN1N2c3blJXV29Jc1pFTU9EbUpMZURzNTBHc3hyd2R0eTE4dmNRck5vb3VpWjBSLTVZZUloNHRxUEZoVWg1akJlVFR5TDhfcEtLajBvdzMwLUoxWTIxU3N5V1FRVS03Wi0tS3Z5WEpJNmFjNE1qSHAxWV9SekZocmhpTTd5bUZkeTc3VEpwSUp1MXM5bUw0aHEyU1VXeGdQMlExeGNhVjZfRXZnVDFLYVZhaG10NTRNZHhVenVsQUxldjdDMVFKMHZMNnVfWUZGbUlmRzNiZU80MC1PWkN6dS1vYURUMXJXcXdMMDlRY0t3b05oOXFiYy1xYUVRbXVIcEtUc2tMTDRqVi1GbDN1X1o4MjZkUkNEMFRPVmc2ejJPNV80ZjF2Znd1ak11RDV2RmxRcFVCaXBmZm9ETjlhYVNULWtwRHRoWFR6RXVsaWxYMFN0dzdGYTR0cklFWDk2ODdIY0VPdWhqaVF6VllBcjdBdHFRbG9yOC1LT1hUMFc5cjEyZmIybzAzdk1aNnItX1VyVHNEUi14aXk4SXZpOXJiMWYtbE13Z2x5UnowMWx3TEdfelFkLUpzMldJbDFtSkxlOEpSeVl3NVpycm1ZUkFkUzR1dWhxWERuMW9ZZWdWZkRGLV93Y2dGdk4xTUY0Wm5Nb3FSdmNaZXRFcjdJWW9aSXdzNm8?oc=5"
+        },
+        {
+          "key": "1783b20c4720ba8c84",
+          "phase": "道歉回应",
+          "published": "Mon, 14 Dec 2026 02:57:18 +0000",
+          "publisher": "66wz.com",
+          "rumor": false,
+          "source": "温州新闻网",
+          "stage": "道歉回应",
+          "trusted": false,
+          "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9Sc0R6ajU4alBtOHo0NExIaGFNSTNkZkNrNl9BQjQyaERBQjlsb2NrZlk2NWVMbDRMc3VRcWVZYjAwamdKdVcwS2RiQmkyRlNRTFMtTUxKQ25uUk1hOGx2Qk5MSVZYUlhUTjNkSQ?oc=5"
         }
       ],
       "stages": []
@@ -938,10 +773,513 @@
         }
       ],
       "stages": []
+    },
+    {
+      "anchors": [
+        "ahead",
+        "madrid",
+        "penalty",
+        "puts",
+        "real",
+        "video"
+      ],
+      "concepts": [],
+      "first_seen": "Mon, 14 Dec 2026 04:42:20 +0000",
+      "id": "9af56c79e00f40eeb2",
+      "person": "姆巴佩",
+      "published": "Sun, 13 Dec 2026 20:43:11 +0000",
+      "reports": [
+        {
+          "key": "9af56c79e00f40eeb2",
+          "phase": "争议线索",
+          "published": "Sun, 13 Dec 2026 20:43:11 +0000",
+          "publisher": "goal.com",
+          "rumor": false,
+          "source": "Goal.com",
+          "stage": "争议线索",
+          "trusted": false,
+          "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOcHNPZVFiLUdVX1pJTXFaNmJfb1lnOXhIVWUxelJKZnh5SWl1RUJwQXBzamlRQWMwNW1vOEVMUVBFdjVuRnV3RUVzVThjcjBER3BsZV82cDFBaDdYaVBrZGZoTTR1Zmg1clNIWVE2eDdnQ09XVmc2NzlxOHBGUmpHbktZLUtDVWZyYVU3a2dPU2szUGZlNXJmQ2loTnNvNVJwVTdKTWlMcUxMcDhxZWxQeA?oc=5"
+        },
+        {
+          "key": "a18c60d6d7a8e56463",
+          "phase": "公开回应",
+          "published": "Mon, 14 Dec 2026 02:18:00 +0000",
+          "publisher": "m.dongqiudi.com",
+          "rumor": false,
+          "source": "懂球帝",
+          "stage": "公开回应",
+          "trusted": false,
+          "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1Oa28zVmVqMjRoRXYzU3hTbktEeHpwVEU5bmsteGxGRWhrWTJGbEhBelpVTFhCeDF1ZUdrQWhWS2txNVpBUms4aU53UjdCMEU?oc=5"
+        }
+      ],
+      "stages": []
+    },
+    {
+      "anchors": [
+        "decisive",
+        "delivers",
+        "expert",
+        "osasuna",
+        "penalty",
+        "refereeing",
+        "verdict"
+      ],
+      "concepts": [],
+      "first_seen": "Mon, 14 Dec 2026 04:42:20 +0000",
+      "id": "fb15adbf340372a26d",
+      "person": "姆巴佩",
+      "published": "Sun, 13 Dec 2026 20:58:56 +0000",
+      "reports": [
+        {
+          "key": "fb15adbf340372a26d",
+          "phase": "法律进展:判决",
+          "published": "Sun, 13 Dec 2026 20:58:56 +0000",
+          "publisher": "goal.com",
+          "rumor": false,
+          "source": "Goal.com",
+          "stage": "法律进展",
+          "trusted": false,
+          "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQX09lTmd0OFg1NjJSZktOcml2c1ZqU3J0VDdVZmk3dHlsMzkzT0t1X3VlaXEtY1NYb2RTNVFrVklNYi04aUttNmRiOWxMVm1tWEc0X1h1S1Y2Y2tTTGxMUXdZdW9mZThMM3k5a3k4cjJfLTR5by1IaXRUN0FFdU1vMUpTb0h0MUNJdWR4RS1Ob291UFhadzVnYThCRGVOTHdiVl81SDVUWHZhaHFlazYxOHBvbXkzaE1XVkJTOEZwaHdBdWxK?oc=5"
+        }
+      ],
+      "stages": []
+    },
+    {
+      "anchors": [
+        "archivo",
+        "hands",
+        "penalty",
+        "provocative",
+        "var",
+        "verdict",
+        "washed"
+      ],
+      "concepts": [],
+      "first_seen": "Mon, 14 Dec 2026 04:42:20 +0000",
+      "id": "684197a1205d2a84fa",
+      "person": "姆巴佩",
+      "published": "Sun, 13 Dec 2026 21:01:29 +0000",
+      "reports": [
+        {
+          "key": "684197a1205d2a84fa",
+          "phase": "法律进展:判决",
+          "published": "Sun, 13 Dec 2026 21:01:29 +0000",
+          "publisher": "goal.com",
+          "rumor": false,
+          "source": "Goal.com",
+          "stage": "法律进展",
+          "trusted": false,
+          "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQOFNSRVZmXzE0NkQ0QjVMUXhrMkJrcVpJb0dPMWxOTzc3ZEdMUUl4Y0pCUWpfeGVzTmFDU2RLcWt4TGtBT3ZVcy1MWTBmWUNlQXNsd1F4ck1fZVNrXzVvTTJqVnBLUjNSYlN6MFh6Y2k0ZU5YQ2ZNMVNvcnZfRHc1QldsSXdLT01ldW16NnV5bjl3bGRQTFVVRXhoaXBCamcwckRfTUdkZVQyeGo4Zk5ZTHZQVWkwOElPQTZ5SDloVmpXSlIxSDE3dg?oc=5"
+        }
+      ],
+      "stages": []
+    },
+    {
+      "anchors": [
+        "为演",
+        "了你",
+        "了很",
+        "了治",
+        "们的",
+        "会取",
+        "住院",
+        "体恢",
+        "你们",
+        "取消",
+        "受了",
+        "唱会",
+        "复了",
+        "已经",
+        "很多",
+        "恢复",
+        "我已",
+        "抱歉",
+        "接受",
+        "时间",
+        "歉耽",
+        "治疗",
+        "消道",
+        "演唱",
+        "的时",
+        "经住",
+        "耽误",
+        "误了",
+        "身体",
+        "道歉",
+        "院接"
+      ],
+      "concepts": [],
+      "first_seen": "Mon, 14 Dec 2026 04:42:20 +0000",
+      "id": "a289ae218ae96891c9",
+      "person": "王嘉尔",
+      "published": "Mon, 14 Dec 2026 01:06:19 +0000",
+      "reports": [
+        {
+          "key": "a289ae218ae96891c9",
+          "phase": "道歉回应",
+          "published": "Mon, 14 Dec 2026 01:06:19 +0000",
+          "publisher": "news.ifeng.com",
+          "rumor": false,
+          "source": "凤凰网",
+          "stage": "道歉回应",
+          "trusted": false,
+          "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE9kanZseWlhRHVmRGpRbkhESng0Q1NReVFJaUpFd2dJSV9TYnRxV2gxdGZraF9XQm9sNTJUNTFYLTBEN1ZUWGhyS0JpUmw?oc=5"
+        },
+        {
+          "key": "8872b4758e253d8faa",
+          "phase": "道歉回应",
+          "published": "Mon, 14 Dec 2026 02:20:50 +0000",
+          "publisher": "k.sina.com.cn",
+          "rumor": false,
+          "source": "新浪网",
+          "stage": "道歉回应",
+          "trusted": false,
+          "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE1TZEs0X20yLU8tWHVEZ3pNVGdfcGtxNm50anA4WkFDTjE5UGdJSDc1cWFadm95dVd1Q3dvNWNCSjVJelQ0UDh4WVJ6cFNrc25HWGxtRF9ZVW9sckxobDhpekJseG1uQS1CT05ISG1YN2JWUQ?oc=5"
+        },
+        {
+          "key": "2542d0799112aea8e9",
+          "phase": "道歉回应",
+          "published": "Mon, 14 Dec 2026 02:53:20 +0000",
+          "publisher": "m.sohu.com",
+          "rumor": false,
+          "source": "Sohu",
+          "stage": "道歉回应",
+          "trusted": false,
+          "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQMUNraXhNT0ZfaWJsZmlwdHV6dnUyS2xBaElTallBelpsNXZobHR4dGtENXBpQm9hRkg1d1d0TGZwRHRaNkIyY1JfaHI0X0Y5OW5VYUlCeWtGMG9DcjVNRDRqZDVhSHV2SUFtZHJEejQyRWVGT1JkV3gtYU0yS1YzaHB0QVVrYmtlM1VLdg?oc=5"
+        },
+        {
+          "key": "91f85c965713053cc1",
+          "phase": "道歉回应",
+          "published": "Mon, 14 Dec 2026 03:00:45 +0000",
+          "publisher": "m.sohu.com",
+          "rumor": false,
+          "source": "Sohu",
+          "stage": "道歉回应",
+          "trusted": false,
+          "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNUEl6QXREaHFoMi01UXU4cU9TbnQ1V3FKeE94SERDbEF6eldqY2JGWEMzMDVGeGxUc0FJQjhLWTZzVXYxaElZUTlSUmVtWkNzalRiZWxfLVdwYThlcjFRNTdheEZfTl9PQ1F2V1pPUnRyQm9PYm5mWUFQdU9TWHZiU3NuQmE1Z3p3?oc=5"
+        },
+        {
+          "key": "16509a533f666859a7",
+          "phase": "道歉回应",
+          "published": "Mon, 14 Dec 2026 03:13:45 +0000",
+          "publisher": "k.sina.com.cn",
+          "rumor": false,
+          "source": "新浪网",
+          "stage": "道歉回应",
+          "trusted": false,
+          "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE03QThWRW45dmRLaWJsblhKZDBEeElqNWVoa1J0S0x6UXVMUGlCUlQ2Vk1lVHlDOTlSTXk1SjU4SWZZZXdNRks0QVQzeDdMVzRIbldJLU5aM0t3MG9mRTdfR2lNN3B2cTMzczJxbTF2VGk?oc=5"
+        }
+      ],
+      "stages": []
+    },
+    {
+      "anchors": [
+        "个时",
+        "么有",
+        "人就",
+        "到这",
+        "发长",
+        "和真",
+        "就是",
+        "当和",
+        "担当",
+        "撑到",
+        "文道",
+        "时候",
+        "是这",
+        "有担",
+        "男人",
+        "真男",
+        "真诚",
+        "硬撑",
+        "这个",
+        "这么",
+        "道歉",
+        "长文"
+      ],
+      "concepts": [],
+      "first_seen": "Mon, 14 Dec 2026 04:42:20 +0000",
+      "id": "20d653733f03949362",
+      "person": "王嘉尔",
+      "published": "Mon, 14 Dec 2026 01:52:00 +0000",
+      "reports": [
+        {
+          "key": "20d653733f03949362",
+          "phase": "道歉回应",
+          "published": "Mon, 14 Dec 2026 01:52:00 +0000",
+          "publisher": "sina.cn",
+          "rumor": false,
+          "source": "手机新浪网",
+          "stage": "道歉回应",
+          "trusted": false,
+          "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9RMGtwTHVzXzRocVFxWWJkeVV4ZVRzWTJ5LUFuSFJKbVRfbFdacllvSmo1NWI5ZlpwUDZpcTMtSlBUQ0NVdEdSaWJmTDR0aTE5NEFKRWhwYTU2azZkRjJxX1lJaw?oc=5"
+        }
+      ],
+      "stages": []
+    },
+    {
+      "anchors": [
+        "且劳",
+        "临时",
+        "会临",
+        "伦硕",
+        "住院",
+        "体恢",
+        "其病",
+        "冒发",
+        "前演",
+        "劳累",
+        "发文",
+        "发烧",
+        "取消",
+        "唱会",
+        "复很",
+        "已住",
+        "并发",
+        "康复",
+        "张伦",
+        "很多",
+        "恢复",
+        "感冒",
+        "我的",
+        "文致",
+        "日康",
+        "早日",
+        "时取",
+        "是我",
+        "次是",
+        "此前",
+        "演唱",
+        "烧且",
+        "病情",
+        "的责",
+        "盼早",
+        "硕透",
+        "累过",
+        "致歉",
+        "责任",
+        "身体",
+        "过度",
+        "这次",
+        "透露",
+        "院并",
+        "露其"
+      ],
+      "concepts": [],
+      "first_seen": "Mon, 14 Dec 2026 04:42:20 +0000",
+      "id": "18ff0ed7e9c854c5f3",
+      "person": "王嘉尔",
+      "published": "Mon, 14 Dec 2026 02:49:59 +0000",
+      "reports": [
+        {
+          "key": "18ff0ed7e9c854c5f3",
+          "phase": "道歉回应",
+          "published": "Mon, 14 Dec 2026 02:49:59 +0000",
+          "publisher": "m.sohu.com",
+          "rumor": false,
+          "source": "Sohu",
+          "stage": "道歉回应",
+          "trusted": false,
+          "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNdVFmMV9zcXZna1dFVUhrd3J2bWRyMkd6STJIODdQakZXdFQwU2dBQ01XTTZkYTlfdV9NOXN4d2NzeXEza0F1Y3U0S1FoX3FDSDhmcDRVMklXSjBTS2xZWFB3alRCUDZBb3BsdHkxOVE0M0JwUmp1S0o3bFcwUERiakM0d2ZOOWozSnlwcQ?oc=5"
+        }
+      ],
+      "stages": []
+    },
+    {
+      "anchors": [
+        "临时",
+        "发长",
+        "取消",
+        "唱会",
+        "因临",
+        "成都",
+        "文道",
+        "时取",
+        "消成",
+        "演唱",
+        "道歉",
+        "都演",
+        "长文"
+      ],
+      "concepts": [],
+      "first_seen": "Mon, 14 Dec 2026 04:42:20 +0000",
+      "id": "7b0c000b65b702007d",
+      "person": "王嘉尔",
+      "published": "Mon, 14 Dec 2026 03:08:16 +0000",
+      "reports": [
+        {
+          "key": "7b0c000b65b702007d",
+          "phase": "道歉回应",
+          "published": "Mon, 14 Dec 2026 03:08:16 +0000",
+          "publisher": "k.sina.com.cn",
+          "rumor": false,
+          "source": "新浪网",
+          "stage": "道歉回应",
+          "trusted": false,
+          "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1WZkc5MjVZMmU2THZ2Yi1ETk44WmZLa05JUVZULWpCdzJGN002dW1oemxmbmhOazRyQzRBSzlURHAzNUZFOWhxR1ZpZVR5Z0oyQ1lsUmoxOURad0JqblVnemdNal9SOExwZldENG5iV1A?oc=5"
+        }
+      ],
+      "stages": []
+    },
+    {
+      "anchors": [
+        "住院",
+        "体状",
+        "况已",
+        "发长",
+        "受治",
+        "回应",
+        "已住",
+        "应身",
+        "接受",
+        "文道",
+        "歉回",
+        "治疗",
+        "状况",
+        "身体",
+        "道歉",
+        "长文",
+        "院接"
+      ],
+      "concepts": [],
+      "first_seen": "Mon, 14 Dec 2026 04:42:20 +0000",
+      "id": "45f93e2b71f5da6ed5",
+      "person": "王嘉尔",
+      "published": "Mon, 14 Dec 2026 03:11:13 +0000",
+      "reports": [
+        {
+          "key": "45f93e2b71f5da6ed5",
+          "phase": "道歉回应",
+          "published": "Mon, 14 Dec 2026 03:11:13 +0000",
+          "publisher": "k.sina.com.cn",
+          "rumor": false,
+          "source": "新浪网",
+          "stage": "道歉回应",
+          "trusted": false,
+          "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9tRTFiR0h1R1Y3eGNYTjlYMXhlNFY0UWgyckFMeElaY1NTU1FKdFBKRWdnOUdhV3pYYW5tSjYxMk9jSlAtMnI5dUF6S1V3bmlxeWU1UW5zTzJ5ZFBsZWNTY19DeTZjQWg5WE5EMkx3TUg?oc=5"
+        }
+      ],
+      "stages": []
+    },
+    {
+      "anchors": [
+        "会取",
+        "住院",
+        "取消",
+        "唱会",
+        "已住",
+        "成都",
+        "歉成",
+        "治疗",
+        "演唱",
+        "称已",
+        "致歉",
+        "都演",
+        "院治"
+      ],
+      "concepts": [],
+      "first_seen": "Mon, 14 Dec 2026 04:42:20 +0000",
+      "id": "4164cab604f8e5aa16",
+      "person": "王嘉尔",
+      "published": "Mon, 14 Dec 2026 03:16:00 +0000",
+      "reports": [
+        {
+          "key": "4164cab604f8e5aa16",
+          "phase": "道歉回应",
+          "published": "Mon, 14 Dec 2026 03:16:00 +0000",
+          "publisher": "k.sina.com.cn",
+          "rumor": false,
+          "source": "新浪网",
+          "stage": "道歉回应",
+          "trusted": false,
+          "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5uTWkwTjJ1Qm5PLWhqRGdBcUZtaVFrV2VlY2Zsdl9EeXk2cUtNS2FUdzFiNXJiMkwwb05tdXNaN1FsT3VsLWdQUWxUbjhFMlEwb2ZDTjVQOUZYNmI4MHU3SEVWRmVRUTJUSVo2UmxhUXI?oc=5"
+        }
+      ],
+      "stages": []
+    },
+    {
+      "anchors": [
+        "不让",
+        "不起",
+        "人士",
+        "他离",
+        "医生",
+        "医院",
+        "士透",
+        "大家",
+        "家时",
+        "对不",
+        "已不",
+        "常对",
+        "开医",
+        "情人",
+        "时间",
+        "生已",
+        "知情",
+        "离开",
+        "耽误",
+        "让他",
+        "误大",
+        "透露",
+        "道歉",
+        "非常"
+      ],
+      "concepts": [],
+      "first_seen": "Mon, 14 Dec 2026 04:42:20 +0000",
+      "id": "f2b6bb362500b5232e",
+      "person": "王嘉尔",
+      "published": "Mon, 14 Dec 2026 04:12:51 +0000",
+      "reports": [
+        {
+          "key": "f2b6bb362500b5232e",
+          "phase": "道歉回应",
+          "published": "Mon, 14 Dec 2026 04:12:51 +0000",
+          "publisher": "m.sohu.com",
+          "rumor": false,
+          "source": "Sohu",
+          "stage": "道歉回应",
+          "trusted": false,
+          "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQN1ZtN2RKVDBST0pJWGgwUkVzbUpqU3Z1VWFoaUJoaVFHSWJHZDJ4eE9UTEZLQW80UDNKcEpfUmJoQ25FQWJ4OWZEMTNLRlZtS1haRDVrc2F6eTNxWmtZVkVFTHRUMk9QNlVfSENJOVBYWFpucEZpV3hxWGpCLUlyazR2aFkzMkppY25MNw?oc=5"
+        }
+      ],
+      "stages": []
+    },
+    {
+      "anchors": [
+        "accused",
+        "charan",
+        "death",
+        "folk",
+        "jassu",
+        "khan",
+        "man",
+        "richhpal",
+        "shooting",
+        "who"
+      ],
+      "concepts": [],
+      "first_seen": "Mon, 14 Dec 2026 04:42:20 +0000",
+      "id": "32e223da0d7b3a9b3e",
+      "person": "At Wedding",
+      "published": "Mon, 14 Dec 2026 04:24:19 +0000",
+      "reports": [
+        {
+          "key": "32e223da0d7b3a9b3e",
+          "phase": "法律进展:被捕",
+          "published": "Mon, 14 Dec 2026 04:24:19 +0000",
+          "publisher": "filmibeat.com",
+          "rumor": false,
+          "source": "Filmibeat",
+          "stage": "法律进展",
+          "trusted": false,
+          "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxQc1J3ckFGa1NpbXI5M29KdlBmUEI4UkgzaHRXdTVLVkpzYzl6d1R5REdHb2Nyb3lkeG40MFdsUERRaUhUcWlldU9ibzNEZE5XZEMxWUYzRUZTYnhUQzV4Tl8wUnYwbno2dmM2Uy1KM2I1R0JwSkZFRFVwZWpaaENuMXFQaHFtLUQzODVEV016bEJQTTV0LWpwQmRwZWRjUVNEYy15Y1VKX0ZtTkY0cUp1d2tZTDdNMjhjN0JsXzVpbzZ0b0NiNjdHN0VPSnVFSjdTTWFlNzhhU1BCS2ZJTFkzTHJSVS16cEsy?oc=5"
+        }
+      ],
+      "stages": []
     }
   ],
   "initialized": true,
-  "last_run": "Sun, 13 Dec 2026 13:50:07 +0000",
+  "last_run": "Mon, 14 Dec 2026 04:42:20 +0000",
   "seen": [
     "03038cc5992eba28c0",
     "0a15cae305063cf406",
