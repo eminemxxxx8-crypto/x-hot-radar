@@ -2,125 +2,6 @@
   "events": [
     {
       "anchors": [
-        "denying",
-        "director",
-        "documentary",
-        "maga",
-        "musk"
-      ],
-      "concepts": [],
-      "first_seen": "Sun, 13 Dec 2026 00:35:04 +0000",
-      "id": "507dbd7f4541e48a90",
-      "person": "马斯克",
-      "published": "Sat, 12 Dec 2026 13:02:06 +0000",
-      "reports": [
-        {
-          "key": "507dbd7f4541e48a90",
-          "phase": "公开回应",
-          "published": "Sat, 12 Dec 2026 13:02:06 +0000",
-          "publisher": "indulgexpress.com",
-          "rumor": false,
-          "source": "IndulgExpress",
-          "stage": "公开回应",
-          "trusted": false,
-          "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOTHBBakxjclI2eS1kNkpwOHVjUlU1aGVMb1U5MXl0ZndVNVJudmdkY0lZZWdEbGkxaFdKbm9TWjdDYU1FTE1fRU4wMktBOTNydDItNjhZUXI3bmYwOFcwSHROMVJoMWdydVEyejlEYU9tTmFBczhUWEd5SURncUhsYThOY2twTmNwaXk0R3MtNHN3MVFsc29DT1ZkR2JudDhtV0JKVk5kekk5c1k2RHNvbnNudEhRejRKNnF3cHk0ajM5ZHRNcXhsVNIB1gFBVV95cUxNLVVRamhwMTN0ZU9ndHYtMzIyUnMtSHVyaml3UHR4ekNDNEtjcXRyQk9CVW5mWFhYSzdGaWp1Q2dTSEtZMmE4aERSRks5b3JMMU1EbU1LOUFQRWJtY1A2ZzZJNEx3cHZEWjNrbEd5cE9rZ0M5ajZWN0VPRDEweVRyQUJYa0dtUUE1cGFQcFdIYXZ4RVNCUl9kLUt1V3FyUG9qcWdlNkVScFVYakJPZEJlalBGRGNIbjhWekk4b01kYTRWcGlFa2tiSWtqTlFDV0hpb01MYUpB?oc=5"
-        }
-      ],
-      "stages": []
-    },
-    {
-      "anchors": [
-        "anti",
-        "campaign",
-        "cracker",
-        "diwali",
-        "identity",
-        "questions",
-        "regarding",
-        "religious"
-      ],
-      "concepts": [],
-      "first_seen": "Sun, 13 Dec 2026 00:35:04 +0000",
-      "id": "f3767a66a48b779e02",
-      "person": "Dia Mirza Addresses",
-      "published": "Sat, 12 Dec 2026 14:15:58 +0000",
-      "reports": [
-        {
-          "key": "f3767a66a48b779e02",
-          "phase": "争议线索",
-          "published": "Sat, 12 Dec 2026 14:15:58 +0000",
-          "publisher": "zoomtventertainment.com",
-          "rumor": false,
-          "source": "Zoom TV",
-          "stage": "争议线索",
-          "trusted": false,
-          "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQUHE5MURZekVnTnNDaVBqUXhqdTdvVUx5T3Y4dWZZcjNxeWctank4cjlIYzAyTzJWN1d4WnpoUDVqUFEwcTlYS0RJZnd3U1JhbmdDN09jQUNwdXlHdTdDSE1uZ3l4UVdqRW5iekZwRU5MNmV1VDduY0J1VmFzUkl1dld4b3Z5NDJaOERKV2JXSTVBUHVWQjVHLUpoamtJOVAxZDhtQkNHRjB5dXYybHQycVdkMmVZZjFKY3ZhWFlKZ2FIclhCNFJtRXYzX3FTZE43Y2tBQXVCaFNQSnlfdmU4?oc=5"
-        }
-      ],
-      "stages": []
-    },
-    {
-      "anchors": [
-        "again",
-        "behavior",
-        "opponent",
-        "scores",
-        "toward"
-      ],
-      "concepts": [],
-      "first_seen": "Sun, 13 Dec 2026 00:35:04 +0000",
-      "id": "23b0dc3d8ece763454",
-      "person": "C罗",
-      "published": "Sat, 12 Dec 2026 18:50:28 +0000",
-      "reports": [
-        {
-          "key": "23b0dc3d8ece763454",
-          "phase": "争议线索",
-          "published": "Sat, 12 Dec 2026 18:50:28 +0000",
-          "publisher": "mundodeportivo.com",
-          "rumor": false,
-          "source": "Mundo Deportivo",
-          "stage": "争议线索",
-          "trusted": false,
-          "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxOZUdqN2FOUW5FbWxDdDc1ZUtkanN5bk5LemtEN3VSaHJEZkU4QnRESGdMNXI1X0RNRXlXRzhKY3QwWXZYNms0aXpyNzJ0cnhXQl8wNjNvcThxMzgtQTZpUGRJSVpIb3Q3eVRQTGVHX2trY190UU00a2JZQWFMVU40aVBqcDlQdzVCU2pPTkNoSkxmUEwzWUVGUy0wT0RJdW9reVdXTmxXYk5aZEhpZGNyZG9laXFBdlEyRFZzSHVtVTExdUZDODhiUmVSRF92N0NxXzROQVc0M1VpbmVITktDVHlyVHpySy1MTXAteGxxazjSAfABQVVfeXFMTmVHajdhTlFuRW1sQ3Q3NWVLZGpzeW5OS3prRDd1UmhyRGZFOEJ0REhnTDVyNV9ETUV5V0c4SmN0MFl2WDZrNGl6cjcydHJ4V0JfMDYzb3E4cTM4LUE2aVBkSUlaSG90N3lUUExlR19ra2NfdFFNNGtiWUFhTFVONGlQanA5UHc1QlNqT05DaEpMZlBMM1lFRlMtME9ESXVva3lXV05sV2JOWmRIaWRjcmRvZWlxQXZRMkRWc0h1bVUxMXVGQzg4YlJlUkRfdjdDcV80TkFXNDNVaW5lSE5LQ1R5clR6ckstTE1wLXhscWs4?oc=5"
-        }
-      ],
-      "stages": []
-    },
-    {
-      "anchors": [
-        "angeles",
-        "brought",
-        "died",
-        "dinos",
-        "high",
-        "los",
-        "school",
-        "trigonis",
-        "who"
-      ],
-      "concepts": [],
-      "first_seen": "Sun, 13 Dec 2026 00:35:04 +0000",
-      "id": "7e269620abbbfb4749",
-      "person": "詹姆斯",
-      "published": "Sat, 12 Dec 2026 21:27:43 +0000",
-      "reports": [
-        {
-          "key": "7e269620abbbfb4749",
-          "phase": "突发事件",
-          "published": "Sat, 12 Dec 2026 21:27:43 +0000",
-          "publisher": "si.com",
-          "rumor": false,
-          "source": "Sports Illustrated",
-          "stage": "突发事件",
-          "trusted": false,
-          "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNZDI0NmVtNURWMlY2ZFZDdExRVHo5VUNhZ0xIUm5RTC1PMVRGcHFCV3ZfUjJDVGM5ZzZuWFZkdkpqSjcwalJyR2FsWkE1Q29zOWQ0N1JrY2hsbG5BYzlmVG1nT1dmZkw2REFpajBETEtPRkZfcU4xNUhnNWEwOUQ0eVBJSDREeXdaSVQ2OTNvT2h0czVwR0NxdzFQMHA4eFhsRVlMaDhGS2FaU2JyX1RGYmIyaE00WGdnX1BacElQbjhMUWlFUmJWMGN3?oc=5"
-        }
-      ],
-      "stages": []
-    },
-    {
-      "anchors": [
         "msn",
         "一起",
         "互相",
@@ -1303,10 +1184,210 @@
         }
       ],
       "stages": []
+    },
+    {
+      "anchors": [
+        "affair",
+        "broadcast",
+        "first",
+        "gained",
+        "live",
+        "rapper",
+        "realization",
+        "since",
+        "valuable",
+        "very",
+        "won"
+      ],
+      "concepts": [],
+      "first_seen": "Wed, 16 Dec 2026 07:29:55 +0000",
+      "id": "8509b8b5a17cd67c31",
+      "person": "Yang Hong",
+      "published": "Tue, 15 Dec 2026 20:56:07 +0000",
+      "reports": [
+        {
+          "key": "8509b8b5a17cd67c31",
+          "phase": "争议线索",
+          "published": "Tue, 15 Dec 2026 20:56:07 +0000",
+          "publisher": "mt.co.kr",
+          "rumor": false,
+          "source": "머니투데이",
+          "stage": "争议线索",
+          "trusted": false,
+          "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1IeEJlekZuVzVXaVFXcXFkeTkxOVNWMmhOUVNlVlJiRUsyOW0yTkZyTTRrbmdtV1NzQ2p5endGR2luZTF1QnZnX3VqN1Z1b19xVXNuTUZncWx3YWl0MmxlZ0lOLUNiUW9vT2p0M2xneGk5cUY4emNr?oc=5"
+        }
+      ],
+      "stages": []
+    },
+    {
+      "anchors": [
+        "again",
+        "dispute",
+        "life",
+        "performer",
+        "showgirl",
+        "trademark",
+        "vegas"
+      ],
+      "concepts": [],
+      "first_seen": "Wed, 16 Dec 2026 07:29:55 +0000",
+      "id": "1bfdc94c7b99e6ebcd",
+      "person": "泰勒斯威夫特",
+      "published": "Tue, 15 Dec 2026 22:36:05 +0000",
+      "reports": [
+        {
+          "key": "1bfdc94c7b99e6ebcd",
+          "phase": "法律进展:起诉",
+          "published": "Tue, 15 Dec 2026 22:36:05 +0000",
+          "publisher": "Billboard",
+          "rumor": false,
+          "source": "Billboard",
+          "stage": "法律进展",
+          "trusted": true,
+          "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPM0tVRWhhV0xuWExpdXVKZVZaR19sUUVYMEFHV3BVMFgtaDJnRlU0dVd4SUprdGVaZXpybnJ0YXF6UEtXa0tiaVU4c1hsRnhUSllkdTAxaUlwa1otV2VQN2x5MGd3WGI4WFVWS1llSW16NGFWcDRPNGpUblVLYy1ZQUtyakFVT25hM3kyaUtBRmIzbkU?oc=5"
+        },
+        {
+          "key": "3148d58b42ef65a59c",
+          "phase": "法律进展:起诉",
+          "published": "Wed, 16 Dec 2026 00:42:05 +0000",
+          "publisher": "mynewsla.com",
+          "rumor": false,
+          "source": "MyNewsLA.com",
+          "stage": "法律进展",
+          "trusted": false,
+          "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNM2VKbzNSNW9nUng4bUh5OWJaVjJ6bTM1aDlzbFdLNWFvblk2NWRXOWdYdUtsRWZkVi1FdEpzbU1qZmROV2tRN1RoVk9lb0pNUGxmS1R0TDRQMnlQN2lleUc0X3k5QVhKSWRJUUF3X0JBRDljWkY0ZHZZby14U0doZlBhS2JpT1JQc283Yi1qM013bTNlNUVuVmZBSHVaQVF2c0NXZGJHZlBLVDA?oc=5"
+        }
+      ],
+      "stages": [
+        "法律进展:起诉"
+      ]
+    },
+    {
+      "anchors": [
+        "cat",
+        "cybercab",
+        "miami",
+        "stumped",
+        "tesla"
+      ],
+      "concepts": [],
+      "first_seen": "Wed, 16 Dec 2026 07:29:55 +0000",
+      "id": "57abf366155fe0b42f",
+      "person": "马斯克",
+      "published": "Wed, 16 Dec 2026 00:32:02 +0000",
+      "reports": [
+        {
+          "key": "57abf366155fe0b42f",
+          "phase": "公开回应",
+          "published": "Wed, 16 Dec 2026 00:32:02 +0000",
+          "publisher": "motor1.com",
+          "rumor": false,
+          "source": "Motor1.com",
+          "stage": "公开回应",
+          "trusted": false,
+          "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBMbjVtakhWa2RWLW9ZRHBZR2R4SGtEWUNvbkxJUXU2eXlRb3R2ODlGa0pacUZUYTU1dzRGaXFhT2lFZ0dIcGoxZlJWMzB3M3FQc3M5QmN1bDR6eThDWlF2eF9GSS1UcFlNSi1HUQ?oc=5"
+        }
+      ],
+      "stages": []
+    },
+    {
+      "anchors": [
+        "life",
+        "second",
+        "showgirl",
+        "suing",
+        "woman"
+      ],
+      "concepts": [],
+      "first_seen": "Wed, 16 Dec 2026 07:29:55 +0000",
+      "id": "d24b2750e31d5323bb",
+      "person": "泰勒斯威夫特",
+      "published": "Wed, 16 Dec 2026 00:39:00 +0000",
+      "reports": [
+        {
+          "key": "d24b2750e31d5323bb",
+          "phase": "法律进展:起诉",
+          "published": "Wed, 16 Dec 2026 00:39:00 +0000",
+          "publisher": "usatoday.com",
+          "rumor": false,
+          "source": "USA Today",
+          "stage": "法律进展",
+          "trusted": false,
+          "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNME1QeldwNDVUT3RMZmx4b0VMeVFrcFBOUHZ4QkdBMjJPQld2VWI0WU91UG1aY2tucVE0d0hlalB3MGt6T0hGTk1xR1ZnVzRvR0tqcXJuX0ZTM0dtMEFuSjFXaWExeFpFWXM1US1MVElXQVRRU0NLZjg0a1ZqMzJZaDZqM0d6RlREeE85ZmdzVkx6MUM1Umpaa2dHRF9QTWlLVVFTTTRmYm9UckNEUG01RFNrWDVQZThPdFJGRFBtT2Nsc1ZjOFd6cXJWN1p1WmYtZnc?oc=5"
+        },
+        {
+          "key": "c9f014819d2fa0fccb",
+          "phase": "法律进展:起诉",
+          "published": "Wed, 16 Dec 2026 01:51:00 +0000",
+          "publisher": "lawcommentary.com",
+          "rumor": false,
+          "source": "Law Commentary",
+          "stage": "法律进展",
+          "trusted": false,
+          "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNeW9PdWJoWFJ5QnhQdUhudXRoTnRrUFh2VE84NHNzMnRKU0owTDE0VGRYRmYwSHNuOTgwNkktWTVxZW1lbFJVTmpnSUZTTjdOejVqN0huNlRKeVRLTGJkOXY1T2tBT0l1RTE2NlB3WDhmNUxkM05aMFFJaFZnMWg0SldXVWFBOWhGM3Jfc2Nn?oc=5"
+        }
+      ],
+      "stages": []
+    },
+    {
+      "anchors": [
+        "中国",
+        "人民",
+        "其历",
+        "到抱",
+        "历史",
+        "及其",
+        "史怀",
+        "国人",
+        "对中",
+        "心感",
+        "怀有",
+        "感到",
+        "我对",
+        "我的",
+        "我真",
+        "抱歉",
+        "敬意",
+        "有深",
+        "本意",
+        "欠妥",
+        "民及",
+        "深深",
+        "深的",
+        "的敬",
+        "的本",
+        "的言",
+        "真心",
+        "绝非",
+        "言论",
+        "论欠",
+        "这绝",
+        "道歉",
+        "非我"
+      ],
+      "concepts": [],
+      "first_seen": "Wed, 16 Dec 2026 07:29:55 +0000",
+      "id": "3bd9b545424819861c",
+      "person": "姆巴佩",
+      "published": "Wed, 16 Dec 2026 04:20:45 +0000",
+      "reports": [
+        {
+          "key": "3bd9b545424819861c",
+          "phase": "道歉回应",
+          "published": "Wed, 16 Dec 2026 04:20:45 +0000",
+          "publisher": "cls.cn",
+          "rumor": false,
+          "source": "财联社",
+          "stage": "道歉回应",
+          "trusted": false,
+          "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE9YeU45ai11OHJlR3hfN3NQYjBmZkNPZGx1UHh0RlJjXzhhMkxYWjlxX2ZVNmlFSzR3V3lzdTRwWnU4UjVVd3Z1Mg?oc=5"
+        }
+      ],
+      "stages": []
     }
   ],
   "initialized": true,
-  "last_run": "Tue, 15 Dec 2026 15:45:23 +0000",
+  "last_run": "Wed, 16 Dec 2026 07:29:55 +0000",
   "seen": [
     "03038cc5992eba28c0",
     "0a15cae305063cf406",
@@ -1394,7 +1475,9 @@
     "dbdfcb1315db3cdf96",
     "fab6b997d960b12a2c",
     "31bc4edb9df2e50bd4",
-    "ddacd1e86c106a7d43"
+    "ddacd1e86c106a7d43",
+    "1bfdc94c7b99e6ebcd",
+    "3148d58b42ef65a59c"
   ],
   "version": 2
 }
