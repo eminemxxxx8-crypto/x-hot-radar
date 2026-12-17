@@ -1672,6 +1672,28 @@
           "stage": "公开回应",
           "trusted": false,
           "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQaS1tR2poV3RtbUVmZEwxdVV3QlhMTEF4X2dLWXFTLU9heENEb3VsU2RMNDdNdDMwbk13cjhXSEhxUGxSX1NGNnkwMXdJWElTdXpxRkxENDJKS01EY1V1WXg4c0tWNTFPYkJ5QkdQSVZZNnI3NlJ6emNjVElLZVRwVlI2dHFNYUYwV1BIYmpVY0RMR0FWVjJadkVvaFFVUklCQUJ3SVVUWEFDeDVtNmhHZFFEcm9CYXo1SXRsNTBvY2wtRHNoVkJCdXMyUzY?oc=5"
+        },
+        {
+          "key": "c98f7a6df0e42537f6",
+          "phase": "公开回应",
+          "published": "Thu, 17 Dec 2026 15:28:00 +0000",
+          "publisher": "reuters",
+          "rumor": false,
+          "source": "The News International",
+          "stage": "公开回应",
+          "trusted": false,
+          "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNS0hsREJXbTdGaEY1RjhkOElkeGxFcnlPbXVRUzlOU0xabnZmNU9wRWFXQVZBMGcwaUlGZ1F2V0IwN3FRZXd3dWp4UWhuc0FCLVk3YTlyejF1LU84Tk83NjRDNXZfZXJaSy1JeHhGMWtPR1RJX0NfcFlsemU2N0VFTTBVSGdVMUhGd2JsQ0VLZ05wMEZmTzRwTUlYYU04REhvX0RMZ0RmcTRXd1NMYl9KeHpzQWxfZmdKRUHSAbYBQVVfeXFMUFRiQ0R3eXpDRnluZVNNWEtvbXpoNndTY3dOSlMtYlA3NUFyUVJhR0hvZFNiNi1UOXRBbE00Tkdwc2JTemd0M1EwcF9nSUtxS0tsbi01ZzB0Ti1jb0VPb0FENXZqUEpwYmFYWUY2M0R5a0wtZmVNbENRZ1otWHIzRV8xOVpjRHBYalM2Z0pnUlBVd0FPN3BONlR4R2p2NmxpSDhTT2NMbnhUX2NtV3R5THRGUWEzVHc?oc=5"
+        },
+        {
+          "key": "113dbdb7d68b405b21",
+          "phase": "公开回应",
+          "published": "Thu, 17 Dec 2026 17:04:02 +0000",
+          "publisher": "datacenterdynamics.com",
+          "rumor": false,
+          "source": "Data Center Dynamics",
+          "stage": "公开回应",
+          "trusted": false,
+          "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNRE9LUFNBOHBYc214LXU5cC1BeGxyck5zckpYQ3ppazcxVDJTcnFtcDU1eExlRzFDM09jcldSUUJtRFdSaXY3YlZvXzJGRzJVNDZWVE1ldUZKcGh4bGItUUVXcnJnYUQwTWhNVUFjdC1GT0JxN29kU3RIZ3RBQnB6NG1Yb3EyOHVsQlFKWGx4ZjlTS2hkWGJheEhZR1JyZU9udk1udDRHU1VxZjhlMEE2aUhrUkRzNmVXQmU4S3RKbWZ4eUZ2?oc=5"
         }
       ],
       "stages": []
@@ -2176,10 +2198,145 @@
         }
       ],
       "stages": []
+    },
+    {
+      "anchors": [
+        "blackout",
+        "china",
+        "javier",
+        "kylian",
+        "madrid",
+        "major",
+        "provides",
+        "real",
+        "tebas",
+        "update"
+      ],
+      "concepts": [],
+      "first_seen": "Thu, 17 Dec 2026 18:37:23 +0000",
+      "id": "04850ca5e9ec7e369c",
+      "person": "姆巴佩",
+      "published": "Thu, 17 Dec 2026 15:24:56 +0000",
+      "reports": [
+        {
+          "key": "04850ca5e9ec7e369c",
+          "phase": "争议线索",
+          "published": "Thu, 17 Dec 2026 15:24:56 +0000",
+          "publisher": "goal.com",
+          "rumor": false,
+          "source": "Goal.com",
+          "stage": "争议线索",
+          "trusted": false,
+          "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNemUxbHlXQktJU1JuS1h6MlJLYk43VlVoYUk0UG9nV2d2a0tWQ3ozWjR6NFN4T193Ujhma1ZXVjZDNm8ybDJWOGpld0twWjNNUGUzbFZ6Nkp4U0hFR0JQOC1vdTRlMHowQW9vUDAzNG9ZSHF0MUg4TWZUdG5XbnBKRjN5T1AwNGI2WjltU0ludTBBRmhGckZTSTdUVUNtQ2hGQ2lLVG9lNmdFWUUy?oc=5"
+        },
+        {
+          "key": "d4c7fe50edb6422d4e",
+          "phase": "争议线索",
+          "published": "Thu, 17 Dec 2026 16:34:00 +0000",
+          "publisher": "independent.co.uk",
+          "rumor": false,
+          "source": "The Independent",
+          "stage": "争议线索",
+          "trusted": false,
+          "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQWV9jYXA1Q00tbUVDbHRzdDd6QlZJTmw3Tmp5ZUxFQmcySWZqRDk4bDZxQ3hJejl5VjNsejZ2UVNfQjFrV3RGbWFYZE0yZXR2SzhQbU43WUFpclVELTNpUzRhZHdlWHR3cXRVbDNSZE1LTmFvRFEtTkd2QXNhTGp1bzNRTGllajhZNkpRR0JncW00cGhwYXRtY1VTYzgyVnc0YWVsU09WcXB0WllQ?oc=5"
+        }
+      ],
+      "stages": []
+    },
+    {
+      "anchors": [
+        "claims",
+        "die",
+        "grok",
+        "instructed",
+        "mother",
+        "son",
+        "suicide",
+        "who"
+      ],
+      "concepts": [],
+      "first_seen": "Thu, 17 Dec 2026 18:37:23 +0000",
+      "id": "e5f6642fed3623c678",
+      "person": "马斯克",
+      "published": "Thu, 17 Dec 2026 16:19:19 +0000",
+      "reports": [
+        {
+          "key": "e5f6642fed3623c678",
+          "phase": "法律进展:起诉",
+          "published": "Thu, 17 Dec 2026 16:19:19 +0000",
+          "publisher": "tmz.com",
+          "rumor": false,
+          "source": "TMZ",
+          "stage": "法律进展",
+          "trusted": false,
+          "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOUzcxVXZVRko0WTg0TFBWLWk5VFl5VlNfVGZNN2ZDWDNEdFZLS2JhRUh1WlhSMWlhcFB2RVNsUDhoQktGMFJuc2NOTE13aGtTenBfQmNtcXJrSVRzRWdnSTFxTlVqLVdldmItYWRWdFBfRkxrMC1UYV9IOWhtMWViRklfaw?oc=5"
+        }
+      ],
+      "stages": []
+    },
+    {
+      "anchors": [
+        "brace",
+        "clip",
+        "nassr",
+        "stadium",
+        "steward",
+        "viral",
+        "win"
+      ],
+      "concepts": [],
+      "first_seen": "Thu, 17 Dec 2026 18:37:23 +0000",
+      "id": "a6658d0cfa609ff00f",
+      "person": "C罗",
+      "published": "Thu, 17 Dec 2026 17:13:57 +0000",
+      "reports": [
+        {
+          "key": "a6658d0cfa609ff00f",
+          "phase": "争议线索",
+          "published": "Thu, 17 Dec 2026 17:13:57 +0000",
+          "publisher": "bolavip.com",
+          "rumor": false,
+          "source": "Bolavip US",
+          "stage": "争议线索",
+          "trusted": false,
+          "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPVS1JR1JzUnoxSWliWWZZc1NhbDRCOTd5UGxHN2hRd0pIOWg2dUM1a1ZKUTkyMlcwdTBJYmNaSFdQYWd6QUd3LWFQaXIxLTZWZThSbGk4anY3S3FxWVdMd0ZQWlFVamFDWHV5SkoxeVpEd3pWZXdmS1F1czd5MVliZ0ViTHdXSXJkNzVyMTZuem5IcWpZUHU0MVZMZlpIaDdPX1pOWU9QeXA3OXNUQzJ1ZGNhUkIxM0g3ZHBaLXk2blFScXpmeVHSAcsBQVVfeXFMTXNIcU5wdEV1VlpxLVo3aDdvcVJadV81WlhTZzRHaThJODdUMlRjWEZ5Yms1clFCWVlFRTl4R1hjdlZSR0VPclo5aHRZaFBaWkRZVjZrN0pPRG5fR2QyRnBIeWFGQTdFajA3MDZDOTJXMHBFcUhRTktmLVZRN1FXcVJFV3hwNkxPX2pWUndwdkZJWTZ6Q3RDZVdpUk1sbm94dWdCcGZwU0M1NExtNk1uU01hOWIwSXNhWUhOOTl0VUpGQlhVWTZZMzNrN1U?oc=5"
+        }
+      ],
+      "stages": []
+    },
+    {
+      "anchors": [
+        "debate",
+        "finals",
+        "hero",
+        "lakers",
+        "nba",
+        "stance",
+        "statue"
+      ],
+      "concepts": [],
+      "first_seen": "Thu, 17 Dec 2026 18:37:23 +0000",
+      "id": "84931da536ff1708ef",
+      "person": "詹姆斯",
+      "published": "Thu, 17 Dec 2026 18:32:00 +0000",
+      "reports": [
+        {
+          "key": "84931da536ff1708ef",
+          "phase": "争议线索",
+          "published": "Thu, 17 Dec 2026 18:32:00 +0000",
+          "publisher": "nypost.com",
+          "rumor": false,
+          "source": "New York Post",
+          "stage": "争议线索",
+          "trusted": false,
+          "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxQa0RnbWN6NEtuNk1jdUM0LVhHdFlOQm5WckljNjFxWFM5ODd5NVozcGhLcTF0TExCU2F4bjQtN1FfZXI3N29CdWw5Ty1IRHlIZm4za0swUEtFUGlSdEZ5YTN1MkxyNE5xeUVPZzNwTTlxUXRaYjBLZ0hXQnJKbU0wM3dNMVlrdnlmTE5qY19IUDZoTlN5dV9SVi1NWkFlcXdjc01IZk5OUERlZFZ5bnhYYUQtQ19fOUFVWmJxb2hDTW13MmMtN1ViNEd1S1J5R1hpU3Z2a0cybTRORmRucDZEaWZB?oc=5"
+        }
+      ],
+      "stages": []
     }
   ],
   "initialized": true,
-  "last_run": "Thu, 17 Dec 2026 13:33:58 +0000",
+  "last_run": "Thu, 17 Dec 2026 18:37:23 +0000",
   "seen": [
     "03038cc5992eba28c0",
     "0a15cae305063cf406",
