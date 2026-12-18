@@ -2,91 +2,6 @@
   "events": [
     {
       "anchors": [
-        "chaturvedi",
-        "leader",
-        "pakistani",
-        "priyanka",
-        "sena",
-        "shiv",
-        "trembling"
-      ],
-      "concepts": [],
-      "first_seen": "Tue, 15 Dec 2026 15:45:23 +0000",
-      "id": "9b644300432c32e62f",
-      "person": "Sanam Saeed",
-      "published": "Tue, 15 Dec 2026 06:25:38 +0000",
-      "reports": [
-        {
-          "key": "9b644300432c32e62f",
-          "phase": "公开回应",
-          "published": "Tue, 15 Dec 2026 06:25:38 +0000",
-          "publisher": "bhaskarenglish.in",
-          "rumor": false,
-          "source": "Bhaskar English",
-          "stage": "公开回应",
-          "trusted": false,
-          "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOa1V5LWx0YVFIQUlUa0trNFlvVHFHQXpqLW5WaWtUYmFHbTRhcmpYRVBhZW1jRnFXRDE1SHdWMUQtY1o5ejhPVl85T212NU10UGV5aUhCOE51R2NxMEIwTmhlZ19CeG5rNnB6Nk9iWVpDdzNhTko1c2VDVncxY0xiUTc1V0hPUVdyOWxvdEdQcTFYQm5kRGk1ano3Uy1OZUJSb25YN1Y1Q2gySzNMQ1NxdWNTajFac2FOekVPN1AydVpiOVV2VmxWUtIBzgFBVV95cUxOeVV2OUFOZ25yaHc1Ujlkc2Y5VXFqWWRNZTd5cUwxZlFGcWhKV0JvTnc0NW00VjhBaDZHOGhmR2JTTXBaTzRKNER6a2hCUDN6MUxETm9WbEkwaG9iOEJ2c1VLa1ZWSTlKVUw2NzVwQTFzUUtQenlOX2tfVTJEQzZhd1EzWTVCaV9KX2ZTVWRyZUthbWNtNnJFZ0oxRnh2N3laUjhHRm5oeHlJR0w2VVV1R0drbHhweUNXYllSODBCTU1sZjJ2WG5LWVhobWE3UQ?oc=5"
-        }
-      ],
-      "stages": []
-    },
-    {
-      "anchors": [
-        "ers",
-        "magic",
-        "orlando",
-        "philadelphia",
-        "playoff",
-        "routed",
-        "series",
-        "single",
-        "survive",
-        "yet"
-      ],
-      "concepts": [],
-      "first_seen": "Tue, 15 Dec 2026 15:45:23 +0000",
-      "id": "0e075adac82c3d2e51",
-      "person": "詹姆斯",
-      "published": "Tue, 15 Dec 2026 06:50:04 +0000",
-      "reports": [
-        {
-          "key": "0e075adac82c3d2e51",
-          "phase": "公开回应",
-          "published": "Tue, 15 Dec 2026 06:50:04 +0000",
-          "publisher": "sports.ndtv.com",
-          "rumor": false,
-          "source": "NDTV Sports",
-          "stage": "公开回应",
-          "trusted": false,
-          "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQTXlNZlRpN1Vvb05xVlVTalI1SDM1Y3AtNkk1S0o2aGtMdEM3aXhOZjM0dVRaQ3M1QWpwc0puOGI0SHZkZnhqdXdwdkJOTjhvUVNqZThlQndjclJyS2dwa0NFN1JQLUxWNEFudGctREFTWDBvVXdRbmptZEJaSHUybk9temFPZEFCVzJJdkZienNWUkJrQnNURlQ1MEEzdFRmUFc0Unk0MUVCdXNmUkVzSmloVV9qTk5pYUNReVRYblFIM1lXS29ScG5RRGxjQ1djeVBPcE1LYzlYY1E?oc=5"
-        }
-      ],
-      "stages": []
-    },
-    {
-      "anchors": [],
-      "concepts": [],
-      "first_seen": "Tue, 15 Dec 2026 15:45:23 +0000",
-      "id": "17b54375b40d1da720",
-      "person": "Momtaz Begum",
-      "published": "Tue, 15 Dec 2026 08:02:02 +0000",
-      "reports": [
-        {
-          "key": "17b54375b40d1da720",
-          "phase": "法律进展:被捕",
-          "published": "Tue, 15 Dec 2026 08:02:02 +0000",
-          "publisher": "newagebd.net",
-          "rumor": false,
-          "source": "New Age BD",
-          "stage": "法律进展",
-          "trusted": false,
-          "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBORE9aNlEzSHViWk53NDJOVF9KQUxuVVZQY1RZRzY2VTh1M3JJSklERlZfeWd6THIwbzFSWnhoamczNFlFRDhMOUM1YnBPT2pkREEwMVpqWC1pWW5RTEZYQUkydVNJdklIVlVNMUF0Q3ZLcXVT?oc=5"
-        }
-      ],
-      "stages": []
-    },
-    {
-      "anchors": [
         "affair",
         "broadcast",
         "first",
@@ -726,6 +641,17 @@
           "stage": "公开回应",
           "trusted": false,
           "url": "https://news.google.com/rss/articles/CBMihwJBVV95cUxOOWZ4V0RHSl9sUGFjU2dzNTI0Z3VIR2FVd0pfWU5IVEV6a01VazVlamdub1BEWS1sZmlfMDlOa0FlTUU2UFc0UUp5Z2wtVjRoMVBXZy1zWGZwZS1uU19YYnJmWUhFZkNFVXJHaHhhQTgxdFZIbnhmM3FxeTlPZ2lMVjBEd1ZsZU5EUF9Bb1FPa05uZDkwZjRWcjRoX3dHcWstemZfeUVRczRQNmZMV0c0a1BqN1R1ZzVsWlFydlUydDZoY3JmNldqMXdZd3Y1c250M2FabVZ3WUxFQXY3TmhRNVpZVWN2T1FYZ0J0b2VRZmYxVENwNVY0UDN6ZGJHQmZxV1pfeHI1c9IBhwJBVV95cUxNR21vYXN5cjlJVE1iQlp4SWd4c0JxT2l4dTZfMlpITlZlRWw4RHJFSGdGZ2wxLVRwUHN1b3pIRklRZ0VRTTNLWEZfc3ZsX0Q4cVNmWVR4Njd1Wm1rbG9mTUdNRlh0RnBOQ2JUMzY3bldLUnRvMUdpLU1EM3pyYmw5c3hVeC1RRms1eHYxVGlXZEM5Z2lUS0hKNDJwMWNjYW5SbGhyS09XUjNBRi0xOWJmM3NsTm0yWEFHeTd1dmFhN2NtQW1LSXQwU2pqcXRwUlJIVklFWTFmTHVkLTNmTnEyalhLa1NkRDdXbFIyeElfSGllSGc4TEtMcXJ1dVd1d2NfUGlydmxCMA?oc=5"
+        },
+        {
+          "key": "ee39e5cc3df2e922f5",
+          "phase": "争议线索",
+          "published": "Fri, 18 Dec 2026 15:11:41 +0000",
+          "publisher": "bunkered.co.uk",
+          "rumor": false,
+          "source": "bunkered.co.uk",
+          "stage": "争议线索",
+          "trusted": false,
+          "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPa3VVTlJsdklheVRQQmxfVXFWbmtCWUlaWVg4aFUxNzJVbHVvbVZ5ZnJvdVRfc2hKMzJQcWNqZ1VhQXhVMVduZU82XzVzdFVvdEdXWk8wZE5hUS1TRFBQZ1kydGhNb2o2cUptUGVPcHJJX1REeTVIWXpUX2VpZWZEZXQzem9JZGp4OUtyODRPWnZNeFk?oc=5"
         }
       ],
       "stages": []
@@ -2678,7 +2604,7 @@
     }
   ],
   "initialized": true,
-  "last_run": "Fri, 18 Dec 2026 13:58:18 +0000",
+  "last_run": "Fri, 18 Dec 2026 18:47:02 +0000",
   "seen": [
     "03038cc5992eba28c0",
     "0a15cae305063cf406",
