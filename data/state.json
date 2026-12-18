@@ -1751,6 +1751,17 @@
           "stage": "道歉回应",
           "trusted": false,
           "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOME5fUm5HSTh3Vy1PUmRrdFU5V2dHLWo2a3NPYVg0UlRlUFlJd2xKWlF0c3VwTjEtYV9FY25pWllJODZfVVA4NGJ2ZEo1S3pTa0JGcnppV2NxRkF5RzAzQVlrWWJqTTNJUGVvV1ZaeGk3blJuV0RsR2lDTWc2cllvd2plUVNsUGc?oc=5"
+        },
+        {
+          "key": "e9e908c3d52b87c204",
+          "phase": "道歉回应",
+          "published": "Thu, 17 Dec 2026 23:11:12 +0000",
+          "publisher": "mx.ibtimes.com",
+          "rumor": false,
+          "source": "International Business Times",
+          "stage": "道歉回应",
+          "trusted": false,
+          "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE9ORkRoTmpKdHliTndGQVRybTRYOTlGd3doMDBOenI1dDh2dElHdWd2cHMtOVJzNFRPeVZUbTFXZUl1TmdYOFFBSkJYaldNNEg4VWZDYmR6Y3VOd280Z3J2R0trVW1sTFozWk15c0RHTG9qQQ?oc=5"
         }
       ],
       "stages": []
@@ -2081,10 +2092,123 @@
         }
       ],
       "stages": []
+    },
+    {
+      "anchors": [
+        "addiction",
+        "gambling",
+        "man",
+        "maryland",
+        "spacexsi",
+        "suicide"
+      ],
+      "concepts": [
+        "betting"
+      ],
+      "first_seen": "Fri, 18 Dec 2026 01:42:54 +0000",
+      "id": "be413f7130d6fbff48",
+      "person": "马斯克",
+      "published": "Thu, 17 Dec 2026 22:08:18 +0000",
+      "reports": [
+        {
+          "key": "be413f7130d6fbff48",
+          "phase": "法律进展:起诉",
+          "published": "Thu, 17 Dec 2026 22:08:18 +0000",
+          "publisher": "cnbc.com",
+          "rumor": false,
+          "source": "CNBC",
+          "stage": "法律进展",
+          "trusted": false,
+          "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNWmZiaDhLbVJZZTk1ZXpWS0NMSlp4UGFxTmI1a3lDVm1LZWtoclVDTldVX1UzcXJ4YkdRdnduaVFWTlo4RkxBQkZ3RjZoV20zTmVPcmdVWmFHVDBzVEpWdXJ1YkF4blVIcFkxV1h0WkJFZENjRWpKMHc5NU4xZkl6bNIBhgFBVV95cUxOQ1JxRHJSNGFOckRSWE4zSGoxQW8za3ExVWtmSHRGS0lrRkFmVlktWjA2bllUcGpDNThuMWNDd0owRFc0VU9helB4UmVWTUEybzRVSVFCVFlaRGMtM3FpWlB6bHhYRjJMZHdHOURLRmZuMGpDQ2VnbWF2bkdEaERXcHNPb3hBUQ?oc=5"
+        },
+        {
+          "key": "9c34568f2d4b32e8ce",
+          "phase": "法律进展:起诉",
+          "published": "Thu, 17 Dec 2026 22:57:34 +0000",
+          "publisher": "tech.ifeng.com",
+          "rumor": true,
+          "source": "凤凰网科技",
+          "stage": "法律进展",
+          "trusted": false,
+          "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE5aZlRRU3VLZW1iMDIzTHpaQW9QcDAwZU5XVVpLb2lZWUw2a0kycy03UkJ3RU1KOGI5Nkk0MXl1ZXhhSWMtT0I1bTNPd1Y?oc=5"
+        },
+        {
+          "key": "f2513477e1c1e2807c",
+          "phase": "法律进展:起诉",
+          "published": "Fri, 18 Dec 2026 00:14:06 +0000",
+          "publisher": "hindustantimes.com",
+          "rumor": true,
+          "source": "Hindustan Times",
+          "stage": "法律进展",
+          "trusted": false,
+          "url": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxOWWRiY2lJSXlkSl9mTlJtMHlUcTFEdTJUX1ktMVdqMW4xLTRTcWdBaUlsSmFPZWY3c29SNmVPVzBoWEhfcWxlWDRJcUg2cWZSaXAwNGdYbDY4cS1LenlPeUE1VFpFRWtQU19oOTY0VkcxYjJ3Mlh1N2F5NkhMM2pmZ1c1NVc1SG16eDBnWEZoQXAzZmlQOG42dTNpZ3Rac3RmTlI2clpLTkxmSm9VbG5MdWhKLXFNbTREMG1iWHQ2LXpWSGVIekVFRGlNaHJLS3ZWTEFqWW5OM3loVkMwdXJBYWJoN2h2bS03TFozM3p4TzV5TEFDRzY0cjUtcnVldVXSAYQCQVVfeXFMTXhGcVhaelplNEpod1YyVkZLTzhZYWNOdlhlNkRySEplbHFHQWhNWVpJaTZ2dHNmU2hFdmtEWDhfUElBSFRuWWpoa1NCZEF5dFhNM1Aya3M0MDhfTmVoam4ydWpFNkpncEhkbFg3RjNwTnVfWUtzWHM3YjBSanU4bGlIR1lGenpxQkJjTVRSVG5lRmw5UkFIbnZKNjk2eDByVlVvYWJONFc2YXNfMUxseGl0NHEwZC1nWWhnYzBYTGZnbmxFWG9qZndDckVuV2RwM0dZajBuNkdTWGlPaUVFbFh1cWptRVlhY0NMUXg0OGNEZFJVWW9qT1ZQNVZxczBWMGdxZkU?oc=5"
+        }
+      ],
+      "stages": []
+    },
+    {
+      "anchors": [
+        "before",
+        "clash",
+        "exchange",
+        "fayha",
+        "steward",
+        "viral"
+      ],
+      "concepts": [],
+      "first_seen": "Fri, 18 Dec 2026 01:42:54 +0000",
+      "id": "5b3c46b380ed9a714b",
+      "person": "C罗",
+      "published": "Thu, 17 Dec 2026 23:19:51 +0000",
+      "reports": [
+        {
+          "key": "5b3c46b380ed9a714b",
+          "phase": "争议线索",
+          "published": "Thu, 17 Dec 2026 23:19:51 +0000",
+          "publisher": "worldsoccertalk.com",
+          "rumor": false,
+          "source": "World Soccer Talk",
+          "stage": "争议线索",
+          "trusted": false,
+          "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxObEtnT2M5dUxraVVTcDJ4c2ZPMGNXRzFYUHBkNThObTJkc1c1dG5lWGUyemVGYU5ra2VGRUMtdFRWbnRLNFpMZ3pJVXVaa3VNcDRoTjhwU2JpbFVjNm16WU53REd3SkZETElJOE1BZU9CM2FPRGhxUzkzTnU4NEZOTUY4Z1p0c09RWjJqMUdlVzFELVFzRDZBNjhUeFdHWXZNWDhwcG10N1ZvOHJyeW54VV90aUotYkVsRkc3dkRR0gHCAUFVX3lxTE1uZFREZWJyZnVDdDhoMHFGRzR6a1FOUGM3T1FwR2VIaHBJLVFnMDFPaUlPZkFWa3lnU1hfNkluMmlzWGhyc1JfbnpuNFhENGNWZ1UyTER2b0s1NkdHUXhjZC1YLURmUHRibDdJcG9VYzFpVTFpTUIwTTAxOHVyTUN0U1N3NXpGbWJWMFF1RURkSEN0ZUoweG5KNzVUTGlsZGxoMy14bTdESzRrdmgtdEdudG9rSkI0VnFyQUlKTWxWNDZ3?oc=5"
+        }
+      ],
+      "stages": []
+    },
+    {
+      "anchors": [
+        "alex",
+        "debate",
+        "diego",
+        "ferguson",
+        "lionel",
+        "maradona",
+        "sir",
+        "verdict"
+      ],
+      "concepts": [],
+      "first_seen": "Fri, 18 Dec 2026 01:42:54 +0000",
+      "id": "1972bcfccd50f0ec8f",
+      "person": "梅西",
+      "published": "Thu, 17 Dec 2026 23:33:56 +0000",
+      "reports": [
+        {
+          "key": "1972bcfccd50f0ec8f",
+          "phase": "法律进展:判决",
+          "published": "Thu, 17 Dec 2026 23:33:56 +0000",
+          "publisher": "yardbarker.com",
+          "rumor": false,
+          "source": "Yardbarker",
+          "stage": "法律进展",
+          "trusted": false,
+          "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQOU1jVy05ZDdHTHlLZnlPbkd4LVQwa3J5TUVOeDdvMVFiZHFsbS11Z095U1RQX0Y0TlJJaXJEMkhZRHFYX1hNOWJKbUVVLW4wNmY1eWZ5b1U4OGxJbS1lbXlfeTJxdXhKelZidExXWWRxY0pnODhMeWNLeHJhSzZRMUxEcUlFNVh4LXJtX05lRmJ5TWtrQjB3b2VuTjJMMC1NeGlVcWw1VE54cUF5aW9MVzdsOFRtRThJTzJSdFUwRUV0NFBHUWI0?oc=5"
+        }
+      ],
+      "stages": []
     }
   ],
   "initialized": true,
-  "last_run": "Thu, 17 Dec 2026 22:27:37 +0000",
+  "last_run": "Fri, 18 Dec 2026 01:42:54 +0000",
   "seen": [
     "03038cc5992eba28c0",
     "0a15cae305063cf406",
