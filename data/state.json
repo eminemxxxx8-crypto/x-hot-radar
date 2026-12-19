@@ -2746,10 +2746,110 @@
         }
       ],
       "stages": []
+    },
+    {
+      "anchors": [
+        "从欧",
+        "可能",
+        "国联",
+        "役遗",
+        "欧国",
+        "的退",
+        "联看",
+        "能的",
+        "退役",
+        "遗憾"
+      ],
+      "concepts": [],
+      "first_seen": "Sat, 19 Dec 2026 06:56:42 +0000",
+      "id": "108c9dd36b8fe72555",
+      "person": "C罗",
+      "published": "Sat, 19 Dec 2026 01:30:26 +0000",
+      "reports": [
+        {
+          "key": "108c9dd36b8fe72555",
+          "phase": "突发事件",
+          "published": "Sat, 19 Dec 2026 01:30:26 +0000",
+          "publisher": "m.sohu.com",
+          "rumor": false,
+          "source": "Sohu",
+          "stage": "突发事件",
+          "trusted": false,
+          "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNMUVxN1JFZThSZ0ZZeWlrdnh6MS11QVVjNEJxWGlaOEg1NmNBdWlrcUZScm5xLUxYY01tbXNIOF9ERTFnZTE0ZlRFTTZScmdpX2UydU1MVWdYa05saTJhZ1huSmltYW1XNzFnM3BIRktpOGwwc0IxWmJXRE5NUmU2VGVVVnBsTmZZYWxVXw?oc=5"
+        }
+      ],
+      "stages": []
+    },
+    {
+      "anchors": [
+        "domestic",
+        "scrubs",
+        "violence"
+      ],
+      "concepts": [],
+      "first_seen": "Sat, 19 Dec 2026 06:56:42 +0000",
+      "id": "72cc7f8d7af6f2905c",
+      "person": "Arrested On Suspicion",
+      "published": "Sat, 19 Dec 2026 01:38:00 +0000",
+      "reports": [
+        {
+          "key": "72cc7f8d7af6f2905c",
+          "phase": "法律进展:被捕",
+          "published": "Sat, 19 Dec 2026 01:38:00 +0000",
+          "publisher": "patch.com",
+          "rumor": false,
+          "source": "Patch",
+          "stage": "法律进展",
+          "trusted": false,
+          "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOSU9ZcFlLdzg2M3VUSS1VbV9OaUU3UGlyUXdBcUU5Yi05bzI3NXJ5SkJNYkNKQXg4Nmt2Mzc5Z3VKZEhFRDNIYUIwUDQxSHZVbTdERTl0eGE4UGF1T1pQUmZ3VGNTNWRlWFpGdFFyY3RBUnNnT29TS1lqOEg5S2ktSkhEaHJ6X21wbExnVXJReU5nQXZJ0gGuAUFVX3lxTFBmSk5sMUZaUUY4c3BGYjVTcTZoaldVY2NxMzVneldFeHdHQ09KTFYxcDBUSzZiY2ZlQ0JtQV9NdEhVcjZMT0t5Z2wzLUtkZWhTM0FLdlh3MFpkQ2FNQ2MzNkh1RlV1WUQ5ZUpmSjFJQ2U1TjYtSlJubFhsd2xpY3hxWDhpSDFqbWtLdDQ2bzduZEdjNlJlMGhLNjhUaFRWcW42MzVHNWU2UUo1dEtiUQ?oc=5"
+        }
+      ],
+      "stages": []
+    },
+    {
+      "anchors": [
+        "carlos",
+        "join",
+        "match",
+        "park",
+        "retirement",
+        "sung",
+        "tevez"
+      ],
+      "concepts": [],
+      "first_seen": "Sat, 19 Dec 2026 06:56:42 +0000",
+      "id": "8d3027a3ea8f9e42b3",
+      "person": "梅西",
+      "published": "Sat, 19 Dec 2026 02:20:00 +0000",
+      "reports": [
+        {
+          "key": "8d3027a3ea8f9e42b3",
+          "phase": "突发事件",
+          "published": "Sat, 19 Dec 2026 02:20:00 +0000",
+          "publisher": "biz.chosun.com",
+          "rumor": false,
+          "source": "Chosunbiz",
+          "stage": "突发事件",
+          "trusted": false,
+          "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBLaEhfS1IxS1Bfeko1ZzdJTWw0NXJUSXl6RkxlUE8ySWpneG9LQ1I5TTVwNFlkNzEzNS05aXJ3ZEFtQTBZNXVEeEVGSjNqQlRXN2VLYTlPbXVHZ1owOVpPcHlacURPUGpjT3hLNGI4cVA5S24zaDktSXZzUDNiY0HSAZMBQVVfeXFMTzVuR1FWd0RrejJ6eFZCOVlSajlHcGJyOUxZWEFTTWdwaks2WHFvR2J6NGxUQXB6MlRyWVNTZDJjT214TGhxNmRUMHhRc1RJQWVvU0JYdi1BV0tNd1BiUGhfbEl5andyUktLZFNHV1VNNmhBQWJwQUFoaVRyZmpFVHF4eWZvZ1JSbW14bG03emFqLW5Z?oc=5"
+        },
+        {
+          "key": "a4ddf917737723f556",
+          "phase": "突发事件",
+          "published": "Sat, 19 Dec 2026 02:21:25 +0000",
+          "publisher": "chosun.com",
+          "rumor": false,
+          "source": "조선일보",
+          "stage": "突发事件",
+          "trusted": false,
+          "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNM1ZVS3k3TGRsUGh0V0k3djZCZDY0TEZ1MFBJVmhvamcxZ0ltX25TR2V4Z0FRaWRFUmg1amVVRzRSalEydFZSN1I2ZlM5cFJWNVk1U0dvWWM0WVpTbXZhZGpiV0xXd1g2RkozcC1ZSGI4RENoYUkwYVN0c3J3amRfYUlYdElHdw?oc=5"
+        }
+      ],
+      "stages": []
     }
   ],
   "initialized": true,
-  "last_run": "Sat, 19 Dec 2026 01:37:11 +0000",
+  "last_run": "Sat, 19 Dec 2026 06:56:42 +0000",
   "seen": [
     "03038cc5992eba28c0",
     "0a15cae305063cf406",
