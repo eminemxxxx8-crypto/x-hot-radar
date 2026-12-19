@@ -2705,10 +2705,195 @@
         }
       ],
       "stages": []
+    },
+    {
+      "anchors": [
+        "也算",
+        "了官",
+        "争议",
+        "只承",
+        "名下",
+        "官方",
+        "属的",
+        "归属",
+        "承认",
+        "方说",
+        "有了",
+        "沙特",
+        "特联",
+        "球归",
+        "球算",
+        "的争",
+        "算在",
+        "算有",
+        "粒进",
+        "联赛",
+        "认这",
+        "议也",
+        "说法",
+        "赛只",
+        "这粒",
+        "进球"
+      ],
+      "concepts": [],
+      "first_seen": "Sat, 19 Dec 2026 17:32:42 +0000",
+      "id": "0880bf28605ca0de76",
+      "person": "C罗",
+      "published": "Sat, 19 Dec 2026 13:17:32 +0000",
+      "reports": [
+        {
+          "key": "0880bf28605ca0de76",
+          "phase": "争议线索",
+          "published": "Sat, 19 Dec 2026 13:17:32 +0000",
+          "publisher": "k.sina.com.cn",
+          "rumor": false,
+          "source": "新浪网",
+          "stage": "争议线索",
+          "trusted": false,
+          "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1COHFQX05YX05fTDBzV3lZbV9ULTlseWRic18tLUdkX0pNLTE3UG1iUkhzLVk0SXFJM2UtSGdOZWVCVjVRRXBSNUd1N2ZGTFdacEtvRi1RR1h0Nks0ZEhmMFhMQ3BLNVJYeE14QW5IWTdJVjA?oc=5"
+        }
+      ],
+      "stages": []
+    },
+    {
+      "anchors": [
+        "couldn",
+        "film",
+        "save"
+      ],
+      "concepts": [],
+      "first_seen": "Sat, 19 Dec 2026 17:32:42 +0000",
+      "id": "a65cdd96177f8f8864",
+      "person": "Song Hye Kyo",
+      "published": "Sat, 19 Dec 2026 13:18:02 +0000",
+      "reports": [
+        {
+          "key": "a65cdd96177f8f8864",
+          "phase": "争议线索",
+          "published": "Sat, 19 Dec 2026 13:18:02 +0000",
+          "publisher": "vietnam.vn",
+          "rumor": false,
+          "source": "Vietnam.vn",
+          "stage": "争议线索",
+          "trusted": false,
+          "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNUkM2eWVjZWJMQUlGWEpUYUJUWjVNTGt2MGFhMjBjMGtsbmkydG41THVYLVRfc1hJckZaTXptZTlsQ3BMVnJXRndtaFdIQ2QyRUpsYm5OanhRTkJQVy1KSDNDdFJheUVFbWdtY3pJSXhlcWtPX0ZXeUQtenZlZ19vRVFYcFRxX0U5QmVLRlRiVE1qc0k?oc=5"
+        }
+      ],
+      "stages": []
+    },
+    {
+      "anchors": [
+        "baby",
+        "floats",
+        "insider",
+        "kelce",
+        "rumors",
+        "theory",
+        "travis",
+        "turn",
+        "wild"
+      ],
+      "concepts": [],
+      "first_seen": "Sat, 19 Dec 2026 17:32:42 +0000",
+      "id": "3cb11a458f582a144a",
+      "person": "泰勒斯威夫特",
+      "published": "Sat, 19 Dec 2026 13:37:26 +0000",
+      "reports": [
+        {
+          "key": "3cb11a458f582a144a",
+          "phase": "争议线索",
+          "published": "Sat, 19 Dec 2026 13:37:26 +0000",
+          "publisher": "heavy.com",
+          "rumor": false,
+          "source": "Heavy.com",
+          "stage": "争议线索",
+          "trusted": false,
+          "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPX2phNUR6bTdoZ1AxaU45bVlYTHlJTHZCRFpRbkRUcGg2ZmJVZHpDc1AzNDRQOEJmYnJkcVhPbTlGcnZucFhRYS01bVlrbmlNOHBsR1g5dTY5UnNIZEdVdmpVYktfYXBPdWQtQTAtMGY4OHAyWVFOWGxIcnhET052c1JyYlBUUlBEcVhEelZmeUpqUHFJQ1NHcA?oc=5"
+        }
+      ],
+      "stages": []
+    },
+    {
+      "anchors": [
+        "中国",
+        "因强",
+        "国女",
+        "女演",
+        "奸罪",
+        "强奸",
+        "演员",
+        "罪被",
+        "被捕"
+      ],
+      "concepts": [],
+      "first_seen": "Sat, 19 Dec 2026 17:32:42 +0000",
+      "id": "4451defa456a1ac19a",
+      "person": "荣子珊",
+      "published": "Sat, 19 Dec 2026 14:13:11 +0000",
+      "reports": [
+        {
+          "key": "4451defa456a1ac19a",
+          "phase": "法律进展:被捕",
+          "published": "Sat, 19 Dec 2026 14:13:11 +0000",
+          "publisher": "vietnam.vn",
+          "rumor": false,
+          "source": "Vietnam.vn",
+          "stage": "法律进展",
+          "trusted": false,
+          "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOdENZYzVwN0FlMXMyXzU4cmg1ZUpDWWxEbjk0Y3ZEODJTbkQ4WWdJYUpROHVNcVVFcE9pQi1QR0pQWjhLbElCakt2YzNGck5EYThUSDZwY0VFaHg2NS1wZnUyVE1Rd3NTNkZUMzJQcS1lV1NST09FVHBUR3BwSWpaa0tLOXRCMVlE?oc=5"
+        }
+      ],
+      "stages": []
+    },
+    {
+      "anchors": [
+        "中国",
+        "举行",
+        "去世",
+        "发心",
+        "国好",
+        "声音",
+        "好声",
+        "学员",
+        "已举",
+        "年仅",
+        "心梗",
+        "战队",
+        "手朴",
+        "是中",
+        "曾是",
+        "朴翔",
+        "梗去",
+        "歌手",
+        "突发",
+        "翔突",
+        "葬礼",
+        "行葬",
+        "队学"
+      ],
+      "concepts": [],
+      "first_seen": "Sat, 19 Dec 2026 17:32:42 +0000",
+      "id": "94d964c6fd1ee1c30b",
+      "person": "周杰伦",
+      "published": "Sat, 19 Dec 2026 16:33:46 +0000",
+      "reports": [
+        {
+          "key": "94d964c6fd1ee1c30b",
+          "phase": "突发事件",
+          "published": "Sat, 19 Dec 2026 16:33:46 +0000",
+          "publisher": "c.m.163.com",
+          "rumor": false,
+          "source": "网易新闻客户端",
+          "stage": "突发事件",
+          "trusted": false,
+          "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1zeGFsaU5URzNDbFo0Vks3YjhFZ1dINjBUd3ZtckRFTDZVeklWNFA5Q1hvZk9rVVZuaUFzdFpyYnh5NGJ4MGZCTEU2XzdVLXVvZ1FGbEViUEFqdEVaaVZ5QlRjYjNmd3hRRUo1U0QwZ2FVRUZuUG5mOQ?oc=5"
+        }
+      ],
+      "stages": []
     }
   ],
   "initialized": true,
-  "last_run": "Sat, 19 Dec 2026 12:58:13 +0000",
+  "last_run": "Sat, 19 Dec 2026 17:32:42 +0000",
   "seen": [
     "03038cc5992eba28c0",
     "0a15cae305063cf406",
