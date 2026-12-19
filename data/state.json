@@ -2,239 +2,6 @@
   "events": [
     {
       "anchors": [
-        "affair",
-        "broadcast",
-        "first",
-        "gained",
-        "live",
-        "rapper",
-        "realization",
-        "since",
-        "valuable",
-        "very",
-        "won"
-      ],
-      "concepts": [],
-      "first_seen": "Wed, 16 Dec 2026 07:29:55 +0000",
-      "id": "8509b8b5a17cd67c31",
-      "person": "Yang Hong",
-      "published": "Tue, 15 Dec 2026 20:56:07 +0000",
-      "reports": [
-        {
-          "key": "8509b8b5a17cd67c31",
-          "phase": "争议线索",
-          "published": "Tue, 15 Dec 2026 20:56:07 +0000",
-          "publisher": "mt.co.kr",
-          "rumor": false,
-          "source": "머니투데이",
-          "stage": "争议线索",
-          "trusted": false,
-          "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1IeEJlekZuVzVXaVFXcXFkeTkxOVNWMmhOUVNlVlJiRUsyOW0yTkZyTTRrbmdtV1NzQ2p5endGR2luZTF1QnZnX3VqN1Z1b19xVXNuTUZncWx3YWl0MmxlZ0lOLUNiUW9vT2p0M2xneGk5cUY4emNr?oc=5"
-        }
-      ],
-      "stages": []
-    },
-    {
-      "anchors": [
-        "again",
-        "dispute",
-        "life",
-        "performer",
-        "showgirl",
-        "trademark",
-        "vegas"
-      ],
-      "concepts": [],
-      "first_seen": "Wed, 16 Dec 2026 07:29:55 +0000",
-      "id": "1bfdc94c7b99e6ebcd",
-      "person": "泰勒斯威夫特",
-      "published": "Tue, 15 Dec 2026 22:36:05 +0000",
-      "reports": [
-        {
-          "key": "1bfdc94c7b99e6ebcd",
-          "phase": "法律进展:起诉",
-          "published": "Tue, 15 Dec 2026 22:36:05 +0000",
-          "publisher": "Billboard",
-          "rumor": false,
-          "source": "Billboard",
-          "stage": "法律进展",
-          "trusted": true,
-          "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPM0tVRWhhV0xuWExpdXVKZVZaR19sUUVYMEFHV3BVMFgtaDJnRlU0dVd4SUprdGVaZXpybnJ0YXF6UEtXa0tiaVU4c1hsRnhUSllkdTAxaUlwa1otV2VQN2x5MGd3WGI4WFVWS1llSW16NGFWcDRPNGpUblVLYy1ZQUtyakFVT25hM3kyaUtBRmIzbkU?oc=5"
-        },
-        {
-          "key": "3148d58b42ef65a59c",
-          "phase": "法律进展:起诉",
-          "published": "Wed, 16 Dec 2026 00:42:05 +0000",
-          "publisher": "mynewsla.com",
-          "rumor": false,
-          "source": "MyNewsLA.com",
-          "stage": "法律进展",
-          "trusted": false,
-          "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNM2VKbzNSNW9nUng4bUh5OWJaVjJ6bTM1aDlzbFdLNWFvblk2NWRXOWdYdUtsRWZkVi1FdEpzbU1qZmROV2tRN1RoVk9lb0pNUGxmS1R0TDRQMnlQN2lleUc0X3k5QVhKSWRJUUF3X0JBRDljWkY0ZHZZby14U0doZlBhS2JpT1JQc283Yi1qM013bTNlNUVuVmZBSHVaQVF2c0NXZGJHZlBLVDA?oc=5"
-        },
-        {
-          "key": "20ef38d517d6734b1f",
-          "phase": "法律进展:起诉",
-          "published": "Wed, 16 Dec 2026 12:15:48 +0000",
-          "publisher": "musicbusinessworldwide.com",
-          "rumor": false,
-          "source": "Music Business Worldwide",
-          "stage": "法律进展",
-          "trusted": false,
-          "url": "https://news.google.com/rss/articles/CBMivgJBVV95cUxQcGVwaXB5N0FUYWdXd2poZk95TGdBRldCZ25iX21SMmFMeUNzQ2VXTG42NzRjVjkwSXcwSF90dWhBX3Iwc2RWRkc0VnJKMGh0X19RZEtfNGlUaUx5WDRNbUxBaGh2bkJ1Y01Rd1l0cXlXQTJ1SGhPMHgtbWpsejMzUFIzTUxuVmlqX0lDNXBxZGtnSmd2OERXUVhtSWpNVkVnVl95RWc4M3JrZmJUekwtUW5TLU1Gc1Zvd09kbUk0V1pCNWJtWjkwMnBZOTU1WTNWMUhpMm0xTnkzaDIwT0M1U0U5ZjYxU3NLVE9EYVVYVU1TU2k5ZVo5S05Fc3R6NXJ0OGp4SEFhS2pFaGhLdzQ3TWtZWmV5dk9idVM5c09uS3JwTUp0QndKa2VaSUJZTG9qV1c2dzZQZk1KaE5XcEE?oc=5"
-        },
-        {
-          "key": "ff63a850cef27d5cf8",
-          "phase": "法律进展:起诉",
-          "published": "Wed, 16 Dec 2026 18:35:07 +0000",
-          "publisher": "neon.reviewjournal.com",
-          "rumor": false,
-          "source": "Las Vegas Review-Journal",
-          "stage": "法律进展",
-          "trusted": false,
-          "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNeFBqRGx1NlNDWFFuSjh2SXh5LVRNWGRwWUd6cjZQUklLalRsUVh1RVRacjQyaE1nSFQ0Q183NzQtTkF5SER5MUJWYzNqTWVtam1DaFNvcUhCdFljRTFLMmRrTWV5ZjU0RURtd2NPQlJ0dFRfRFp2SElrNFZiQzVGSElrMlNyanZYOGtFYWxUR1NLSmFyTGtDMDhOZFY5Qmh3dkZobjln?oc=5"
-        },
-        {
-          "key": "4b1607de74a0aa43af",
-          "phase": "法律进展:起诉",
-          "published": "Fri, 18 Dec 2026 11:30:27 +0000",
-          "publisher": "yahoo.com",
-          "rumor": false,
-          "source": "Yahoo",
-          "stage": "法律进展",
-          "trusted": false,
-          "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPUF9pNDhXUnJQWUpjc1RBOGFudEQ1MVI4emxRTE5uYVJQYXo2OW9uU3NkdHFuSVF1YU1KM1VtYUhvOGdwbVVXRnl1RVhvY1JxTE9ldnh0czhzZTdaREpYdEdEdUx1QjFYSGtkNGRfcHpHR3dCel82WldOb2ZlVXhJMWdhRUdud0d4dlNVV21jWnZLNm9HX0RqVTVR?oc=5"
-        }
-      ],
-      "stages": [
-        "法律进展:起诉"
-      ]
-    },
-    {
-      "anchors": [
-        "cat",
-        "cybercab",
-        "miami",
-        "stumped",
-        "tesla"
-      ],
-      "concepts": [],
-      "first_seen": "Wed, 16 Dec 2026 07:29:55 +0000",
-      "id": "57abf366155fe0b42f",
-      "person": "马斯克",
-      "published": "Wed, 16 Dec 2026 00:32:02 +0000",
-      "reports": [
-        {
-          "key": "57abf366155fe0b42f",
-          "phase": "公开回应",
-          "published": "Wed, 16 Dec 2026 00:32:02 +0000",
-          "publisher": "motor1.com",
-          "rumor": false,
-          "source": "Motor1.com",
-          "stage": "公开回应",
-          "trusted": false,
-          "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBMbjVtakhWa2RWLW9ZRHBZR2R4SGtEWUNvbkxJUXU2eXlRb3R2ODlGa0pacUZUYTU1dzRGaXFhT2lFZ0dIcGoxZlJWMzB3M3FQc3M5QmN1bDR6eThDWlF2eF9GSS1UcFlNSi1HUQ?oc=5"
-        }
-      ],
-      "stages": []
-    },
-    {
-      "anchors": [
-        "life",
-        "second",
-        "showgirl",
-        "suing",
-        "woman"
-      ],
-      "concepts": [],
-      "first_seen": "Wed, 16 Dec 2026 07:29:55 +0000",
-      "id": "d24b2750e31d5323bb",
-      "person": "泰勒斯威夫特",
-      "published": "Wed, 16 Dec 2026 00:39:00 +0000",
-      "reports": [
-        {
-          "key": "d24b2750e31d5323bb",
-          "phase": "法律进展:起诉",
-          "published": "Wed, 16 Dec 2026 00:39:00 +0000",
-          "publisher": "usatoday.com",
-          "rumor": false,
-          "source": "USA Today",
-          "stage": "法律进展",
-          "trusted": false,
-          "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNME1QeldwNDVUT3RMZmx4b0VMeVFrcFBOUHZ4QkdBMjJPQld2VWI0WU91UG1aY2tucVE0d0hlalB3MGt6T0hGTk1xR1ZnVzRvR0tqcXJuX0ZTM0dtMEFuSjFXaWExeFpFWXM1US1MVElXQVRRU0NLZjg0a1ZqMzJZaDZqM0d6RlREeE85ZmdzVkx6MUM1Umpaa2dHRF9QTWlLVVFTTTRmYm9UckNEUG01RFNrWDVQZThPdFJGRFBtT2Nsc1ZjOFd6cXJWN1p1WmYtZnc?oc=5"
-        },
-        {
-          "key": "c9f014819d2fa0fccb",
-          "phase": "法律进展:起诉",
-          "published": "Wed, 16 Dec 2026 01:51:00 +0000",
-          "publisher": "lawcommentary.com",
-          "rumor": false,
-          "source": "Law Commentary",
-          "stage": "法律进展",
-          "trusted": false,
-          "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNeW9PdWJoWFJ5QnhQdUhudXRoTnRrUFh2VE84NHNzMnRKU0owTDE0VGRYRmYwSHNuOTgwNkktWTVxZW1lbFJVTmpnSUZTTjdOejVqN0huNlRKeVRLTGJkOXY1T2tBT0l1RTE2NlB3WDhmNUxkM05aMFFJaFZnMWg0SldXVWFBOWhGM3Jfc2Nn?oc=5"
-        }
-      ],
-      "stages": []
-    },
-    {
-      "anchors": [
-        "中国",
-        "人民",
-        "其历",
-        "到抱",
-        "历史",
-        "及其",
-        "史怀",
-        "国人",
-        "对中",
-        "心感",
-        "怀有",
-        "感到",
-        "我对",
-        "我的",
-        "我真",
-        "抱歉",
-        "敬意",
-        "有深",
-        "本意",
-        "欠妥",
-        "民及",
-        "深深",
-        "深的",
-        "的敬",
-        "的本",
-        "的言",
-        "真心",
-        "绝非",
-        "言论",
-        "论欠",
-        "这绝",
-        "道歉",
-        "非我"
-      ],
-      "concepts": [],
-      "first_seen": "Wed, 16 Dec 2026 07:29:55 +0000",
-      "id": "3bd9b545424819861c",
-      "person": "姆巴佩",
-      "published": "Wed, 16 Dec 2026 04:20:45 +0000",
-      "reports": [
-        {
-          "key": "3bd9b545424819861c",
-          "phase": "道歉回应",
-          "published": "Wed, 16 Dec 2026 04:20:45 +0000",
-          "publisher": "cls.cn",
-          "rumor": false,
-          "source": "财联社",
-          "stage": "道歉回应",
-          "trusted": false,
-          "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE9YeU45ai11OHJlR3hfN3NQYjBmZkNPZGx1UHh0RlJjXzhhMkxYWjlxX2ZVNmlFSzR3V3lzdTRwWnU4UjVVd3Z1Mg?oc=5"
-        }
-      ],
-      "stages": []
-    },
-    {
-      "anchors": [
         "bill",
         "fishy",
         "foundation",
@@ -1641,6 +1408,17 @@
           "stage": "法律进展",
           "trusted": false,
           "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxORl8wemtDTVRfQktKXzhtbWdLRjRiV2g1anViRVlyaFRzS2RweFlrSDVTWHhJSHJzT2g5aVk4Z2xXN29qeWRSTzFTT3dVS3A2ZU5xSjdKaTVIOFZiOHZadDI3VnRjOGk3dzZGa0lmQWo0SkdjY2xWeVIwel83SEtBNERPTkM0dTkwU09OZjJwN2kzeG0yc2o0YXVKWmNSSHdIcEtVRVNyNTNka3ZnNC00RkNxTndCYjN5X0ttMTJtaGt5ejFjck5RVw?oc=5"
+        },
+        {
+          "key": "05556a62c367d49795",
+          "phase": "法律进展:被捕",
+          "published": "Sat, 19 Dec 2026 10:31:31 +0000",
+          "publisher": "mothership.sg",
+          "rumor": false,
+          "source": "Mothership",
+          "stage": "法律进展",
+          "trusted": false,
+          "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1DRm0ybldrOWsteTVSaV9GMWlDMF96YzV4bmw1bndZUXh4TW9JZFZjYUw2dkRhNUlMa1JXSnVMcld2MHFBeFhmMHJLUFdBeHpkU2hmT1g5TmRFUEJXWDZsdlA1eXJIMVhmNlVFN0l5Zk9tamZFVF9qdlh3?oc=5"
         }
       ],
       "stages": []
@@ -2669,6 +2447,28 @@
           "stage": "法律进展",
           "trusted": false,
           "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQd2NGOWJtV0N6Z0NkbjljSVBmaWtLYUtZMWl0MEJmQ3ZXRjlPRGEtbjZDMXZPcm5rN0tGUFA3emttZm5qT1poRlA3c0VxU0YzdlROMlRFR2dHTlZ5NHJ4VkwzQlRWbWxvWkFaQ25HTlhpMXpwSU5JRE5iNEY2M05pSFdBYkNzUWs1RjNxUldSbnpVVmlYZWQ2QkFyV2lWZFhvSGotcU9UZzdBZjFkNDNZb2pfWW5EbmNu?oc=5"
+        },
+        {
+          "key": "810918362e5b77902d",
+          "phase": "法律进展:被捕",
+          "published": "Sat, 19 Dec 2026 08:47:26 +0000",
+          "publisher": "zoomtventertainment.com",
+          "rumor": false,
+          "source": "Zoom TV",
+          "stage": "法律进展",
+          "trusted": false,
+          "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOZ1lPSWxLR1Jfck9ZbHRhSjB4X0kyNDVKYmJpMDAwUEZxNzVDeTVHN2FuN21MV295V2hPejhmYS1RcVRxdHdJNDVYa1RMRlZfNmJIV19NcDd5THdWNFRqcEtobFBwcjVGM1NhMWRWSWY5V3IybDFla1RTRVpSS01WQlVsa1YwZWg1a0NLUVBGdE9HOUxBR3FZcTVQazdsXzJfbm50R0o2bllQWWJRYklsalAzOWNkMzhlSUtFVURpaFdBU1FrdXplVlhB?oc=5"
+        },
+        {
+          "key": "83c29675e9ade01d0f",
+          "phase": "法律进展:被捕",
+          "published": "Sat, 19 Dec 2026 09:50:07 +0000",
+          "publisher": "karlobag.eu",
+          "rumor": false,
+          "source": "KarloBag.eu",
+          "stage": "法律进展",
+          "trusted": false,
+          "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOSlVUU0M1S3lEcnI2STRvXzhhS0p4bUlDS2xVMHdpXzN5aFhEeHlsYmxlbW5ranBHTGtJMWdwbmVEd1JQdjU2S2xmTnpzM3hHZnBWNkkxeEpXZ2NNVVZVb1RnSW1DbVVOSFlHd1pNVE9kbEY5UG8tV09QZHZDNl8zNHNQdVdINUljWDY0Nm1zNGl6OGh0ejJsR1NscTNHN3Y0T2t1TU56bV85djlQX3RIcWJHczN3RV9QVVBqVGNmcGxaQQ?oc=5"
         }
       ],
       "stages": []
@@ -2846,10 +2646,69 @@
         }
       ],
       "stages": []
+    },
+    {
+      "anchors": [
+        "aunty",
+        "comments",
+        "face",
+        "feminism",
+        "misogynistic",
+        "veteran"
+      ],
+      "concepts": [],
+      "first_seen": "Sat, 19 Dec 2026 12:58:13 +0000",
+      "id": "573637389a09a7b75c",
+      "person": "Seema Pahwa",
+      "published": "Sat, 19 Dec 2026 10:42:11 +0000",
+      "reports": [
+        {
+          "key": "573637389a09a7b75c",
+          "phase": "争议线索",
+          "published": "Sat, 19 Dec 2026 10:42:11 +0000",
+          "publisher": "newsbytesapp.com",
+          "rumor": false,
+          "source": "NewsBytes",
+          "stage": "争议线索",
+          "trusted": false,
+          "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPV2ZKSzBqVVl5YkJDc3d0YTBha0NqNjJEQ1BZb1RFRko4c25OempOUXlrRXJUWXZPRDJ5MkdvRDBnX21QVnl6elhtaDF2aXNvNGdhcEo3STV0T242V1IyODdWLURLald1eTFQdGFNaXo5OTZDRzE4a0RMcXVEZGdPalZOX2xWY290eFBzdFdtUjAxLWowaFhxUmtrdENEc1dzcmp3?oc=5"
+        }
+      ],
+      "stages": []
+    },
+    {
+      "anchors": [
+        "assaulting",
+        "england",
+        "former",
+        "officer",
+        "police"
+      ],
+      "concepts": [
+        "assault"
+      ],
+      "first_seen": "Sat, 19 Dec 2026 12:58:13 +0000",
+      "id": "dfa77e2532fe64391f",
+      "person": "Paul Ince",
+      "published": "Sat, 19 Dec 2026 12:49:45 +0000",
+      "reports": [
+        {
+          "key": "dfa77e2532fe64391f",
+          "phase": "法律进展:起诉",
+          "published": "Sat, 19 Dec 2026 12:49:45 +0000",
+          "publisher": "news.sky.com",
+          "rumor": false,
+          "source": "Sky News",
+          "stage": "法律进展",
+          "trusted": false,
+          "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOalY5a1pkNXNxQ083QWRNd1VqdDh3Qk43X0owQ1lKbkVrOWVpc2ZNZGhVendpYWJQUVZFczAxSmlFM3lrWmpHUTgxWUd3dk1zSldZeGg3Yzl5Q3dNUU5HU1ZzM1pBd3Z4RnFRUVlNUER4eFJza2tRX3V5eEFQb0J6ZzZvU1l3ZDYyZm94VnE2R2MzUFVhRjh4N0JwRGJUcEl2MDNvdUc1bXZaR1BPcVQ0?oc=5"
+        }
+      ],
+      "stages": []
     }
   ],
   "initialized": true,
-  "last_run": "Sat, 19 Dec 2026 06:56:42 +0000",
+  "last_run": "Sat, 19 Dec 2026 12:58:13 +0000",
   "seen": [
     "03038cc5992eba28c0",
     "0a15cae305063cf406",
