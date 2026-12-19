@@ -2703,10 +2703,53 @@
         }
       ],
       "stages": []
+    },
+    {
+      "anchors": [
+        "众入",
+        "健身",
+        "入场",
+        "前取",
+        "厘岛",
+        "取消",
+        "后大",
+        "后巴",
+        "唱前",
+        "场后",
+        "大屏",
+        "天后",
+        "屏道",
+        "岛健",
+        "巴厘",
+        "开唱",
+        "成都",
+        "观众",
+        "道歉",
+        "都开"
+      ],
+      "concepts": [],
+      "first_seen": "Sat, 19 Dec 2026 01:37:11 +0000",
+      "id": "290127608f3892d910",
+      "person": "王嘉尔",
+      "published": "Fri, 18 Dec 2026 22:40:00 +0000",
+      "reports": [
+        {
+          "key": "290127608f3892d910",
+          "phase": "道歉回应",
+          "published": "Fri, 18 Dec 2026 22:40:00 +0000",
+          "publisher": "k.sina.com.cn",
+          "rumor": false,
+          "source": "新浪网",
+          "stage": "道歉回应",
+          "trusted": false,
+          "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE5IS1drT3FqWmV0bDJxcXVUZHJhVEZ6dlg4MVBqOHg4MTB6N3RHU0JQUWNaZlpRdkhEQnZsLTE2bWFYaDJ0MEFNeWo5Mnh1R3UxRVRrSTBGMTJfOWhZaXJSMEI3ZDZYVGw4Snp5cVZWMVh0QQ?oc=5"
+        }
+      ],
+      "stages": []
     }
   ],
   "initialized": true,
-  "last_run": "Fri, 18 Dec 2026 22:29:19 +0000",
+  "last_run": "Sat, 19 Dec 2026 01:37:11 +0000",
   "seen": [
     "03038cc5992eba28c0",
     "0a15cae305063cf406",
