@@ -2,82 +2,6 @@
   "events": [
     {
       "anchors": [
-        "人员",
-        "他的",
-        "作人",
-        "利将",
-        "利雅",
-        "嘲讽",
-        "将起",
-        "工作",
-        "得胜",
-        "指嘲",
-        "的账",
-        "胜利",
-        "被指",
-        "讽工",
-        "诉辱",
-        "账号",
-        "起诉",
-        "辱骂",
-        "雅得",
-        "骂他"
-      ],
-      "concepts": [],
-      "first_seen": "Thu, 17 Dec 2026 22:27:37 +0000",
-      "id": "390373db0853683eea",
-      "person": "C罗",
-      "published": "Thu, 17 Dec 2026 20:38:00 +0000",
-      "reports": [
-        {
-          "key": "390373db0853683eea",
-          "phase": "法律进展:起诉",
-          "published": "Thu, 17 Dec 2026 20:38:00 +0000",
-          "publisher": "m.dongqiudi.com",
-          "rumor": true,
-          "source": "懂球帝",
-          "stage": "法律进展",
-          "trusted": false,
-          "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1mTnU1Tzl0TGhUR2hjYkNzaElkYTBJZ2NQWDBFX0tmb01QUEhGZlZWOU1PUm9ZdXhCSHVOckxLUm9iWXdWQzhTZm9LemwtcldDaFNtcTVEZw?oc=5"
-        }
-      ],
-      "stages": []
-    },
-    {
-      "anchors": [
-        "gonna",
-        "interesting",
-        "mean",
-        "questions",
-        "retirement",
-        "shannon",
-        "sharpe",
-        "sports",
-        "very",
-        "what"
-      ],
-      "concepts": [],
-      "first_seen": "Thu, 17 Dec 2026 22:27:37 +0000",
-      "id": "fb8ba1ce9430e657db",
-      "person": "詹姆斯",
-      "published": "Thu, 17 Dec 2026 22:00:45 +0000",
-      "reports": [
-        {
-          "key": "fb8ba1ce9430e657db",
-          "phase": "突发事件",
-          "published": "Thu, 17 Dec 2026 22:00:45 +0000",
-          "publisher": "sports.yahoo.com",
-          "rumor": false,
-          "source": "Yahoo Sports",
-          "stage": "突发事件",
-          "trusted": false,
-          "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOcnZRazBic09ERm9ONjNLZEVBdFNuWHF0OFRKS1JlejBFS0U3UlNjRklUa1ZiYmtfd1NPVGtwVWJnYnBYVGF2V0g5N3hodmVoWmVvSHVGVDNBb3JhMmRJYWxud0Nyd0dqSnFxOVQzQm10WW1lZTN3ektiNXF1cVlNVEt5cHpqaHV1QkIxZWVtYXN1MENN?oc=5"
-        }
-      ],
-      "stages": []
-    },
-    {
-      "anchors": [
         "addiction",
         "gambling",
         "man",
@@ -1773,10 +1697,115 @@
         }
       ],
       "stages": []
+    },
+    {
+      "anchors": [
+        "always",
+        "argentina",
+        "life",
+        "lionel",
+        "miss",
+        "opens",
+        "retirement",
+        "something",
+        "without"
+      ],
+      "concepts": [],
+      "first_seen": "Mon, 21 Dec 2026 00:55:18 +0000",
+      "id": "db3ff3a5e18f73b023",
+      "person": "梅西",
+      "published": "Sun, 20 Dec 2026 23:19:58 +0000",
+      "reports": [
+        {
+          "key": "db3ff3a5e18f73b023",
+          "phase": "突发事件",
+          "published": "Sun, 20 Dec 2026 23:19:58 +0000",
+          "publisher": "worldsoccertalk.com",
+          "rumor": false,
+          "source": "World Soccer Talk",
+          "stage": "突发事件",
+          "trusted": false,
+          "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNS1pVeWo1a2JIcWNpMFluekF0UlAzSzZZZFRYRWFmMHk4aDdhdHBfRGUyZ2l1bEMyeE5DM2pETXdKQWpieXpQa04ydm5RYmJOVWVWdWpHbGJ3N3NkdFhSOHFoV2RKVU15M3dPOERETnJKVUktdEVUZEdjb2s5WFdTTUc0ZHU4TU5Qc1pGMElSSHVKS0VIX18yRDN6NXUzZHFNZ1lWTVEwcXNpV1JtN1cxSDE4alJ3dVd1V0R6d3RYRzRtd3dOdWMxaERzSW9OQdIB0gFBVV95cUxNUEhsVnFKQnhTMkpseXRYWG5IZUVnVFZWR3AyV1p5SlBmLXg0YXBRbU96dTdBUWhoeEVUMVJhMEYwRkVLcWlUYzA2LWJGT0dJY09Ec0lyclh3M0I5Q2RpVTNCRElWeU4yTXVrS3daQnNEdzVJSnpNeWFDdDF1b1QwZ1hpYXF3SmJLbVN1YmlETnVLSHRsRkE5ZlMyRDVrR0kwdDRScHJEcGhKMTBfRW55aEQtMTQyUmh3aXZ4ZFNQUnlEVE1LeUV0aDZlYks1STdBM0E?oc=5"
+        }
+      ],
+      "stages": []
+    },
+    {
+      "anchors": [
+        "anthropic",
+        "claude",
+        "github",
+        "mit",
+        "伟达",
+        "夜拉",
+        "头抵",
+        "屠榜",
+        "带头",
+        "抵制",
+        "拉黑",
+        "禁止",
+        "英伟",
+        "连夜",
+        "遭连"
+      ],
+      "concepts": [],
+      "first_seen": "Mon, 21 Dec 2026 00:55:18 +0000",
+      "id": "70df7962647ddbee7a",
+      "person": "马斯克",
+      "published": "Mon, 21 Dec 2026 00:00:00 +0000",
+      "reports": [
+        {
+          "key": "70df7962647ddbee7a",
+          "phase": "争议线索",
+          "published": "Mon, 21 Dec 2026 00:00:00 +0000",
+          "publisher": "finance.sina.cn",
+          "rumor": false,
+          "source": "新浪财经",
+          "stage": "争议线索",
+          "trusted": false,
+          "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQd1g1WWgxOTdERVFUQ1YyWU5kWWVUenlxeXZITTMzLTB4dHZOb3lIM2JzSDJ6b2hFeGo5bGNTWFA2UUJzY2lxMUczcXRDalNTaXF1bjFwZXV0WHNKaXZHSUNoelp2MVhxUWtFa1EzV1JiNmlTUEQ2NUlYMG5ZcUt0SDVKOTdiV2ppYjlJenNPX05FcmlPRmY3TzlB?oc=5"
+        }
+      ],
+      "stages": []
+    },
+    {
+      "anchors": [
+        "anthropic",
+        "bans",
+        "blacklisted",
+        "boycott",
+        "claude",
+        "dominates",
+        "github",
+        "lead",
+        "leaderboards",
+        "mit",
+        "nvidia",
+        "overnight"
+      ],
+      "concepts": [],
+      "first_seen": "Mon, 21 Dec 2026 00:55:18 +0000",
+      "id": "184c8a93cd00ef4c29",
+      "person": "马斯克",
+      "published": "Mon, 21 Dec 2026 00:33:13 +0000",
+      "reports": [
+        {
+          "key": "184c8a93cd00ef4c29",
+          "phase": "争议线索",
+          "published": "Mon, 21 Dec 2026 00:33:13 +0000",
+          "publisher": "eu.36kr.com",
+          "rumor": false,
+          "source": "36Kr",
+          "stage": "争议线索",
+          "trusted": false,
+          "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1WSEQ5bnVwa0RoT1RXd3hHOXdhZm4zYThOQnM3YldoTmFGa3Q3cEMwNUZJdFZsVzE0aDBxN0dVeWU1YWVpdmcxdTloM05lamhLVGVF?oc=5"
+        }
+      ],
+      "stages": []
     }
   ],
   "initialized": true,
-  "last_run": "Sun, 20 Dec 2026 21:56:33 +0000",
+  "last_run": "Mon, 21 Dec 2026 00:55:18 +0000",
   "seen": [
     "03038cc5992eba28c0",
     "0a15cae305063cf406",
