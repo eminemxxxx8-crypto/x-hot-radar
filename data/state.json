@@ -2,250 +2,6 @@
   "events": [
     {
       "anchors": [
-        "aunty",
-        "comments",
-        "face",
-        "feminism",
-        "misogynistic",
-        "veteran"
-      ],
-      "concepts": [],
-      "first_seen": "Sat, 19 Dec 2026 12:58:13 +0000",
-      "id": "573637389a09a7b75c",
-      "person": "Seema Pahwa",
-      "published": "Sat, 19 Dec 2026 10:42:11 +0000",
-      "reports": [
-        {
-          "key": "573637389a09a7b75c",
-          "phase": "争议线索",
-          "published": "Sat, 19 Dec 2026 10:42:11 +0000",
-          "publisher": "newsbytesapp.com",
-          "rumor": false,
-          "source": "NewsBytes",
-          "stage": "争议线索",
-          "trusted": false,
-          "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPV2ZKSzBqVVl5YkJDc3d0YTBha0NqNjJEQ1BZb1RFRko4c25OempOUXlrRXJUWXZPRDJ5MkdvRDBnX21QVnl6elhtaDF2aXNvNGdhcEo3STV0T242V1IyODdWLURLald1eTFQdGFNaXo5OTZDRzE4a0RMcXVEZGdPalZOX2xWY290eFBzdFdtUjAxLWowaFhxUmtrdENEc1dzcmp3?oc=5"
-        }
-      ],
-      "stages": []
-    },
-    {
-      "anchors": [
-        "assaulting",
-        "england",
-        "former",
-        "officer",
-        "police"
-      ],
-      "concepts": [
-        "assault"
-      ],
-      "first_seen": "Sat, 19 Dec 2026 12:58:13 +0000",
-      "id": "dfa77e2532fe64391f",
-      "person": "Paul Ince",
-      "published": "Sat, 19 Dec 2026 12:49:45 +0000",
-      "reports": [
-        {
-          "key": "dfa77e2532fe64391f",
-          "phase": "法律进展:起诉",
-          "published": "Sat, 19 Dec 2026 12:49:45 +0000",
-          "publisher": "news.sky.com",
-          "rumor": false,
-          "source": "Sky News",
-          "stage": "法律进展",
-          "trusted": false,
-          "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOalY5a1pkNXNxQ083QWRNd1VqdDh3Qk43X0owQ1lKbkVrOWVpc2ZNZGhVendpYWJQUVZFczAxSmlFM3lrWmpHUTgxWUd3dk1zSldZeGg3Yzl5Q3dNUU5HU1ZzM1pBd3Z4RnFRUVlNUER4eFJza2tRX3V5eEFQb0J6ZzZvU1l3ZDYyZm94VnE2R2MzUFVhRjh4N0JwRGJUcEl2MDNvdUc1bXZaR1BPcVQ0?oc=5"
-        }
-      ],
-      "stages": []
-    },
-    {
-      "anchors": [
-        "也算",
-        "了官",
-        "争议",
-        "只承",
-        "名下",
-        "官方",
-        "属的",
-        "归属",
-        "承认",
-        "方说",
-        "有了",
-        "沙特",
-        "特联",
-        "球归",
-        "球算",
-        "的争",
-        "算在",
-        "算有",
-        "粒进",
-        "联赛",
-        "认这",
-        "议也",
-        "说法",
-        "赛只",
-        "这粒",
-        "进球"
-      ],
-      "concepts": [],
-      "first_seen": "Sat, 19 Dec 2026 17:32:42 +0000",
-      "id": "0880bf28605ca0de76",
-      "person": "C罗",
-      "published": "Sat, 19 Dec 2026 13:17:32 +0000",
-      "reports": [
-        {
-          "key": "0880bf28605ca0de76",
-          "phase": "争议线索",
-          "published": "Sat, 19 Dec 2026 13:17:32 +0000",
-          "publisher": "k.sina.com.cn",
-          "rumor": false,
-          "source": "新浪网",
-          "stage": "争议线索",
-          "trusted": false,
-          "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1COHFQX05YX05fTDBzV3lZbV9ULTlseWRic18tLUdkX0pNLTE3UG1iUkhzLVk0SXFJM2UtSGdOZWVCVjVRRXBSNUd1N2ZGTFdacEtvRi1RR1h0Nks0ZEhmMFhMQ3BLNVJYeE14QW5IWTdJVjA?oc=5"
-        }
-      ],
-      "stages": []
-    },
-    {
-      "anchors": [
-        "couldn",
-        "film",
-        "save"
-      ],
-      "concepts": [],
-      "first_seen": "Sat, 19 Dec 2026 17:32:42 +0000",
-      "id": "a65cdd96177f8f8864",
-      "person": "Song Hye Kyo",
-      "published": "Sat, 19 Dec 2026 13:18:02 +0000",
-      "reports": [
-        {
-          "key": "a65cdd96177f8f8864",
-          "phase": "争议线索",
-          "published": "Sat, 19 Dec 2026 13:18:02 +0000",
-          "publisher": "vietnam.vn",
-          "rumor": false,
-          "source": "Vietnam.vn",
-          "stage": "争议线索",
-          "trusted": false,
-          "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNUkM2eWVjZWJMQUlGWEpUYUJUWjVNTGt2MGFhMjBjMGtsbmkydG41THVYLVRfc1hJckZaTXptZTlsQ3BMVnJXRndtaFdIQ2QyRUpsYm5OanhRTkJQVy1KSDNDdFJheUVFbWdtY3pJSXhlcWtPX0ZXeUQtenZlZ19vRVFYcFRxX0U5QmVLRlRiVE1qc0k?oc=5"
-        }
-      ],
-      "stages": []
-    },
-    {
-      "anchors": [
-        "baby",
-        "floats",
-        "insider",
-        "kelce",
-        "rumors",
-        "theory",
-        "travis",
-        "turn",
-        "wild"
-      ],
-      "concepts": [],
-      "first_seen": "Sat, 19 Dec 2026 17:32:42 +0000",
-      "id": "3cb11a458f582a144a",
-      "person": "泰勒斯威夫特",
-      "published": "Sat, 19 Dec 2026 13:37:26 +0000",
-      "reports": [
-        {
-          "key": "3cb11a458f582a144a",
-          "phase": "争议线索",
-          "published": "Sat, 19 Dec 2026 13:37:26 +0000",
-          "publisher": "heavy.com",
-          "rumor": false,
-          "source": "Heavy.com",
-          "stage": "争议线索",
-          "trusted": false,
-          "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPX2phNUR6bTdoZ1AxaU45bVlYTHlJTHZCRFpRbkRUcGg2ZmJVZHpDc1AzNDRQOEJmYnJkcVhPbTlGcnZucFhRYS01bVlrbmlNOHBsR1g5dTY5UnNIZEdVdmpVYktfYXBPdWQtQTAtMGY4OHAyWVFOWGxIcnhET052c1JyYlBUUlBEcVhEelZmeUpqUHFJQ1NHcA?oc=5"
-        }
-      ],
-      "stages": []
-    },
-    {
-      "anchors": [
-        "中国",
-        "因强",
-        "国女",
-        "女演",
-        "奸罪",
-        "强奸",
-        "演员",
-        "罪被",
-        "被捕"
-      ],
-      "concepts": [],
-      "first_seen": "Sat, 19 Dec 2026 17:32:42 +0000",
-      "id": "4451defa456a1ac19a",
-      "person": "荣子珊",
-      "published": "Sat, 19 Dec 2026 14:13:11 +0000",
-      "reports": [
-        {
-          "key": "4451defa456a1ac19a",
-          "phase": "法律进展:被捕",
-          "published": "Sat, 19 Dec 2026 14:13:11 +0000",
-          "publisher": "vietnam.vn",
-          "rumor": false,
-          "source": "Vietnam.vn",
-          "stage": "法律进展",
-          "trusted": false,
-          "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOdENZYzVwN0FlMXMyXzU4cmg1ZUpDWWxEbjk0Y3ZEODJTbkQ4WWdJYUpROHVNcVVFcE9pQi1QR0pQWjhLbElCakt2YzNGck5EYThUSDZwY0VFaHg2NS1wZnUyVE1Rd3NTNkZUMzJQcS1lV1NST09FVHBUR3BwSWpaa0tLOXRCMVlE?oc=5"
-        }
-      ],
-      "stages": []
-    },
-    {
-      "anchors": [
-        "中国",
-        "举行",
-        "去世",
-        "发心",
-        "国好",
-        "声音",
-        "好声",
-        "学员",
-        "已举",
-        "年仅",
-        "心梗",
-        "战队",
-        "手朴",
-        "是中",
-        "曾是",
-        "朴翔",
-        "梗去",
-        "歌手",
-        "突发",
-        "翔突",
-        "葬礼",
-        "行葬",
-        "队学"
-      ],
-      "concepts": [],
-      "first_seen": "Sat, 19 Dec 2026 17:32:42 +0000",
-      "id": "94d964c6fd1ee1c30b",
-      "person": "周杰伦",
-      "published": "Sat, 19 Dec 2026 16:33:46 +0000",
-      "reports": [
-        {
-          "key": "94d964c6fd1ee1c30b",
-          "phase": "突发事件",
-          "published": "Sat, 19 Dec 2026 16:33:46 +0000",
-          "publisher": "c.m.163.com",
-          "rumor": false,
-          "source": "网易新闻客户端",
-          "stage": "突发事件",
-          "trusted": false,
-          "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1zeGFsaU5URzNDbFo0Vks3YjhFZ1dINjBUd3ZtckRFTDZVeklWNFA5Q1hvZk9rVVZuaUFzdFpyYnh5NGJ4MGZCTEU2XzdVLXVvZ1FGbEViUEFqdEVaaVZ5QlRjYjNmd3hRRUo1U0QwZ2FVRUZuUG5mOQ?oc=5"
-        }
-      ],
-      "stages": []
-    },
-    {
-      "anchors": [
         "criticized",
         "harassment",
         "hiring",
@@ -1682,6 +1438,17 @@
           "stage": "品牌解约",
           "trusted": false,
           "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBtMW45U3RlaHlDV0pBYVJQQl9CN1NVY1IxZTlub1JhTHRwazMybDk0c182UEIzQzI5S2F4LUlmRjBVUHNqbVRzdk1XWTc5SkoyYUtlZWRYeE5aQQ?oc=5"
+        },
+        {
+          "key": "518dcab0624105aa11",
+          "phase": "品牌解约",
+          "published": "Tue, 22 Dec 2026 17:25:26 +0000",
+          "publisher": "news.zhibo8.com",
+          "rumor": false,
+          "source": "Zhibo8",
+          "stage": "品牌解约",
+          "trusted": false,
+          "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1xRV9xOUhhSlM4MHAxeklUVmsyTTZOTVFDVFczTEZ6REVwWWJ4UUdERWtjVElJRndraFBuNjF2dUxqSTJIdUN5MFh3X3RQSFd5MUk3eDN1ZE52aFFJYzEtbUpzcWcyQ1VSdDZ1OVU0aw?oc=5"
         }
       ],
       "stages": []
@@ -1850,6 +1617,39 @@
           "stage": "品牌解约",
           "trusted": false,
           "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNUXdYOUkxY3RMaXVSbHlvTGduNU1QRW5pSEtrWUtfNGNwXzlwS2E3VjlBSGg2QjROVUVzNm9hV1VRZ0FSYjZHSUl6eGxOX1FQSVpBYmpBeXllRFNjQ1VPSTBYOVNHb2NxYmZ0Z0ZYM2hnLTFTOXcxaU9BbklfZl9tMWdxRUdIU3Fkc2pQdEZjQmlvQ0ZidnFHNHI3VQ?oc=5"
+        },
+        {
+          "key": "4a4a58cd9bd9e2ff8c",
+          "phase": "品牌解约",
+          "published": "Tue, 22 Dec 2026 12:51:34 +0000",
+          "publisher": "sports.yahoo.com",
+          "rumor": true,
+          "source": "Yahoo Sports",
+          "stage": "品牌解约",
+          "trusted": false,
+          "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOR19LOWFtSkxFUno0ajgzVHdmQk1GZlhLamtGc09jbHhlRjdGbWg5TS00RmpORlhQeW8zOWpMdXUwOXczSWNRc2otTDRPbEJPVUNjZjdhaDlqNGw2UFdpOWF0NDU4ajYwSk0yRDdPWktOWXZrLW9oamhLLVZCbzhBNkFlZ3FFR3cxOEk2WUEwRnBrcTREZWNIY3g1UzI?oc=5"
+        },
+        {
+          "key": "099789291ec1a8768f",
+          "phase": "品牌解约",
+          "published": "Tue, 22 Dec 2026 16:00:47 +0000",
+          "publisher": "heavy.com",
+          "rumor": false,
+          "source": "Heavy.com",
+          "stage": "品牌解约",
+          "trusted": false,
+          "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQbV9jOENLN3FHLTJKV2JtY1FUU1pMMHp5X2FWQTd3TS1IV3RyajBDYks5TnBWa2FydGpvSlZpRGQ0MzZMbkhHN3FjZXlaeFZjYzc1TTlLa1NyNXRBM3ktWkM5SzZMQ0F5STZZeWxaQ0pvcmxEbTJTdkJ1SkhUZ2QybzMzR0NjaGZaWE1XQkFMa3lKT0xIS2RFN3lPc3k2SHBuM2VldUx3?oc=5"
+        },
+        {
+          "key": "2b53c8725fb13579aa",
+          "phase": "品牌解约",
+          "published": "Tue, 22 Dec 2026 16:34:16 +0000",
+          "publisher": "dallassportsjournal.com",
+          "rumor": true,
+          "source": "Dallas Hoops Journal",
+          "stage": "品牌解约",
+          "trusted": false,
+          "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPcUduVzZsc2ZRRG5QZXNabGZsUGpUNWpMOTBOdXRDUGp4LU9zczF1NlNvRm5BVVhxeWdEY2JjRGFLbXVmVHBRNWZjZjE4LXNtdlFKWUNxOUtHaW5iUXp4NnNTdkhINjhQVmRmblBPOFg1dVVaNEdMZTVMemdPOHJZcGhQMmFRTFFuNzJRWHczRlQyNTFKN1E?oc=5"
         }
       ],
       "stages": []
@@ -2073,10 +1873,148 @@
         }
       ],
       "stages": []
+    },
+    {
+      "anchors": [],
+      "concepts": [],
+      "first_seen": "Tue, 22 Dec 2026 17:56:14 +0000",
+      "id": "17b54375b40d1da720",
+      "person": "Momtaz Begum",
+      "published": "Tue, 22 Dec 2026 14:21:59 +0000",
+      "reports": [
+        {
+          "key": "17b54375b40d1da720",
+          "phase": "法律进展:被捕",
+          "published": "Tue, 22 Dec 2026 14:21:59 +0000",
+          "publisher": "newagebd.net",
+          "rumor": false,
+          "source": "New Age BD",
+          "stage": "法律进展",
+          "trusted": false,
+          "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQVzhJb21jQ2l1U0I2RWlRVm1QaTVidWxkR3Z4RzdjYk5iLUw1OTBzQ1RrTm9kWENZbUV4TDJpZlVRdHRWYVVxRmhSSGRQaGdrUHI2LUk2Vy00U3IxUm5XQzhKeDNnWGtjYWVYcmRtYm5PYllXcWdyQ3pHSHBTSjh0NWN1di16ZHhJTGlUX0EwYWJhRjg?oc=5"
+        }
+      ],
+      "stages": []
+    },
+    {
+      "anchors": [
+        "aide",
+        "case",
+        "stays"
+      ],
+      "concepts": [],
+      "first_seen": "Tue, 22 Dec 2026 17:56:14 +0000",
+      "id": "109e7fb32b56961d1b",
+      "person": "梅西",
+      "published": "Tue, 22 Dec 2026 15:44:00 +0000",
+      "reports": [
+        {
+          "key": "109e7fb32b56961d1b",
+          "phase": "法律进展:被捕",
+          "published": "Tue, 22 Dec 2026 15:44:00 +0000",
+          "publisher": "timesofindia.indiatimes.com",
+          "rumor": false,
+          "source": "The Times of India",
+          "stage": "法律进展",
+          "trusted": false,
+          "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQOFhkVVgzYW1Qc2ktcUt2VGRXUk1kWEdhYkwtRXZNTXhPZmtTa2ZvZ3VaeUo4Q0xMMlFpYXZ2V2FlUzVBV1pkZEdoSkFvc0JZR0pzMFBVUW5ESWs0THlkTXJxZDFoTklNSW02Y2d6dmQzNEYyQlRDTnZianhJVVd1T3FkWl91UUtRZE5YTUtSWkVsS1FkOFpWZDM4dkRXdHRkcWdySng2d2jSAa4BQVVfeXFMT1M3THNDbTlGbFJUTzVSRWJjU0FSc2FHMVFHQ3ZJTER5cU90NFQzSEJuSGwtWHRHdG5KeUkxZFZhY3Itd2Fuc0NEcnU4a0ZxZXpmN1pGbjZ3Smp6ZmZhOFc4SXo5ZUFXeHplbjdydm5VNzQ5MW5GeXc1Slk2OUFnQTQwdnF3dkF3Q3BmZXY1dVRrNHVyQlBSRU84emJWenFxeFlzclhzUXlIU2lEZmVB?oc=5"
+        }
+      ],
+      "stages": []
+    },
+    {
+      "anchors": [
+        "admission",
+        "doncic",
+        "favorite",
+        "lakers",
+        "luka",
+        "makes",
+        "split"
+      ],
+      "concepts": [],
+      "first_seen": "Tue, 22 Dec 2026 17:56:14 +0000",
+      "id": "708a4301f85a9c7147",
+      "person": "詹姆斯",
+      "published": "Tue, 22 Dec 2026 16:47:58 +0000",
+      "reports": [
+        {
+          "key": "708a4301f85a9c7147",
+          "phase": "突发事件",
+          "published": "Tue, 22 Dec 2026 16:47:58 +0000",
+          "publisher": "sports.yahoo.com",
+          "rumor": false,
+          "source": "Yahoo Sports",
+          "stage": "突发事件",
+          "trusted": false,
+          "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQYnAwdkR4aGtSTmQ0Nk5pQ0FhemlQZ0ZVQldCcjZVdm5tNktCMndOVXB1LUYxWDJSbXBpOGRPZnRJc3A5cjVRZE1hZllkN2FYT0lhbG9EdFdEZVNvbDNDN0ZyekhQYmxOblM5Ymc5QmNncEtXRlVmZ2tkTjhjRy1vaGRuSlJvUnBrT2R3?oc=5"
+        }
+      ],
+      "stages": []
+    },
+    {
+      "anchors": [
+        "appearance",
+        "championship",
+        "cover",
+        "knicks",
+        "makes"
+      ],
+      "concepts": [],
+      "first_seen": "Tue, 22 Dec 2026 17:56:14 +0000",
+      "id": "a743fdf65073a0e156",
+      "person": "泰勒斯威夫特",
+      "published": "Tue, 22 Dec 2026 17:22:00 +0000",
+      "reports": [
+        {
+          "key": "a743fdf65073a0e156",
+          "phase": "争议线索",
+          "published": "Tue, 22 Dec 2026 17:22:00 +0000",
+          "publisher": "nypost.com",
+          "rumor": false,
+          "source": "New York Post",
+          "stage": "争议线索",
+          "trusted": false,
+          "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPekZXZ1g2THN3SHdVVmItTHBLWk9EZUtIZmI3U2s0YUFLQ3VnamJLZkVuajlGRFc5Y0xBOWdBa2Fnc1VRZ2lYTkZsTm5jdzh5OVVFaFR0SnBKS3BTb0M0TTA5MjYzRU5EUXEyUGZkQkxsMHRJd0dfcnp5Q1ppZV9zWm5UVXdlbUhfdkdsWmlOODdDZ0JCeUVzMDh3U3VpNjh3QW9XcmJvLU1QM2ppYlQ5ekxlVQ?oc=5"
+        }
+      ],
+      "stages": []
+    },
+    {
+      "anchors": [
+        "brat",
+        "california",
+        "claiming",
+        "did",
+        "fewer",
+        "mom",
+        "rights",
+        "spoiled",
+        "than"
+      ],
+      "concepts": [],
+      "first_seen": "Tue, 22 Dec 2026 17:56:14 +0000",
+      "id": "79fe748d1bbc2f7803",
+      "person": "Olivia Rodrigo",
+      "published": "Tue, 22 Dec 2026 17:45:00 +0000",
+      "reports": [
+        {
+          "key": "79fe748d1bbc2f7803",
+          "phase": "争议线索",
+          "published": "Tue, 22 Dec 2026 17:45:00 +0000",
+          "publisher": "thenerdstash.com",
+          "rumor": false,
+          "source": "The Nerd Stash",
+          "stage": "争议线索",
+          "trusted": false,
+          "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxQM2RDSHFZNGZQbEQwZ3hKT1g5cXdWVVExcHhTOU1hYnZLRTRRSnpvZlVFckEtUHRpOUpHODlpUFZXN28zWGNVRU1XWmh6Q3dsY0RBSFBMNGVkWkZUTHZldnB2eEdUdHdsdmhwamNoSUFpV3VDRlNvaTh2LVdkbjZRbm9Ic3BSMks4RUFEUXoxc2dLcFNmVWM3RjViUlM2eTZPR0t3ZUpWQnhNd2FKOUlHZ2E0UFRURGItRWxtdmU5RTF6VU5KLUl3dk1IN3BsSlF6OXZpZmdTS3Q0b28tUWxJeDdFNTBuaEltOTgzRWdMYw?oc=5"
+        }
+      ],
+      "stages": []
     }
   ],
   "initialized": true,
-  "last_run": "Tue, 22 Dec 2026 11:00:11 +0000",
+  "last_run": "Tue, 22 Dec 2026 17:56:14 +0000",
   "seen": [
     "03038cc5992eba28c0",
     "0a15cae305063cf406",
