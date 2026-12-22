@@ -2,49 +2,6 @@
   "events": [
     {
       "anchors": [
-        "众入",
-        "健身",
-        "入场",
-        "前取",
-        "厘岛",
-        "取消",
-        "后大",
-        "后巴",
-        "唱前",
-        "场后",
-        "大屏",
-        "天后",
-        "屏道",
-        "岛健",
-        "巴厘",
-        "开唱",
-        "成都",
-        "观众",
-        "道歉",
-        "都开"
-      ],
-      "concepts": [],
-      "first_seen": "Sat, 19 Dec 2026 01:37:11 +0000",
-      "id": "290127608f3892d910",
-      "person": "王嘉尔",
-      "published": "Fri, 18 Dec 2026 22:40:00 +0000",
-      "reports": [
-        {
-          "key": "290127608f3892d910",
-          "phase": "道歉回应",
-          "published": "Fri, 18 Dec 2026 22:40:00 +0000",
-          "publisher": "k.sina.com.cn",
-          "rumor": false,
-          "source": "新浪网",
-          "stage": "道歉回应",
-          "trusted": false,
-          "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE5IS1drT3FqWmV0bDJxcXVUZHJhVEZ6dlg4MVBqOHg4MTB6N3RHU0JQUWNaZlpRdkhEQnZsLTE2bWFYaDJ0MEFNeWo5Mnh1R3UxRVRrSTBGMTJfOWhZaXJSMEI3ZDZYVGw4Snp5cVZWMVh0QQ?oc=5"
-        }
-      ],
-      "stages": []
-    },
-    {
-      "anchors": [
         "从欧",
         "可能",
         "国联",
@@ -1726,6 +1683,50 @@
           "stage": "品牌解约",
           "trusted": false,
           "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9vSTRGUTh2ZmJoUC1RUzhuVnM4UEY2bkt2ZkVJdE1EU0xUcW9Ec1ptSnBmVEpCN0dGNG9JUjdsQmMyVXVSTGdpei1vbzRPcDBIME5NOUxrZjdqUlFmLWI4MUVVbw?oc=5"
+        },
+        {
+          "key": "5999441736475a01b5",
+          "phase": "品牌解约",
+          "published": "Tue, 22 Dec 2026 02:28:00 +0000",
+          "publisher": "sports.yahoo.com",
+          "rumor": false,
+          "source": "Yahoo Sports",
+          "stage": "品牌解约",
+          "trusted": false,
+          "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQQzlId25wS2FEZmJhSTJSXzBnT0dCLTUtbGNtM0xHWk91Q3d6LVJubFFsbXBJSGhlbnJlQ1Q3Y0g4bkdnUXNDUkdzaFlHdlBSdWo4eXV6dTE0THFaNWxSVVNYa21DVERpUWU1MFVBTkFMaW9QeUc5WWlkSHpTQTRXQU94S3V5eXB6dUt0UlduRVdxZk05bzZIYWwwazl6RE9oWksybXU2RHBUaEFrdXdPams4ZDB2ZnBQZFhGVDdaODJna3ZjdUhJQ2ZpcnhhTmJUMXc5Snhn?oc=5"
+        },
+        {
+          "key": "1eb0087a491859aa26",
+          "phase": "品牌解约",
+          "published": "Tue, 22 Dec 2026 02:50:39 +0000",
+          "publisher": "news.china.com",
+          "rumor": false,
+          "source": "中华网",
+          "stage": "品牌解约",
+          "trusted": false,
+          "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1BTGFGa05tZEpGcHhyMjd4VF9XcGc1QkZqcHVXRzRXaVJIcnRBVmpyUW8wel9TeVROU0N2VUdTcWVfSlZDeW4yUEU5QlRxWllZV1F6NkRvTUV4bGNxTkpnZlhJcWt6SHNTdWtoSXd0eHU?oc=5"
+        },
+        {
+          "key": "78e024d869c90d6343",
+          "phase": "品牌解约",
+          "published": "Tue, 22 Dec 2026 02:50:57 +0000",
+          "publisher": "news.china.com",
+          "rumor": false,
+          "source": "中华网",
+          "stage": "品牌解约",
+          "trusted": false,
+          "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1UU3BveEpLM1ZPdEZoMy1rYjNXcDBQQ1R3RUVQNkJ1eTJpMzlJbXNfRHNXdTJuYjlkMG5nbXNQdUJhMV9JajU1Vzc3MTc5OEVYZWJDVnBTYWxBcTdLUVQ0XzB1blE2ekFzdWdienVlcGI?oc=5"
+        },
+        {
+          "key": "1b59641a1254fe8a40",
+          "phase": "突发事件",
+          "published": "Tue, 22 Dec 2026 03:40:54 +0000",
+          "publisher": "m.qie.tv",
+          "rumor": true,
+          "source": "企鹅体育",
+          "stage": "突发事件",
+          "trusted": false,
+          "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9tdUZ6NW9iZFp5Mkk5VnV2NWx5UXlvUlNPTXpEeTZpenNjU1paT3o2UmN6UTI0bUF5NUVzTGNBQy03eXdKc29rYjNuRkstWkpCX2EwNUVYYXhYX0FLLXJCWA?oc=5"
         }
       ],
       "stages": []
@@ -1758,10 +1759,134 @@
         }
       ],
       "stages": []
+    },
+    {
+      "anchors": [
+        "fbl",
+        "shams",
+        "与耐",
+        "了竞",
+        "争条",
+        "克解",
+        "兰特",
+        "凯罗",
+        "发了",
+        "投资",
+        "新浪",
+        "新闻",
+        "杜兰",
+        "条款",
+        "浪新",
+        "特与",
+        "班凯",
+        "竞争",
+        "约背",
+        "罗斯",
+        "耐克",
+        "联赛",
+        "背后",
+        "解约",
+        "触发",
+        "赛触"
+      ],
+      "concepts": [
+        "nike"
+      ],
+      "first_seen": "Tue, 22 Dec 2026 03:56:39 +0000",
+      "id": "66702f5887fff2e039",
+      "person": "詹姆斯",
+      "published": "Mon, 21 Dec 2026 23:19:00 +0000",
+      "reports": [
+        {
+          "key": "66702f5887fff2e039",
+          "phase": "品牌解约",
+          "published": "Mon, 21 Dec 2026 23:19:00 +0000",
+          "publisher": "sina.cn",
+          "rumor": false,
+          "source": "手机新浪网",
+          "stage": "品牌解约",
+          "trusted": false,
+          "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE56QmFlTlAyVFBGeWRwOHlPcFotT3A4WTNMc3IwT0RpTkJlanduR1QzMk9tdFgzN09ILXJPbHpxYWNNS3VqaWR5UjFhLVJhaEJXYXE3b3VEd0RHdUxwaXhGcnJhZw?oc=5"
+        },
+        {
+          "key": "f2a968fb1e35f9ee64",
+          "phase": "品牌解约",
+          "published": "Tue, 22 Dec 2026 01:00:30 +0000",
+          "publisher": "sneakernews.com",
+          "rumor": false,
+          "source": "Sneaker News",
+          "stage": "品牌解约",
+          "trusted": false,
+          "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNdlFPc2g5a0ZMZGNNazg1cmV5WTd2SDBqaGN1TG9ERVoweHFIZHZjWDdqeUFER0Y1WGFRbXJqZWtwTUV5SE9qdDJPOFhJQ2ZaYnl6NlQwVUF3SGNfRUhhSS1jbWo5M0VOT1dXVHFMczFGQ1hUcWkxT25yWk5oT1hpRTlrN04ycnBibE1Z0gGLAUFVX3lxTE12UU9zaDlrRkxkY01rODVyZXlZN3ZIMGpoY3VMb0RFWjB4cUhkdmNYN2p5QURHRjVYYVFtcmpla3BNRXlIT2p0Mk84WElDZlpieXo2VDBVQXdIY19FSGFJLWNtajkzRU5PV1dUcUxzMUZDWFRxaTFPbnJaTmhPWGlFOWs3TjJycGJsTVk?oc=5"
+        },
+        {
+          "key": "18310b9f495b535904",
+          "phase": "品牌解约",
+          "published": "Tue, 22 Dec 2026 01:33:00 +0000",
+          "publisher": "sina.cn",
+          "rumor": false,
+          "source": "手机新浪网",
+          "stage": "品牌解约",
+          "trusted": false,
+          "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE56bmNBeU9ya21JY3J3SnFuUy1zcllnVmtZMko5alhQN0Q5VEIybWFnWGM3RnV6TDVTQkRlMjdPcW1yblhpeTJaamVhZ3dqYXBmX3BUd3RpbDNHTjA1QUQyeEtpUQ?oc=5"
+        },
+        {
+          "key": "dd96e7260ad1c81fd2",
+          "phase": "品牌解约",
+          "published": "Tue, 22 Dec 2026 01:57:00 +0000",
+          "publisher": "sports.yahoo.com",
+          "rumor": false,
+          "source": "Yahoo Sports",
+          "stage": "品牌解约",
+          "trusted": false,
+          "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQaU5MblZCT2hYNExKN0swY3Jjc3Q2Sk03T1dDZUhTOUtJVHFCa2NlV1AyeWF0VW02QmlDbk5hNXNadW83TTBwcE5HOExxQUc0dlNNTFN4SzFRR2lkUTFlRnBvWmlwYmxDSV9TTEVWNjRCbzByMzVDUGQxZmNoeTVjeGE2a01lalBUUWZqQ3JR?oc=5"
+        },
+        {
+          "key": "b8ea17be9d87800f19",
+          "phase": "品牌解约",
+          "published": "Tue, 22 Dec 2026 02:18:00 +0000",
+          "publisher": "sports.yahoo.com",
+          "rumor": false,
+          "source": "Yahoo Sports",
+          "stage": "品牌解约",
+          "trusted": false,
+          "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNdFY2cWJtdTFTQ0dkU1F6LVVvQUNSU2M2bjNFTUd1YVBGLXNaRkxxS2dlQjh0VTNaOTJmdjJ6aHJ4M1lqZkt1UTF0Qldad19yRlRHaEFLbkNLSVdGNzNKamE1aDA4Q3Z0eEpZTEc4ODh4UHcyQnZZaXFodjRhZVNESEYwcmhlYk40MGFrMFZ6OA?oc=5"
+        }
+      ],
+      "stages": []
+    },
+    {
+      "anchors": [
+        "assist",
+        "chip",
+        "giggs",
+        "mockery",
+        "ryan",
+        "shot"
+      ],
+      "concepts": [],
+      "first_seen": "Tue, 22 Dec 2026 03:56:39 +0000",
+      "id": "93263332c046f36660",
+      "person": "梅西",
+      "published": "Tue, 22 Dec 2026 03:16:42 +0000",
+      "reports": [
+        {
+          "key": "93263332c046f36660",
+          "phase": "公开回应",
+          "published": "Tue, 22 Dec 2026 03:16:42 +0000",
+          "publisher": "chosun.com",
+          "rumor": false,
+          "source": "조선일보",
+          "stage": "公开回应",
+          "trusted": false,
+          "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNaWpZUW1zeFpHZGtadE9udnNBR2JQSkdXTTFKb3V2TUdRbjU0dmtCT196bDlKNGZwRnR0bmlHY3BvdFA4Z0E0YktUdUg2TWxWSnJWNkJBa05KWm55NjVGT0JyOUVBejhmTXE2dzMtM1IxM2xTSlBaQkpPYzZoMDl0ZTR4ZlJ5UQ?oc=5"
+        }
+      ],
+      "stages": []
     }
   ],
   "initialized": true,
-  "last_run": "Mon, 21 Dec 2026 23:10:34 +0000",
+  "last_run": "Tue, 22 Dec 2026 03:56:39 +0000",
   "seen": [
     "03038cc5992eba28c0",
     "0a15cae305063cf406",
