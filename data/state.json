@@ -1449,6 +1449,39 @@
           "stage": "品牌解约",
           "trusted": false,
           "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1xRV9xOUhhSlM4MHAxeklUVmsyTTZOTVFDVFczTEZ6REVwWWJ4UUdERWtjVElJRndraFBuNjF2dUxqSTJIdUN5MFh3X3RQSFd5MUk3eDN1ZE52aFFJYzEtbUpzcWcyQ1VSdDZ1OVU0aw?oc=5"
+        },
+        {
+          "key": "d5f8a950c5e4d2c2cb",
+          "phase": "争议线索",
+          "published": "Tue, 22 Dec 2026 19:32:51 +0000",
+          "publisher": "marca.com",
+          "rumor": false,
+          "source": "MARCA",
+          "stage": "争议线索",
+          "trusted": false,
+          "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNa2NiNDlNdVZNWGUzU0laVy0xWTRySy1lWFNfbjA0RGQ3OUpqNER0QVo1WG4zWXc0clBQVU12MEQxMXlzZlptYzlGek9ickwyZ0NJSmdodGxPS1FQVFZOb2xrci0tVW1aQzNERFdRbVJ0SU9jckZoZzJ1NXNWM2lSRUlTX0RQbkE1Q1VEaFBncXpPOVFucTdQcnp5aUFQSmFiWm5SeVkzSGR4UnU1aGkwUnhWLWFfN3BZOGpPdlR5ZENtSURGVlZOYTd1SHFyY2ZwdV9XVdIB1AFBVV95cUxQQXZuS0EzVG9mLXVBREdDa0RJNmlCVGFLYWNFNVdZVC1QcUFLVVZLMll5dFBOTTdyclZpZG5Tbm80RURTdVpNdjdxZi0td2NxS0w0VVpYaUpvdlJzeW1FVDdVRFI2aWJ1Mll2STFtRTJNZ2JCYzhhUTV3RmJIWXplNHBESDlhVjhTSHprdm1CLXQ1WVFtdVp4UUJhc0pvUzBYOHVwZkNlSkFRRHczb0ZHWm9JZnRhcndSSFdyUWVBMzktb09KZG02VG9BeVlwMmg3VWYxVg?oc=5"
+        },
+        {
+          "key": "c624afe24e534b46a4",
+          "phase": "品牌解约",
+          "published": "Tue, 22 Dec 2026 20:20:50 +0000",
+          "publisher": "m.qie.tv",
+          "rumor": false,
+          "source": "企鹅体育",
+          "stage": "品牌解约",
+          "trusted": false,
+          "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1nZzJJaGczQWZrNGZSQzU1VHhzMy1iSFdCSW5IaWVHelM2NXhmdHJjb2J1MFBzdGI4VERqVWZqaGVjUi01UHE4d0ZROXpjd3MzNTVYdWZoa0JjNG5SYzlSWA?oc=5"
+        },
+        {
+          "key": "ef706cc734241e0f6c",
+          "phase": "品牌解约",
+          "published": "Tue, 22 Dec 2026 22:00:15 +0000",
+          "publisher": "m.qie.tv",
+          "rumor": false,
+          "source": "企鹅体育",
+          "stage": "品牌解约",
+          "trusted": false,
+          "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE00ODNlUVNGTVV0eEI4clhfWGlkT245NTlmME1LVW1Uc0VjbUpMRWJDaTBaWEJ5ZUdNSVBNWFgwMi1fOFk1NkIxZmMwWl9qRTZCN0xIM0QzSVRmV1JQd0JKVA?oc=5"
         }
       ],
       "stages": []
@@ -1650,6 +1683,50 @@
           "stage": "品牌解约",
           "trusted": false,
           "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPcUduVzZsc2ZRRG5QZXNabGZsUGpUNWpMOTBOdXRDUGp4LU9zczF1NlNvRm5BVVhxeWdEY2JjRGFLbXVmVHBRNWZjZjE4LXNtdlFKWUNxOUtHaW5iUXp4NnNTdkhINjhQVmRmblBPOFg1dVVaNEdMZTVMemdPOHJZcGhQMmFRTFFuNzJRWHczRlQyNTFKN1E?oc=5"
+        },
+        {
+          "key": "8b85f6ff98bf1be2f4",
+          "phase": "品牌解约",
+          "published": "Tue, 22 Dec 2026 19:07:16 +0000",
+          "publisher": "basketballnews.com",
+          "rumor": false,
+          "source": "BasketballNews.com",
+          "stage": "品牌解约",
+          "trusted": false,
+          "url": "https://news.google.com/rss/articles/CBMiggJBVV95cUxPWFR5aVVRM3NfNmEtcnBKQ1ZRdlJCbnZoekZCV3E2UjZpNWR5OXRIUlJxdGFSVnhRemtZSUJOazZ6Rm5rUTl4MFhKcjdLMHVOVF9fUUVlTEt5TWp4UzJ2QnJ6UWM2Zko0a1ltdUlka2diYVZGejFrU2pqTEthVGcwZlM4elROVTJrRVFQYlVMQUNBUFA5NEhqcDJHQjZTajlIMDVmUjdKd0kzWEY5M0pSNF90Y1JkUDR1b1VQZjYxRDh0QlY4VnRxOUwtUHBqNzZSd29kbjhONkJqQWRab25yeEF1dENZRDZnQm5PZFZGbmNzbFFyajBFZWUxc1E2OXhyNnc?oc=5"
+        },
+        {
+          "key": "b7e33ef87e1884ebde",
+          "phase": "品牌解约",
+          "published": "Tue, 22 Dec 2026 19:33:31 +0000",
+          "publisher": "thegrio.com",
+          "rumor": true,
+          "source": "TheGrio",
+          "stage": "品牌解约",
+          "trusted": false,
+          "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOVy1sNlcweld1djFtOVpjVHg5SVlzU19SR2dKMnlKSURPUTJNRldBWHhEVXJxMzAxVXd1VjE4eXNGVDhsNGJ6ZmtrUC1lcDVfcml5cFgxMjJUWEprcmFSUGdIamNIMUVJQWswNWtrLWhGWGdjeEQ5SzltVmM2azVjbQ?oc=5"
+        },
+        {
+          "key": "83483d858f2d4cddd3",
+          "phase": "突发事件",
+          "published": "Tue, 22 Dec 2026 20:30:00 +0000",
+          "publisher": "dailysabah.com",
+          "rumor": false,
+          "source": "Daily Sabah",
+          "stage": "突发事件",
+          "trusted": false,
+          "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPUUkzdzVINFlYSE5nbHpLUlJVTTFiZ0hja2g3aXlXZDU4Vk9valF3Y1RSanR3VkJwajVLcFlCVVNJZ0o3dnlLLTlJQURCTWtkREQ0a2FuTEVac21TZTVmZHMwc3hmSlpUdWNKeUVDbDZiT0doRXgzUFg0aHFSbDdVRVRlS1ptVFlhekZoZFpFNTlZaDhjdEg2WV9vVEs5TVNFa00yMkp5ONIBrAFBVV95cUxPUXo5UmlFdXhQZ0lORThHWGZIdHpLWW9hLUUtc1NaM3Z6R0NRX045TnZCaEg0Y1JPelNTSDlOZ213UzRxcWxBZW5rQUdrMWRxNGJmdVcwckl0YV9xWWlFS2tYcjBlRkd6V0hid0hoLW5kMEs4aWZNazNoeXVOU0I1ZVFFelVaV1JaZE9IaGRpNUZVaXIwd2JkbzZDT0V5dmUweE85Z1NSNndKNzg3?oc=5"
+        },
+        {
+          "key": "737872f9e09b3ead21",
+          "phase": "突发事件",
+          "published": "Tue, 22 Dec 2026 20:57:45 +0000",
+          "publisher": "marca.com",
+          "rumor": false,
+          "source": "MARCA",
+          "stage": "突发事件",
+          "trusted": false,
+          "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxNUkdXT2ZSWmlCMHJUOWJwYXpnbk1mM0hrRjB3bDVGbS1wX1lPWjlxaFFVcmkyUE55eWJpeko2UWNoY2JLTy1mZi1BN2FSeHUtUW54dzZXakdkNXZ5VWxCZkpKclMtZm1vcXpBeUl2bC1NWHRNTExXSEhHLWdGUlF2LUNiQS04dGlCbE1HaTZMZmhmbFVJU01IOWQ1U0FuS3YxQXNqYjdGNjNHODdWZEdjMllnVXZlNlAzT0ZUT0ZsN01KUWJFa2JGcXppSUpZUzdyb0llNmkzZDFoMnVIVkZid1Awc9IB4wFBVV95cUxQV1VZNWFZQlFQQUxIMDVlY2hOcDFlZDh1ZFR3Zm9RLU9RUjE4M016dUtHSDNBTURTZHBIU25UUF9ER0I0OTMtNC0tWHBJUXNfcGFremxxazFUNlBkOUlPN3R3T2pRcUdydFlsZDhTd0Z3MWlmaG13MEk0czFBbTM4Qk9tbkFueldhUHpYR29ldTJsV2p5aGJIUVJyR2ZWNHJ1X1FPRVFNbk1PS0l6UjlwNlBvNTM2N0ZFeHdWUnc5YU5RV2RnVWlXT3ZLWV9pamZXWTdXM0hEQmJ6Zi1WVkFaUmpxaw?oc=5"
         }
       ],
       "stages": []
@@ -2011,10 +2088,76 @@
         }
       ],
       "stages": []
+    },
+    {
+      "anchors": [
+        "nike",
+        "变废",
+        "合作",
+        "合约",
+        "年闹",
+        "废纸",
+        "约变",
+        "终身",
+        "解约",
+        "身合",
+        "闹翻"
+      ],
+      "concepts": [],
+      "first_seen": "Tue, 22 Dec 2026 22:44:15 +0000",
+      "id": "bfad4c3406b9fefcf1",
+      "person": "杜兰特",
+      "published": "Tue, 22 Dec 2026 18:11:00 +0000",
+      "reports": [
+        {
+          "key": "bfad4c3406b9fefcf1",
+          "phase": "品牌解约",
+          "published": "Tue, 22 Dec 2026 18:11:00 +0000",
+          "publisher": "cacnews.ca",
+          "rumor": false,
+          "source": "加拿大新闻网",
+          "stage": "品牌解约",
+          "trusted": false,
+          "url": "https://news.google.com/rss/articles/CBMiREFVX3lxTE1xcm1RMy1TZHRmNHRSd2hKdW5NWmZPWHg4UTI5RUk2UUJndUpkSGEzQVl5OEVpN25Gdjk1SnN6dTRWRnRn?oc=5"
+        }
+      ],
+      "stages": []
+    },
+    {
+      "anchors": [
+        "club",
+        "influential",
+        "long",
+        "nassr",
+        "retirement",
+        "reveals",
+        "role",
+        "set",
+        "term"
+      ],
+      "concepts": [],
+      "first_seen": "Tue, 22 Dec 2026 22:44:15 +0000",
+      "id": "67206c2cf0b53ec6d7",
+      "person": "C罗",
+      "published": "Tue, 22 Dec 2026 21:14:30 +0000",
+      "reports": [
+        {
+          "key": "67206c2cf0b53ec6d7",
+          "phase": "突发事件",
+          "published": "Tue, 22 Dec 2026 21:14:30 +0000",
+          "publisher": "worldsoccertalk.com",
+          "rumor": true,
+          "source": "World Soccer Talk",
+          "stage": "突发事件",
+          "trusted": false,
+          "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxNMWdJbk9uLTMwUDBSZ3BBS3ZmN0RFTXYtZzQ1ZkE2dnB3TmRKbS1SaDdkeER0YnltZ25Kd3VNaTIwdDI0Y09uTUdLWVBMX2RsLUo1Y3lFSXE4VFFVdENlaThLTWRVVVVGZVhXVW5hTHNSUHBhaldFMjZrODd2RzBBWVJjWklrUlpQak04T3c5cU9jNFB0NVRoYVNpVUtRTk0xdEUydmxJeUJEeHcxUTdRU0NnRWRRb1lueEd5ODVGajF0RE1xZUNQU0ZmanQ2QVlDb2dZelBqdjJYZ3QwVGljenVrR07SAeQBQVVfeXFMTTFnSW5Pbi0zMFAwUmdwQUt2ZjdERU12LWc0NWZBNnZwd05kSm0tUmg3ZHhEdGJ5bWduSnd1TWkyMHQyNGNPbk1HS1lQTF9kbC1KNWN5RUlxOFRRVXRDZWk4S01kVVVVRmVYV1VuYUxzUlBwYWpXRTI2azg3dkcwQVlSY1pJa1JaUGpNOE93OXFPYzRQdDVUaGFTaVVLUU5NMXRFMnZsSXlCRHh3MVE3UVNDZ0VkUW9ZbnhHeTg1RmoxdERNcWVDUFNGZmp0NkFZQ29nWXpQanYyWGd0MFRpY3p1a0dO?oc=5"
+        }
+      ],
+      "stages": []
     }
   ],
   "initialized": true,
-  "last_run": "Tue, 22 Dec 2026 17:56:14 +0000",
+  "last_run": "Tue, 22 Dec 2026 22:44:15 +0000",
   "seen": [
     "03038cc5992eba28c0",
     "0a15cae305063cf406",
