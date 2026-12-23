@@ -2,164 +2,6 @@
   "events": [
     {
       "anchors": [
-        "assamese",
-        "dies",
-        "veteran"
-      ],
-      "concepts": [],
-      "first_seen": "Sun, 20 Dec 2026 14:21:35 +0000",
-      "id": "64f2763344085c6285",
-      "person": "Nilu Chakraborty",
-      "published": "Sun, 20 Dec 2026 08:29:36 +0000",
-      "reports": [
-        {
-          "key": "64f2763344085c6285",
-          "phase": "突发事件",
-          "published": "Sun, 20 Dec 2026 08:29:36 +0000",
-          "publisher": "cinemaexpress.com",
-          "rumor": false,
-          "source": "Cinema Express",
-          "stage": "突发事件",
-          "trusted": false,
-          "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQZ2FDODdkbmZfTlN6bnZ6WG1xNDRwSVJsTHd4WnBEblAtZzhrV0dERnJGT2F3X0w1bmRad2hVRkdyaWwwYWpfRjBLZlZvT1BrQXc1Yl9XVlQ2WDRPaWI0UkhIaTROcU5ITkttV2M5RG92RXVvdDdfa0VOYUV6OVZFTVVqQ3pNS0NPcF9GV2VETmhUTXV4T1hkOGoxOS1vd2g5TFA1NVE3SWrSAbYBQVVfeXFMTjU1bTlrNVVFdFZWWHdFcDRoT0UxS2N3WVIwTXRhRXpyVkdEQ0NSOGwyaVN1U2VnWE82bC00N3kwM01RZzcta2hnb0NEREE2MGM5cmZ5Z1N5ZW9JQ3RRel8zNks3UUZYYnhOT0wyYzI0Ty1hUktCRUVEU0U0WmtURU9DemF5b2lDLWQyUGNRTmR4RHp3QU13b1FIdzVJYWhJTXEyNmVkTlBVRV8wMFhKZGlVLW9nbnc?oc=5"
-        }
-      ],
-      "stages": []
-    },
-    {
-      "anchors": [
-        "agency",
-        "fan",
-        "fight",
-        "first",
-        "meeting",
-        "physical",
-        "solo"
-      ],
-      "concepts": [],
-      "first_seen": "Sun, 20 Dec 2026 14:21:35 +0000",
-      "id": "aa525b8e636e8ca03b",
-      "person": "Kim Yoon Sik",
-      "published": "Sun, 20 Dec 2026 08:41:07 +0000",
-      "reports": [
-        {
-          "key": "aa525b8e636e8ca03b",
-          "phase": "道歉回应",
-          "published": "Sun, 20 Dec 2026 08:41:07 +0000",
-          "publisher": "kbizoom.com",
-          "rumor": false,
-          "source": "KbizoOm",
-          "stage": "道歉回应",
-          "trusted": false,
-          "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE0xb3czNFFBOFdQc1JLcWY5ZThVa2FfdVMzYi1tWXlaZlpwT3ptaHFxTFllTFNxNlJyRGhsdXprY2g0M0t4WFVGMWNXa3Z1RE11OHdTMEJibGNZdUFrT2hyZS1SZWl5LTV2NUxYNHRDbnNldVo5Q1pGdTNB?oc=5"
-        }
-      ],
-      "stages": []
-    },
-    {
-      "anchors": [
-        "begging",
-        "brand",
-        "favorite",
-        "haircare",
-        "just",
-        "mini",
-        "set",
-        "stocking"
-      ],
-      "concepts": [],
-      "first_seen": "Sun, 20 Dec 2026 14:21:35 +0000",
-      "id": "528810789dd7b008ec",
-      "person": "泰勒斯威夫特",
-      "published": "Sun, 20 Dec 2026 10:15:07 +0000",
-      "reports": [
-        {
-          "key": "528810789dd7b008ec",
-          "phase": "品牌解约",
-          "published": "Sun, 20 Dec 2026 10:15:07 +0000",
-          "publisher": "aol.com",
-          "rumor": false,
-          "source": "AOL.com",
-          "stage": "品牌解约",
-          "trusted": false,
-          "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQaXJVbHJEbE5VOGRkc3I5QlVXRlBKcTk0aUNKNzBVNUJNMEItUXdGWV9mZUMzR3FxZERKTU1XMUdXMjNPTkdxd1UtYUV3dDhfY1RzaEItMFIxY2RkdUlFZy1sVzJDSHZuaEJDdmhpZGpiNUtzZFhUNGZRV054LUp0Q1dwZnViWWs?oc=5"
-        }
-      ],
-      "stages": []
-    },
-    {
-      "anchors": [
-        "addresses",
-        "hye",
-        "landlord",
-        "moving",
-        "seongbuk"
-      ],
-      "concepts": [],
-      "first_seen": "Sun, 20 Dec 2026 14:21:35 +0000",
-      "id": "8d3b1e2fab11bb639a",
-      "person": "Park Gyeong",
-      "published": "Sun, 20 Dec 2026 11:09:50 +0000",
-      "reports": [
-        {
-          "key": "8d3b1e2fab11bb639a",
-          "phase": "争议线索",
-          "published": "Sun, 20 Dec 2026 11:09:50 +0000",
-          "publisher": "chosun.com",
-          "rumor": false,
-          "source": "조선일보",
-          "stage": "争议线索",
-          "trusted": false,
-          "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNeEdxcFFDajNMWUxqVndVSERyT3RjUldQWEJIbnJycTkxMDNhVU9LVVNSSFdYLTM5bHBiU3lyMm9GbjdBRkpZVEpaUHU1Q0dJbXV5VVVMS2hCOWE3SDNKcDJDLWd2akxYeFcxcmtxOU56bUhHaFRsTGNBQmwydmxPTTRWTjZQbWF0di1ITXpn?oc=5"
-        }
-      ],
-      "stages": []
-    },
-    {
-      "anchors": [
-        "些营",
-        "他退",
-        "再颁",
-        "后再",
-        "奖颁",
-        "役后",
-        "必须",
-        "把金",
-        "梅罗",
-        "球奖",
-        "等他",
-        "给那",
-        "罗梅",
-        "营销",
-        "退役",
-        "那些",
-        "金球",
-        "销咖",
-        "须把",
-        "颁给"
-      ],
-      "concepts": [],
-      "first_seen": "Sun, 20 Dec 2026 14:21:35 +0000",
-      "id": "64f2c06ec94f68d518",
-      "person": "梅西",
-      "published": "Sun, 20 Dec 2026 13:21:00 +0000",
-      "reports": [
-        {
-          "key": "64f2c06ec94f68d518",
-          "phase": "突发事件",
-          "published": "Sun, 20 Dec 2026 13:21:00 +0000",
-          "publisher": "m.qie.tv",
-          "rumor": false,
-          "source": "企鹅体育",
-          "stage": "突发事件",
-          "trusted": false,
-          "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFByZFNJdVdSR3JlYVVkLV9sTkZqLVNMeTZzTVRBWm9XbmNqcHhlZV94ZWRCS09nOEtON0VMaThXMlJ1Zm1pWFAxc3hhSEN3emYtMzU5bk9pY3FXbVJZUFVMcA?oc=5"
-        }
-      ],
-      "stages": []
-    },
-    {
-      "anchors": [
         "dhaka"
       ],
       "concepts": [],
@@ -1231,6 +1073,17 @@
           "stage": "突发事件",
           "trusted": false,
           "url": "https://news.google.com/rss/articles/CBMisgJBVV95cUxOX3JBVGdkeDVzZzRtTzh4a2RyNDdKdEtmQW0xWW0tdjhmM0IzQXFTalROOWVSQzFZb3p0b1RZTC1YdF9EZXN3cGxQdGx4NG1EMkdvRWY1b2ltdURxaHlLNlVWVnhNeVdjMjFONlQzRHhKMExEcXlFTHo3bldPWGJ6cklOa2JxUVZiNjZVWFBqd1BBSzhpOGl2MjFUVUxtX0JldVRzREQ0T1l1b0QxQ1VNcW5Oa2x6M1Z4T1dIV3hZVVVKZDYwTTl1TU5ZSEY0ZUVUWXlUc3lNLXl5QVk1LV9ZcjE5SmQ0aFBVQTJLUnRDZF9uZlBQVVZSNU1BMDJuVXctS3VJN2YxWEVsNGFLTHB2b09jM3Q2NXlOQVRCRTVGM0s1OXF0SDJjV0dqb0JLR01EN2c?oc=5"
+        },
+        {
+          "key": "b4446edd44a924ec16",
+          "phase": "品牌解约",
+          "published": "Wed, 23 Dec 2026 11:05:00 +0000",
+          "publisher": "sina.cn",
+          "rumor": false,
+          "source": "手机新浪网",
+          "stage": "品牌解约",
+          "trusted": false,
+          "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFB2NllhcjYtdUFFNFVxZUs2em93c3dEWWlSR1hjMFFjMmg5UFo5dkkwSG1pYURpSWdTVTVfY1Yzd3RzVzlPVms5OHdnX1YxSVl6RnFHd1lZS0NXTWNGN1FHdktUNA?oc=5"
         }
       ],
       "stages": []
@@ -2204,10 +2057,178 @@
         }
       ],
       "stages": []
+    },
+    {
+      "anchors": [
+        "boobie",
+        "death",
+        "gta",
+        "ike",
+        "lucia",
+        "receiving",
+        "reveals",
+        "threats",
+        "tre"
+      ],
+      "concepts": [],
+      "first_seen": "Wed, 23 Dec 2026 16:55:36 +0000",
+      "id": "fd2224400b65611d80",
+      "person": "Mike Forbs",
+      "published": "Wed, 23 Dec 2026 10:27:00 +0000",
+      "reports": [
+        {
+          "key": "fd2224400b65611d80",
+          "phase": "争议线索",
+          "published": "Wed, 23 Dec 2026 10:27:00 +0000",
+          "publisher": "timesofindia.indiatimes.com",
+          "rumor": false,
+          "source": "The Times of India",
+          "stage": "争议线索",
+          "trusted": false,
+          "url": "https://news.google.com/rss/articles/CBMimgJBVV95cUxNMWtJUkZIX2V1SW53aS1Oei00d0hlMldyUTlxbFNYNl9WNHpTYXBXX0xoWUh6ZTd5eUUtRFlqbm5peVNlT2I4dElqX096ckR2VmtJMzZDejFLVXE3SmhSVFJ1WjBFQjBEYXNzbVMzN2VBZS1BY2NQTVJFYXRFYkJkQ2h4RnpvbFViRVBmakVJX3ZnQ2tCdWRFbnFiTW9CV0xIanR6cEk0MzJNcVpCcDU4YVBsUGdXbWZzTURQcVNVRmZPa0QtOW5MMVUtb0QyaUN2am4tR3RtS3djMnJuNXU1TTMyODlTR3JHZURfQ212MlRtcUZPSmgwRUMyRDZPSm9KODl4SVdpMjhlWmFybEFmTWU3cThGcWcxdWfSAZ8CQVVfeXFMT2xranRZZzlReUlDQm1rM2VJWC16aHV6ZVpNV19UdnhLNWRzUGdnOU40X01LZ2FBT0pxMFBVcWtOTHF5VjFscDU4WVJjaWJmQzhkbExXSS1LbEVqNWdjZ3BtR1B6NXFka3A0dlRpTVdJZUZaSkZCWTlqWFdyMXZ1dkFhcFV4WHU4V3o3MUlaaVVnalg0cDJtTU94aDJNcXJSM2d2VlZsNFU2a1hUTk9ZVzlXeUVtak1ucFB4UDBDal9aWk9OWjM2SzFuTUtIczJsaGVSX0J2R0t6N2xMd3I2bzE1RXlyS1JNMGxrQ0ItZV9rZHRlTWhfazVOUkRYNHFPWVFjM0ZsZHllWHV1clRwWUJFMjhqWWh5aFY0UUIzTmc?oc=5"
+        }
+      ],
+      "stages": []
+    },
+    {
+      "anchors": [
+        "与利",
+        "亚媒",
+        "会策",
+        "利的",
+        "利雅",
+        "制定",
+        "参与",
+        "后将",
+        "媒独",
+        "将继",
+        "役后",
+        "得胜",
+        "独家",
+        "略制",
+        "的转",
+        "策略",
+        "继续",
+        "续参",
+        "胜利",
+        "西亚",
+        "转会",
+        "退役",
+        "雅得"
+      ],
+      "concepts": [],
+      "first_seen": "Wed, 23 Dec 2026 16:55:36 +0000",
+      "id": "6e69082e248a6b2023",
+      "person": "C罗",
+      "published": "Wed, 23 Dec 2026 12:30:47 +0000",
+      "reports": [
+        {
+          "key": "6e69082e248a6b2023",
+          "phase": "突发事件",
+          "published": "Wed, 23 Dec 2026 12:30:47 +0000",
+          "publisher": "m.qie.tv",
+          "rumor": false,
+          "source": "企鹅体育",
+          "stage": "突发事件",
+          "trusted": false,
+          "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBqOHBzbnJPNUZmVGlFZnpqZXhYVTNqanY5RnZiMEpyYzF3c19veWo1ejlBMTNvSUVJeUpSdkhlUDYxa21SRU0tQ1lxRklsanhmYUhvaEw2RThXVjA3d3RVYQ?oc=5"
+        }
+      ],
+      "stages": []
+    },
+    {
+      "anchors": [
+        "beyond",
+        "extend",
+        "nassr",
+        "one",
+        "reason",
+        "retirement",
+        "saudi",
+        "special",
+        "stay",
+        "superstar",
+        "turn"
+      ],
+      "concepts": [],
+      "first_seen": "Wed, 23 Dec 2026 16:55:36 +0000",
+      "id": "cb7ab999e696d7b89c",
+      "person": "C罗",
+      "published": "Wed, 23 Dec 2026 12:35:14 +0000",
+      "reports": [
+        {
+          "key": "cb7ab999e696d7b89c",
+          "phase": "突发事件",
+          "published": "Wed, 23 Dec 2026 12:35:14 +0000",
+          "publisher": "goal.com",
+          "rumor": false,
+          "source": "Goal.com",
+          "stage": "突发事件",
+          "trusted": false,
+          "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOLXljM3lNYXZCS0dCNnRYeTBlNGN4RTR5bk9KalV4RkRNODFHQWRKTkswbUV2VFVJYmV4TVZlNXk4ejl6eG5FSzJ1WktCZ2NTV1BUVUJxODg3Q0RXMmxIaW1NTkpTblNmclozc21uVlppb3JUWXNwdExaaDJ5ZzJyVVFLY0JjZ1h0MFlxdEU0UjlvdVR3RnVabnk3Q2JwdENsVmUta2RrYm9kWkZh?oc=5"
+        }
+      ],
+      "stages": []
+    },
+    {
+      "anchors": [
+        "concert",
+        "kissing",
+        "narayan",
+        "pakistani",
+        "udit"
+      ],
+      "concepts": [],
+      "first_seen": "Wed, 23 Dec 2026 16:55:36 +0000",
+      "id": "3dbdaba46d90b60d2e",
+      "person": "Fiza Ali",
+      "published": "Wed, 23 Dec 2026 12:55:00 +0000",
+      "reports": [
+        {
+          "key": "3dbdaba46d90b60d2e",
+          "phase": "争议线索",
+          "published": "Wed, 23 Dec 2026 12:55:00 +0000",
+          "publisher": "mid-day.com",
+          "rumor": false,
+          "source": "Mid-Day",
+          "stage": "争议线索",
+          "trusted": false,
+          "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxQZnhDZ0R5Vlo1RmtVaUx4VTQtMGhCa01tZjVjcUh1Zm9SdzRBMGhfZGtWb1V1aVhFZmpMclp2aHVZVkhpVlZRNS15dVA2dDFrRE9abVBGWS1UVVN5SHNTcV9oU3Q0TGJLbFNyVVFMY25qWVdUNEJHZWktZ3pHeEhNYkJpR2J3bk5QdUljLTNkNzlBVW5YVGNsYXF1MUJlSTVHczdHaEhmZmJlQzg2bllxOTRJb0tBeEJTSlhtc05jMmRLVGhhaFZZVHhxbVJOdl81Zmk0R0FoUGpxMWltMmE1aEFEQQ?oc=5"
+        }
+      ],
+      "stages": []
+    },
+    {
+      "anchors": [
+        "dispute",
+        "life",
+        "second",
+        "showgirl",
+        "trademark"
+      ],
+      "concepts": [],
+      "first_seen": "Wed, 23 Dec 2026 16:55:36 +0000",
+      "id": "4fb0d29b54d3606a96",
+      "person": "泰勒斯威夫特",
+      "published": "Wed, 23 Dec 2026 16:13:54 +0000",
+      "reports": [
+        {
+          "key": "4fb0d29b54d3606a96",
+          "phase": "法律进展:起诉",
+          "published": "Wed, 23 Dec 2026 16:13:54 +0000",
+          "publisher": "celebrityaccess.com",
+          "rumor": false,
+          "source": "CelebrityAccess",
+          "stage": "法律进展",
+          "trusted": false,
+          "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPZzRTQVcxU0NXNUJXOGMzODE1bVB5cUs5VXNHbGRZTFlfMkEwVVVtSk9uZmJ1aHZQeVk5ckVGNUc4bmI0ajQ5cHRjODVLU3BFNnVSMmdjWnFjX3VvbkhXZm9hU1R5RUtUVWpDZmt4aVd2TUY4M05sNUx6ZmFLN1AxVTd0WnVMbGVRU2VXTTUzUWlndVBKQkx5MUxMa3lmX2RhaXM0Z3YyRDlvdkltMEQ5THl5RHhsYzBM?oc=5"
+        }
+      ],
+      "stages": []
     }
   ],
   "initialized": true,
-  "last_run": "Wed, 23 Dec 2026 09:48:26 +0000",
+  "last_run": "Wed, 23 Dec 2026 16:55:36 +0000",
   "seen": [
     "03038cc5992eba28c0",
     "0a15cae305063cf406",
