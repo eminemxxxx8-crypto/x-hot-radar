@@ -2,168 +2,6 @@
   "events": [
     {
       "anchors": [
-        "dhaka"
-      ],
-      "concepts": [],
-      "first_seen": "Sun, 20 Dec 2026 18:40:33 +0000",
-      "id": "6058a4dd5fbe11de30",
-      "person": "Mahiya Mahi",
-      "published": "Sun, 20 Dec 2026 13:41:03 +0000",
-      "reports": [
-        {
-          "key": "6058a4dd5fbe11de30",
-          "phase": "法律进展:被捕",
-          "published": "Sun, 20 Dec 2026 13:41:03 +0000",
-          "publisher": "english.thedailycampus.com",
-          "rumor": false,
-          "source": "The Daily Campus",
-          "stage": "法律进展",
-          "trusted": false,
-          "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBMTHk3QWxzOVIzdExBTmRTZ2ZCWVVpTExjU2U5SnJsYTZMWnhuNkplTTQ4aVdCa2xRSjMtOGd1TEVXMHJpaE1LUTl4Ykp1dHk4S29EN29rcjUyYTgtcmpibDVYY3Q?oc=5"
-        }
-      ],
-      "stages": []
-    },
-    {
-      "anchors": [
-        "draymond",
-        "drop",
-        "green",
-        "lakers",
-        "spectrum",
-        "still",
-        "there",
-        "would"
-      ],
-      "concepts": [],
-      "first_seen": "Sun, 20 Dec 2026 18:40:33 +0000",
-      "id": "47c48d1aa575de0524",
-      "person": "詹姆斯",
-      "published": "Sun, 20 Dec 2026 14:50:35 +0000",
-      "reports": [
-        {
-          "key": "47c48d1aa575de0524",
-          "phase": "品牌解约",
-          "published": "Sun, 20 Dec 2026 14:50:35 +0000",
-          "publisher": "bvmsports.com",
-          "rumor": false,
-          "source": "BVM Sports",
-          "stage": "品牌解约",
-          "trusted": false,
-          "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQMm1IeDNmdGUtQ0p6T0V1UkwyRUgwTHowTktzQUVQei14MGhENnVRdk1vQUt6YVVJeWdJTEFtRW1wQWMyWUs0cUl2WE9KNjFRVHQxSjNnLUJkV1VwbEhjU3A4S1FKbWNJQ0ZrcWMxMlUwdC00b003NG5qS3RTYlFMb0tiZktpV2JJZHhXWXVyQXB1aVhWWVBSbnlNb0NNQjA3b3l1djR1cFlqWlBmRTc1N3Z0XzB5QjlfY0x5c1pTT2huQ1F1a0E?oc=5"
-        }
-      ],
-      "stages": []
-    },
-    {
-      "anchors": [
-        "alleged",
-        "back",
-        "behind",
-        "fair",
-        "fan",
-        "home",
-        "leaving",
-        "life",
-        "nightmare",
-        "profile",
-        "recalls",
-        "still",
-        "track",
-        "trying",
-        "vanity",
-        "writer"
-      ],
-      "concepts": [],
-      "first_seen": "Sun, 20 Dec 2026 18:40:33 +0000",
-      "id": "7dec3b26ef9ce65b1b",
-      "person": "泰勒斯威夫特",
-      "published": "Sun, 20 Dec 2026 15:48:56 +0000",
-      "reports": [
-        {
-          "key": "7dec3b26ef9ce65b1b",
-          "phase": "争议线索",
-          "published": "Sun, 20 Dec 2026 15:48:56 +0000",
-          "publisher": "morninghoney.com",
-          "rumor": true,
-          "source": "Morning Honey",
-          "stage": "争议线索",
-          "trusted": false,
-          "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNeDBxNGpSMFVjMnpUQzlKb0Vycm9LcGJFdklRUjltejcwNUp3cGlKb3NCdTdTUDVJOGZTeWtmUWJyNTV0dlJmcDlmSzAyREhDN2V6cHl0UVJFc1pmVExuX0FnSTFob0tUNGFJWWJHYnFYQk5TSzUwWjltTW1uT0R5TG5weGhZbTNmcDgxVUc1cUNmc0JId3JvQVA0cEhOZEE?oc=5"
-        }
-      ],
-      "stages": []
-    },
-    {
-      "anchors": [
-        "awaited",
-        "carlos",
-        "cristiano",
-        "farewell",
-        "final",
-        "lionel",
-        "long",
-        "match",
-        "reunion",
-        "reveals",
-        "ronaldo",
-        "tevez"
-      ],
-      "concepts": [],
-      "first_seen": "Sun, 20 Dec 2026 18:40:33 +0000",
-      "id": "ff6529d38ae9e44828",
-      "person": "梅西",
-      "published": "Sun, 20 Dec 2026 16:09:19 +0000",
-      "reports": [
-        {
-          "key": "ff6529d38ae9e44828",
-          "phase": "公开回应",
-          "published": "Sun, 20 Dec 2026 16:09:19 +0000",
-          "publisher": "worldsoccertalk.com",
-          "rumor": false,
-          "source": "World Soccer Talk",
-          "stage": "公开回应",
-          "trusted": false,
-          "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxOWEs5ckIyV1NUdlRaa1dTQWc0TDNzUmdtbjZTT0xPVmFpREhyWDVaaVM1dkZGalN0bFJCd2xadUlKTjlhSUs2NDBSRUVGVUhKRzdKSzBpNjBEVmxHMFVnM0xkZGZkVUV3MEo3MGZpdjJ6UEgxRXM3UDZCQlp1ckpUV1RYTTZocGktbVl2ck13Ym1lbjFlVHNMN0phOTNEZXJ6TXN4cDFVSGVDUmctWGxsVUdqaDRhOFRya2tlUV95aDV3UFlZa0U2M2RVTXY0czllWHM5WFd5d3Q2c1JDVVdCZtIB5AFBVV95cUxOT0xQRWxfblp1Nm5GNnNGNnp1X2tlNU9CT29uTGlUZE5jenZqdmVwTDBoRzFKdENGdGMxU3BtNzk2c1VWMndLcnZhcmR4Y3F6UkYzQ21ZZlFpNG9ZQW9mTzI0d0EzeHhmNS1IQ2JWcDlsdHZYajNRUi01eWVKR1FxTlRFbW93U0RDNUJhbHl5SEF1SFNQUHZxZ0tDd3RhQ3N3MDY2NE9TSkVhUkc2VXFuMlVGZ1NuTW5fRWpQbzNsTF9fdkF0NmxRbzlhdEhWMUFtN3VyNlcwcnhabG9yRWtmZkhQTzQ?oc=5"
-        }
-      ],
-      "stages": []
-    },
-    {
-      "anchors": [
-        "boran",
-        "dividing",
-        "early",
-        "footage",
-        "jing",
-        "spring",
-        "unexpected",
-        "veteran",
-        "viral",
-        "weibo"
-      ],
-      "concepts": [],
-      "first_seen": "Sun, 20 Dec 2026 18:40:33 +0000",
-      "id": "d9dac448a5203fa703",
-      "person": "Chi Peng",
-      "published": "Sun, 20 Dec 2026 16:29:33 +0000",
-      "reports": [
-        {
-          "key": "d9dac448a5203fa703",
-          "phase": "争议线索",
-          "published": "Sun, 20 Dec 2026 16:29:33 +0000",
-          "publisher": "indiatimes.com",
-          "rumor": false,
-          "source": "Indiatimes",
-          "stage": "争议线索",
-          "trusted": false,
-          "url": "https://news.google.com/rss/articles/CBMiqgJBVV95cUxQaEdvV3NCMWh0MkxJZlNVaFdSeXNJd2VJbjlvMjN4Ul9VMUFDYTlDU0x4SWN0bEx6R1pQaTJlUWZxbHZjUkdlQzRTQXVhb0stWlRyVHlWYlRQUjRlM2VVY05XZzZsYUd4TDhHSmd1b040U3FoNTFiRFh2ckhKVWdiNDNnN0YyNXhVOGp1WVltWTkzcUNtTU94UHlkdEgzc0ZPLUZ2VjNfX180TEw1ajk4dV9DM0s3Qk5kRjZ2U1Z1ZTJIQ0pNdm1NUHVQYlpuZk9hQ1lKejg5MzgxcDBoOWhsNEk0V24ydXVfV1k0ekVLY2V5RlMzalZaWGZCWldYaENDd2dTLURhb3pxcmhYSWdoZEVxQnplVXluV0FlZ25yR09XemVvSE5qcldB?oc=5"
-        }
-      ],
-      "stages": []
-    },
-    {
-      "anchors": [
         "always",
         "argentina",
         "life",
@@ -1340,6 +1178,17 @@
           "stage": "突发事件",
           "trusted": false,
           "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPdnlTTVVfQ2x6bVpWeTg5a0l1bEN0Yk5HYWh1ZWJ3QUNHS0ZzbFJUWDNaam1LQ01SR0FfRFY4TW1FX0xhQjEzb193NUtLXzVpTE03c2ROU0Z4NVdIdlFxQjk2Q3VLZzg1NlZfcGNRbWFoNmt2T19LeWVVV20zRVBFLU5FSTYzQnZ3RU91SEw1Q3dIcmdxU29tNE5kOGtuZ0YtR3duOU93?oc=5"
+        },
+        {
+          "key": "1085eaaa96369af8a0",
+          "phase": "品牌解约",
+          "published": "Wed, 23 Dec 2026 16:55:00 +0000",
+          "publisher": "real923la.iheart.com",
+          "rumor": false,
+          "source": "REAL 92.3",
+          "stage": "品牌解约",
+          "trusted": false,
+          "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPMnhGZE0taDBucTNVdi1ibFRpSGRub0RRallqVGkyeGdoLXA3T1hQSDZmSDVsaEJLQlYyc0lqYV9feENKVV9oOHNnb2lJMlJLNktRNnp6YnUwQzl5MUtrYmFkSDN0eFpiZlQxaGI5OXJfXzRDeExMNXhoOXZkQktWOFBLMzlYaVczLUFaODhuU3UtVkNLTk54bm9BWWpNcjhWenBUWnU4dVZXWENiQUJvYm9STHNISmdh?oc=5"
         }
       ],
       "stages": []
@@ -1638,6 +1487,17 @@
           "stage": "突发事件",
           "trusted": false,
           "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQYnAwdkR4aGtSTmQ0Nk5pQ0FhemlQZ0ZVQldCcjZVdm5tNktCMndOVXB1LUYxWDJSbXBpOGRPZnRJc3A5cjVRZE1hZllkN2FYT0lhbG9EdFdEZVNvbDNDN0ZyekhQYmxOblM5Ymc5QmNncEtXRlVmZ2tkTjhjRy1vaGRuSlJvUnBrT2R3?oc=5"
+        },
+        {
+          "key": "71c4d0f13738989f17",
+          "phase": "品牌解约",
+          "published": "Wed, 23 Dec 2026 21:01:12 +0000",
+          "publisher": "clutchpoints.com",
+          "rumor": false,
+          "source": "ClutchPoints",
+          "stage": "品牌解约",
+          "trusted": false,
+          "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNLTZPbzViOHJ6Q3FxR3BIeHM2bGloRG5kTnJoNGRYbXRBX3VCZFNEc2hsNWVDTXh1eTFSa0puYmpoZWozUWhNTUJKY0dudEhwUlNMSmRFazU2NlI4d1RwaU1JN2t1Yl9qSTljdFJHVmM0MHFvNGt4S1RCWmxoTmY4M3dQTFJ5WVhtNlBRaWZWZFRlVW01UVpYVTRlRjdqMnozdzJ6b2xIWHdMV3NNejFIYTBhUU1lN2twS0g1dE9B?oc=5"
         }
       ],
       "stages": []
@@ -2225,10 +2085,74 @@
         }
       ],
       "stages": []
+    },
+    {
+      "anchors": [
+        "cover",
+        "gives",
+        "history",
+        "illustrated",
+        "knicks",
+        "place",
+        "sports"
+      ],
+      "concepts": [],
+      "first_seen": "Wed, 23 Dec 2026 21:48:08 +0000",
+      "id": "897e9383d83645e952",
+      "person": "泰勒斯威夫特",
+      "published": "Wed, 23 Dec 2026 20:18:00 +0000",
+      "reports": [
+        {
+          "key": "897e9383d83645e952",
+          "phase": "争议线索",
+          "published": "Wed, 23 Dec 2026 20:18:00 +0000",
+          "publisher": "aol.com",
+          "rumor": false,
+          "source": "AOL.com",
+          "stage": "争议线索",
+          "trusted": false,
+          "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxObEFlbHpQX2huU2hsYkMxSVh0WXJ6cUFYQlk5OHV3TnV2enJYY0FPWEFJanlNTGdET0d2aGJkdU1PQmNQSnVPbEZrR01UWEFLdDB1YkJvV0NaRHlaM1NtdDNaU21GTUpudFNPb2FHYWZDdUlVYVk3TmpJaUdiZUljRXg5UVBQOXJ1?oc=5"
+        }
+      ],
+      "stages": []
+    },
+    {
+      "anchors": [
+        "alongside",
+        "bibby",
+        "big",
+        "drove",
+        "getting",
+        "heat",
+        "him",
+        "mike",
+        "retirement",
+        "reveals",
+        "scapegoated"
+      ],
+      "concepts": [],
+      "first_seen": "Wed, 23 Dec 2026 21:48:08 +0000",
+      "id": "d6894e7323477283b7",
+      "person": "詹姆斯",
+      "published": "Wed, 23 Dec 2026 21:07:04 +0000",
+      "reports": [
+        {
+          "key": "d6894e7323477283b7",
+          "phase": "突发事件",
+          "published": "Wed, 23 Dec 2026 21:07:04 +0000",
+          "publisher": "clutchpoints.com",
+          "rumor": false,
+          "source": "ClutchPoints",
+          "stage": "突发事件",
+          "trusted": false,
+          "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxORUtCVnc0eC12Y1NEc2dfdlZ0bVFIOXdESDIwODlOd1RwcktiOXNtbTI0WVlvaUphWFF0R3JCamVseUh0LUNISGhrVXhuY3psNU9PZjVSMWZWclVuX1JNOTZMTmVrMjhPRnVnZ1dnRVY1dVdaRmlNTU9JLWJuVzRUOXpyd2lMYzJacWljRlFHUEU0Z0Uxdlp4UTYwZ1V2NEs5U0hlbnFZdVd6NWlXeVNfZE11c09RNlA5b25POHEzWEhMVlhURGJFcE1wNlc0RURJS2wwbklaenZmTWhJS0E?oc=5"
+        }
+      ],
+      "stages": []
     }
   ],
   "initialized": true,
-  "last_run": "Wed, 23 Dec 2026 16:55:36 +0000",
+  "last_run": "Wed, 23 Dec 2026 21:48:08 +0000",
   "seen": [
     "03038cc5992eba28c0",
     "0a15cae305063cf406",
