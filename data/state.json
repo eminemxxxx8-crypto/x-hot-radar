@@ -1482,6 +1482,39 @@
           "stage": "品牌解约",
           "trusted": false,
           "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE00ODNlUVNGTVV0eEI4clhfWGlkT245NTlmME1LVW1Uc0VjbUpMRWJDaTBaWEJ5ZUdNSVBNWFgwMi1fOFk1NkIxZmMwWl9qRTZCN0xIM0QzSVRmV1JQd0JKVA?oc=5"
+        },
+        {
+          "key": "ff30ecb9ebe96e2233",
+          "phase": "品牌解约",
+          "published": "Wed, 23 Dec 2026 00:42:07 +0000",
+          "publisher": "m.sohu.com",
+          "rumor": false,
+          "source": "搜狐网",
+          "stage": "品牌解约",
+          "trusted": false,
+          "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOd00zdk14b0psWUwxcl9pNW42dDB5elp6R1ZqWWhwWjVCNkgwZFFEdDROcGhPZHdxV1FtT2g1ZGFUZHF5Z2VMdms3V1Q0dDJOY1p3WWVpZ2hUZjlqZjJUc0NvR3hlam1NaDJjM3VnTDNoaDlLV1ExbjB5QU9ULVRwNGtHMi1zVG9x?oc=5"
+        },
+        {
+          "key": "03e54552c73cd32cbb",
+          "phase": "品牌解约",
+          "published": "Wed, 23 Dec 2026 00:58:29 +0000",
+          "publisher": "m.sohu.com",
+          "rumor": false,
+          "source": "搜狐网",
+          "stage": "品牌解约",
+          "trusted": false,
+          "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQZGJ0S3JsdUR6TlhXdkdxTXlVZElmTXBrdnFSbmF2TEFxMWp2M0JXMDNNeHdUdFN3MmtaSUw4enNsNW5SZVV3eXhOVjdiNUxBR3RYR3V6QUdSM1hrcFFEeTdzM05aWjdUUVU0RDVEN0psNkxEUHZmN1pUX1djTkFPcjVaMEt3ekdNTW5ROQ?oc=5"
+        },
+        {
+          "key": "8e72351e0361851ca8",
+          "phase": "品牌解约",
+          "published": "Wed, 23 Dec 2026 01:46:56 +0000",
+          "publisher": "lq.7m.com.cn",
+          "rumor": false,
+          "source": "7M体育",
+          "stage": "品牌解约",
+          "trusted": false,
+          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1qM1FlRWpvVXVSTDd0ZDdWc0FxR0ExSkNTR090NThNRG9DQng5Z2d3dVJBUGJ2czI3UUp1aV9hVUk0M01TR2dIYzdZd0ROQWw1bWM0WmJYeXhhbDA?oc=5"
         }
       ],
       "stages": []
@@ -1727,6 +1760,17 @@
           "stage": "突发事件",
           "trusted": false,
           "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxNUkdXT2ZSWmlCMHJUOWJwYXpnbk1mM0hrRjB3bDVGbS1wX1lPWjlxaFFVcmkyUE55eWJpeko2UWNoY2JLTy1mZi1BN2FSeHUtUW54dzZXakdkNXZ5VWxCZkpKclMtZm1vcXpBeUl2bC1NWHRNTExXSEhHLWdGUlF2LUNiQS04dGlCbE1HaTZMZmhmbFVJU01IOWQ1U0FuS3YxQXNqYjdGNjNHODdWZEdjMllnVXZlNlAzT0ZUT0ZsN01KUWJFa2JGcXppSUpZUzdyb0llNmkzZDFoMnVIVkZid1Awc9IB4wFBVV95cUxQV1VZNWFZQlFQQUxIMDVlY2hOcDFlZDh1ZFR3Zm9RLU9RUjE4M016dUtHSDNBTURTZHBIU25UUF9ER0I0OTMtNC0tWHBJUXNfcGFremxxazFUNlBkOUlPN3R3T2pRcUdydFlsZDhTd0Z3MWlmaG13MEk0czFBbTM4Qk9tbkFueldhUHpYR29ldTJsV2p5aGJIUVJyR2ZWNHJ1X1FPRVFNbk1PS0l6UjlwNlBvNTM2N0ZFeHdWUnc5YU5RV2RnVWlXT3ZLWV9pamZXWTdXM0hEQmJ6Zi1WVkFaUmpxaw?oc=5"
+        },
+        {
+          "key": "85dfeff8b1df53c1bf",
+          "phase": "突发事件",
+          "published": "Wed, 23 Dec 2026 00:43:59 +0000",
+          "publisher": "basketnews.com",
+          "rumor": false,
+          "source": "BasketNews.com",
+          "stage": "突发事件",
+          "trusted": false,
+          "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPdnlTTVVfQ2x6bVpWeTg5a0l1bEN0Yk5HYWh1ZWJ3QUNHS0ZzbFJUWDNaam1LQ01SR0FfRFY4TW1FX0xhQjEzb193NUtLXzVpTE03c2ROU0Z4NVdIdlFxQjk2Q3VLZzg1NlZfcGNRbWFoNmt2T19LeWVVV20zRVBFLU5FSTYzQnZ3RU91SEw1Q3dIcmdxU29tNE5kOGtuZ0YtR3duOU93?oc=5"
         }
       ],
       "stages": []
@@ -2154,10 +2198,115 @@
         }
       ],
       "stages": []
+    },
+    {
+      "anchors": [
+        "band",
+        "bassist",
+        "beloved",
+        "dies",
+        "founding",
+        "influential",
+        "rock"
+      ],
+      "concepts": [],
+      "first_seen": "Wed, 23 Dec 2026 02:57:29 +0000",
+      "id": "0742022e735a268df8",
+      "person": "泰勒斯威夫特",
+      "published": "Tue, 22 Dec 2026 22:21:34 +0000",
+      "reports": [
+        {
+          "key": "0742022e735a268df8",
+          "phase": "突发事件",
+          "published": "Tue, 22 Dec 2026 22:21:34 +0000",
+          "publisher": "vice.com",
+          "rumor": false,
+          "source": "VICE",
+          "stage": "突发事件",
+          "trusted": false,
+          "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPRElUclFRUy1rMXFCTUNqc0gtbXpjUTNaNkZQYXhwSHJKZVdaQWQ1SVBlTTRXNkh1Smd5ZFpMamR2OTdUbHctN1Zwc1JFX3E3OE5TSVBjY01CUnBwdVJfeEFOa0hOWDdtRGJLWHhCQl9WN085MTJxTDltYTBUU2stN213MlBscHA4aWJPdUNuYkk5RnBtaklxUWgtM1RSVWNWajJCZTJZQWRxdWpDZ2ZRX1dScDdYZUxidnVNdVNYS21yZjJF?oc=5"
+        }
+      ],
+      "stages": []
+    },
+    {
+      "anchors": [
+        "再见",
+        "合同",
+        "官宣",
+        "宣解",
+        "止终",
+        "终止",
+        "终身",
+        "解约",
+        "身合"
+      ],
+      "concepts": [],
+      "first_seen": "Wed, 23 Dec 2026 02:57:29 +0000",
+      "id": "1bc4e2f2e28e8246d9",
+      "person": "杜兰特",
+      "published": "Wed, 23 Dec 2026 00:38:52 +0000",
+      "reports": [
+        {
+          "key": "1bc4e2f2e28e8246d9",
+          "phase": "品牌解约",
+          "published": "Wed, 23 Dec 2026 00:38:52 +0000",
+          "publisher": "m.sohu.com",
+          "rumor": false,
+          "source": "搜狐网",
+          "stage": "品牌解约",
+          "trusted": false,
+          "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNM0lrb3BHb0trTHZndS15M3NlME8wYm5VZmRrMXVnWTdNYkhHU1o4NHo2QzUxYWt3ckhYeDNlRmdUVEtBWHNRZUhpdFZmc3d5bS0tMksxaUVvZXdZQWFFYnBZRkRUWk1YSGNFbDVjWmh0VHhKOUtBYmhadm9kRUZfbEMwbURRUFpMSTdnMg?oc=5"
+        },
+        {
+          "key": "13065dddb6d80dca8d",
+          "phase": "品牌解约",
+          "published": "Wed, 23 Dec 2026 01:46:53 +0000",
+          "publisher": "m.sohu.com",
+          "rumor": false,
+          "source": "搜狐网",
+          "stage": "品牌解约",
+          "trusted": false,
+          "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQTjBzcEtHWkVZYUYtV05UaFdFS1dEUnQtdFhOVWlwTXprNE5aTW1hZXZadEJaaDRtUmRCLVVldFcybDRNZGUySkRWelRtSTN5M2V5OXVoOFRsUExPcmhpbmRKWV8zMjZMRGFic2J1YnZtX3UwbXpFY1IxU2tfcDZsZl9XVWt1YVRMZ0ZwNg?oc=5"
+        }
+      ],
+      "stages": []
+    },
+    {
+      "anchors": [
+        "合约",
+        "告别",
+        "官宣",
+        "宣解",
+        "恒合",
+        "永恒",
+        "约终",
+        "终止",
+        "解约"
+      ],
+      "concepts": [],
+      "first_seen": "Wed, 23 Dec 2026 02:57:29 +0000",
+      "id": "49cc36c3092470ed1a",
+      "person": "杜兰特",
+      "published": "Wed, 23 Dec 2026 00:48:41 +0000",
+      "reports": [
+        {
+          "key": "49cc36c3092470ed1a",
+          "phase": "品牌解约",
+          "published": "Wed, 23 Dec 2026 00:48:41 +0000",
+          "publisher": "m.sohu.com",
+          "rumor": false,
+          "source": "搜狐网",
+          "stage": "品牌解约",
+          "trusted": false,
+          "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPcm5ZejdDQnZCQTBlQjdVSkhZTWt4azVFeU5UTUxmU2VEemZnYXRNVlFucDA5UkpHNXpaUkhNNUFxWGFacU5oLTl5OTBXQnRodnN5TlhLVmRMaWNMUUFmT1dTTmJBNDRWdUg0cHk3SHVnMFJqcFNYQmZHTUFvN3ZoZnd5Sk9jZnRuNUlGdw?oc=5"
+        }
+      ],
+      "stages": []
     }
   ],
   "initialized": true,
-  "last_run": "Tue, 22 Dec 2026 22:44:15 +0000",
+  "last_run": "Wed, 23 Dec 2026 02:57:29 +0000",
   "seen": [
     "03038cc5992eba28c0",
     "0a15cae305063cf406",
