@@ -2,111 +2,6 @@
   "events": [
     {
       "anchors": [
-        "always",
-        "argentina",
-        "life",
-        "lionel",
-        "miss",
-        "opens",
-        "retirement",
-        "something",
-        "without"
-      ],
-      "concepts": [],
-      "first_seen": "Mon, 21 Dec 2026 00:55:18 +0000",
-      "id": "db3ff3a5e18f73b023",
-      "person": "梅西",
-      "published": "Sun, 20 Dec 2026 23:19:58 +0000",
-      "reports": [
-        {
-          "key": "db3ff3a5e18f73b023",
-          "phase": "突发事件",
-          "published": "Sun, 20 Dec 2026 23:19:58 +0000",
-          "publisher": "worldsoccertalk.com",
-          "rumor": false,
-          "source": "World Soccer Talk",
-          "stage": "突发事件",
-          "trusted": false,
-          "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNS1pVeWo1a2JIcWNpMFluekF0UlAzSzZZZFRYRWFmMHk4aDdhdHBfRGUyZ2l1bEMyeE5DM2pETXdKQWpieXpQa04ydm5RYmJOVWVWdWpHbGJ3N3NkdFhSOHFoV2RKVU15M3dPOERETnJKVUktdEVUZEdjb2s5WFdTTUc0ZHU4TU5Qc1pGMElSSHVKS0VIX18yRDN6NXUzZHFNZ1lWTVEwcXNpV1JtN1cxSDE4alJ3dVd1V0R6d3RYRzRtd3dOdWMxaERzSW9OQdIB0gFBVV95cUxNUEhsVnFKQnhTMkpseXRYWG5IZUVnVFZWR3AyV1p5SlBmLXg0YXBRbU96dTdBUWhoeEVUMVJhMEYwRkVLcWlUYzA2LWJGT0dJY09Ec0lyclh3M0I5Q2RpVTNCRElWeU4yTXVrS3daQnNEdzVJSnpNeWFDdDF1b1QwZ1hpYXF3SmJLbVN1YmlETnVLSHRsRkE5ZlMyRDVrR0kwdDRScHJEcGhKMTBfRW55aEQtMTQyUmh3aXZ4ZFNQUnlEVE1LeUV0aDZlYks1STdBM0E?oc=5"
-        }
-      ],
-      "stages": []
-    },
-    {
-      "anchors": [
-        "anthropic",
-        "claude",
-        "github",
-        "mit",
-        "伟达",
-        "夜拉",
-        "头抵",
-        "屠榜",
-        "带头",
-        "抵制",
-        "拉黑",
-        "禁止",
-        "英伟",
-        "连夜",
-        "遭连"
-      ],
-      "concepts": [],
-      "first_seen": "Mon, 21 Dec 2026 00:55:18 +0000",
-      "id": "70df7962647ddbee7a",
-      "person": "马斯克",
-      "published": "Mon, 21 Dec 2026 00:00:00 +0000",
-      "reports": [
-        {
-          "key": "70df7962647ddbee7a",
-          "phase": "争议线索",
-          "published": "Mon, 21 Dec 2026 00:00:00 +0000",
-          "publisher": "finance.sina.cn",
-          "rumor": false,
-          "source": "新浪财经",
-          "stage": "争议线索",
-          "trusted": false,
-          "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQd1g1WWgxOTdERVFUQ1YyWU5kWWVUenlxeXZITTMzLTB4dHZOb3lIM2JzSDJ6b2hFeGo5bGNTWFA2UUJzY2lxMUczcXRDalNTaXF1bjFwZXV0WHNKaXZHSUNoelp2MVhxUWtFa1EzV1JiNmlTUEQ2NUlYMG5ZcUt0SDVKOTdiV2ppYjlJenNPX05FcmlPRmY3TzlB?oc=5"
-        }
-      ],
-      "stages": []
-    },
-    {
-      "anchors": [
-        "anthropic",
-        "bans",
-        "blacklisted",
-        "boycott",
-        "claude",
-        "dominates",
-        "github",
-        "lead",
-        "leaderboards",
-        "mit",
-        "nvidia",
-        "overnight"
-      ],
-      "concepts": [],
-      "first_seen": "Mon, 21 Dec 2026 00:55:18 +0000",
-      "id": "184c8a93cd00ef4c29",
-      "person": "马斯克",
-      "published": "Mon, 21 Dec 2026 00:33:13 +0000",
-      "reports": [
-        {
-          "key": "184c8a93cd00ef4c29",
-          "phase": "争议线索",
-          "published": "Mon, 21 Dec 2026 00:33:13 +0000",
-          "publisher": "eu.36kr.com",
-          "rumor": false,
-          "source": "36Kr",
-          "stage": "争议线索",
-          "trusted": false,
-          "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1WSEQ5bnVwa0RoT1RXd3hHOXdhZm4zYThOQnM3YldoTmFGa3Q3cEMwNUZJdFZsVzE0aDBxN0dVeWU1YWVpdmcxdTloM05lamhLVGVF?oc=5"
-        }
-      ],
-      "stages": []
-    },
-    {
-      "anchors": [
         "anthropic",
         "全球",
         "区反",
@@ -922,6 +817,28 @@
           "stage": "品牌解约",
           "trusted": false,
           "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFB2NllhcjYtdUFFNFVxZUs2em93c3dEWWlSR1hjMFFjMmg5UFo5dkkwSG1pYURpSWdTVTVfY1Yzd3RzVzlPVms5OHdnX1YxSVl6RnFHd1lZS0NXTWNGN1FHdktUNA?oc=5"
+        },
+        {
+          "key": "9e1c0d9626113a90c0",
+          "phase": "品牌解约",
+          "published": "Wed, 23 Dec 2026 23:10:34 +0000",
+          "publisher": "m.qie.tv",
+          "rumor": false,
+          "source": "企鹅体育",
+          "stage": "品牌解约",
+          "trusted": false,
+          "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE13Z2cwODVab3dibU9Xa1dGTXVaQ29RMVVrNUhMYUNoQ0JnZ296Q01TY1l6MFFwT0xuMUc0N09NbjBFRWRXR2FSY0t2QUxtNDBSU3NGdVRCSTduMzh5QjdhdA?oc=5"
+        },
+        {
+          "key": "22959a69aa7674adf9",
+          "phase": "品牌解约",
+          "published": "Thu, 24 Dec 2026 00:02:21 +0000",
+          "publisher": "m.sohu.com",
+          "rumor": false,
+          "source": "搜狐网",
+          "stage": "品牌解约",
+          "trusted": false,
+          "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQN01vTmljZ2VtQUlrVmxjWXowRHM1SlNzaC1uenpfZml6QzNaMWljWnVyczVYX2hBdUlIYXhwalFuRkh6MDViNnBWc0d1LThqQ0lPalpHa3RGb1BfZjJMVGo5ZzM5TmVpNVV6dFNDZ1JGQkh3Y2U5WHdPM0ZlZGZZMjZDdDVKYy13aTQ3aA?oc=5"
         }
       ],
       "stages": []
@@ -2149,10 +2066,53 @@
         }
       ],
       "stages": []
+    },
+    {
+      "anchors": [
+        "不可",
+        "么快",
+        "仍穿",
+        "到合",
+        "可能",
+        "合适",
+        "后仍",
+        "大不",
+        "快找",
+        "找到",
+        "新球",
+        "沃尔",
+        "球鞋",
+        "的新",
+        "约后",
+        "能这",
+        "脚大",
+        "解约",
+        "这么",
+        "适的"
+      ],
+      "concepts": [],
+      "first_seen": "Thu, 24 Dec 2026 02:00:28 +0000",
+      "id": "f50b296d5a68156d59",
+      "person": "杜兰特",
+      "published": "Thu, 24 Dec 2026 01:41:15 +0000",
+      "reports": [
+        {
+          "key": "f50b296d5a68156d59",
+          "phase": "品牌解约",
+          "published": "Thu, 24 Dec 2026 01:41:15 +0000",
+          "publisher": "sports.sina.cn",
+          "rumor": false,
+          "source": "Sina Sports",
+          "stage": "品牌解约",
+          "trusted": false,
+          "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxORXhqeWxDaWtSYzg2QnNXSEV0YXgxVm1ZbDVwVnpZV2YtRGlJMGpaX2FQMHBRWThYQUtQMktxeWVQbXYtQV9jN2lGY0lmOGF6Yk8zTVlVbkNqLWhVTHVLWXk0QXVncjB0VGo0QVRsZGxLYlh4dE94a0ZpaHpBR3ItZVVjRlc?oc=5"
+        }
+      ],
+      "stages": []
     }
   ],
   "initialized": true,
-  "last_run": "Wed, 23 Dec 2026 21:48:08 +0000",
+  "last_run": "Thu, 24 Dec 2026 02:00:28 +0000",
   "seen": [
     "03038cc5992eba28c0",
     "0a15cae305063cf406",
