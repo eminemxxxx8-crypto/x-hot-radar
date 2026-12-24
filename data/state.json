@@ -1128,6 +1128,17 @@
           "stage": "突发事件",
           "trusted": false,
           "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxNQVNEMmRkbXZzbFVHaUpRWEYxWjRKdDBZVUZyVlJwR25jZmV6MGdyV0NtUm5xdWxxRVJQUUJiYjNHWjI4eS1qWC1aUEhwdkd3MzFqdGduX3M3cDVNeHJRX1hURXNManFhSUJSUDZYWFV3VHJMYXhwLTZ4QmlkTElaWlotRmdDWVlPcVl4V0JvYnd6b21EVWhSTUFBbjl5OXlHZ2g4S2hBRjJsUXpvV1RMTlpKaXMyYk9jMjFsS1A1ekFRUkZYVG56UWluTWdTZzRJNGhQcVBHNklycFlDREIw0gHmAUFVX3lxTE56QmVEZE0wcWxKM19PZmU2ZFAzVkh0aDBRbnNpWU1nRTJCSjR2T2Zad25fVWdrdjJTY0RzVnZxMWc5YW9RZjR2SGFvUElUMV94dC0xd0laV05NMFEyNkEyVkhReHVTZTFXSFd5UEx1ZkhObElNc2ZRdHpkMEpnV1VOTzlGVUhkWERwMW9DdEd5YmY2Q05zZk1tSWEycDNEUXIwZDVkbUNic2M1RTBkVl9nV2lwb29tVnQ5Z0tCZjhLSGwtZU1USUhuQTZBWklVeXBrM2xSSHJzNXp4MHlBclAzWG1kZUZR?oc=5"
+        },
+        {
+          "key": "3dd7db11dbb73c0f1d",
+          "phase": "争议线索",
+          "published": "Thu, 24 Dec 2026 11:12:45 +0000",
+          "publisher": "basketballnews.com",
+          "rumor": false,
+          "source": "BasketballNews.com",
+          "stage": "争议线索",
+          "trusted": false,
+          "url": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxNb2xOVEhmWDhvQWtSTmZFQkRzYW9rMmh3OEpnWDQ4bUhCZ2YxdVdwci1uLU9ueHRZQ0YyTG51c2JMNXU4YWt6dVF1LUJrb0JTS1hxNFpzZFpBaW11YkNnQzVkcEJPQmJaMDgzMHlISjVQX2tBUEFsV1ExZTd3OUNVbUhzUWhZeFRKRjd5Z2ZocHhjVXhiaTdGSHhwT1Z3OE9vOERaSnY2dlpPbmZpSzFrcjNqNUNwdmdJbHZ3XzdiUXdxb3BsckdzaWFMeHd5ZE1GWjd6UzAwUmdSb2NzNWRBWlQxX0VDRjQ1d3l0LTNfTTlKTTBUeE1tMXFjTQ?oc=5"
         }
       ],
       "stages": []
@@ -2230,6 +2241,17 @@
           "stage": "争议线索",
           "trusted": false,
           "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPemRuaVpfME1teDZxZE1Fdjk5V3A4OFY2ZkVXeGlwLVc4Z3dySWhOb25PbDgtVGdNQWxCVXh0NFZSbUJNcGR4R2hGM21LZHotUk1NYkNKMHhmMDVKU1JBRFZ5YVNHODBfM0VYWWhXRzZxYmdRNEdvc1BialM4UG5mUzRB?oc=5"
+        },
+        {
+          "key": "59ae624e95c2c08932",
+          "phase": "争议线索",
+          "published": "Thu, 24 Dec 2026 10:20:00 +0000",
+          "publisher": "k.sina.com.cn",
+          "rumor": false,
+          "source": "新浪网",
+          "stage": "争议线索",
+          "trusted": false,
+          "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBsVnV3d3ZTdEVOVnh5UE5EYXhqcWgwTk9kQ1Vwa2ZDc0lYazBvQVVtS1FFTTdNdE94dWdmWjVVbmFLWVNieUNFUk04Y0kycHI5RzRKS1RvTDBTaklaQWRUZlRRa2FydDZQTEdlVFlSSWU?oc=5"
         }
       ],
       "stages": []
@@ -2476,10 +2498,75 @@
         }
       ],
       "stages": []
+    },
+    {
+      "anchors": [
+        "athlete",
+        "centered",
+        "ers",
+        "never",
+        "post",
+        "rockets",
+        "seen",
+        "self",
+        "social",
+        "steelers"
+      ],
+      "concepts": [
+        "social-post"
+      ],
+      "first_seen": "Thu, 24 Dec 2026 15:56:38 +0000",
+      "id": "bc1fc91be8867cb93a",
+      "person": "詹姆斯",
+      "published": "Thu, 24 Dec 2026 12:01:44 +0000",
+      "reports": [
+        {
+          "key": "bc1fc91be8867cb93a",
+          "phase": "争议线索",
+          "published": "Thu, 24 Dec 2026 12:01:44 +0000",
+          "publisher": "sports.yahoo.com",
+          "rumor": false,
+          "source": "Yahoo Sports",
+          "stage": "争议线索",
+          "trusted": false,
+          "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQMHhVa3EyUmR4TmllanFUVzdPLVdFTWpoWWdxMlFJSWYtSHpobVlibGh2SFJvRnNyZlM2Q1dJUW9nVWlKTURrSC1CUUYtWk5Yb0sxTHlRUlF4NnhDOU5FMVpLMmFxT1ZjY1FpajIwYlBtUDVFLXdzcW9SekRaSnBEbVVSLXpUT0NrS1E?oc=5"
+        }
+      ],
+      "stages": []
+    },
+    {
+      "anchors": [
+        "allegations",
+        "death",
+        "denial",
+        "employee",
+        "hour",
+        "spacex",
+        "workweeks"
+      ],
+      "concepts": [],
+      "first_seen": "Thu, 24 Dec 2026 15:56:38 +0000",
+      "id": "987e8a5ad3d4e22977",
+      "person": "马斯克",
+      "published": "Thu, 24 Dec 2026 12:21:50 +0000",
+      "reports": [
+        {
+          "key": "987e8a5ad3d4e22977",
+          "phase": "法律进展:起诉",
+          "published": "Thu, 24 Dec 2026 12:21:50 +0000",
+          "publisher": "benzinga.com",
+          "rumor": false,
+          "source": "Benzinga",
+          "stage": "法律进展",
+          "trusted": false,
+          "url": "https://news.google.com/rss/articles/CBMihwJBVV95cUxPeHVxQVFZWlJrakZnUnhONW5WUVZ4eUhHS2FFR2xObkFjeFZNRWtuOEpLV3pkTDNiYzJOSHpNQXhlZWNaRFpUX3E0bXZtOFJYT2FEZXBnU0lhXzF2OFQ4R0JGOFVmRUk5RlcxVlQzN3ZiVUZNakFLM1A3bTd1RGZOWUdGTm1MalRTRGtkUHB2eUhYV0VCb2xJX3h1TGtiZkhVMVAxQUp5c2gxV0dnOVZzZDhJWGJTRU5QcEJhR200MnRDX1ZpVEhaWklQODhJanRTMVhEMjMtb2xEWXV3NlRCRGJDcERNOWhvU1gwUFl0MThYUTFWcUNOQnhwQjNFak93dXplMXFEWQ?oc=5"
+        }
+      ],
+      "stages": []
     }
   ],
   "initialized": true,
-  "last_run": "Thu, 24 Dec 2026 08:41:54 +0000",
+  "last_run": "Thu, 24 Dec 2026 15:56:38 +0000",
   "seen": [
     "03038cc5992eba28c0",
     "0a15cae305063cf406",
