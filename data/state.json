@@ -2,323 +2,6 @@
   "events": [
     {
       "anchors": [
-        "admits",
-        "argentina",
-        "convinced",
-        "lionel",
-        "miss",
-        "national",
-        "remains",
-        "retirement",
-        "right",
-        "team",
-        "time"
-      ],
-      "concepts": [],
-      "first_seen": "Mon, 21 Dec 2026 16:24:17 +0000",
-      "id": "d807a07f8b6170c06c",
-      "person": "梅西",
-      "published": "Mon, 21 Dec 2026 07:00:04 +0000",
-      "reports": [
-        {
-          "key": "d807a07f8b6170c06c",
-          "phase": "突发事件",
-          "published": "Mon, 21 Dec 2026 07:00:04 +0000",
-          "publisher": "goal.com",
-          "rumor": false,
-          "source": "Goal.com",
-          "stage": "突发事件",
-          "trusted": false,
-          "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNVUF6SDFTdEgzRW84WkgzelJRZllUbHdEZnVmc2RaUWxPdjNRQzc1dEthbUpUd2ZxMVFzQkNKLWtZX3ZSRG05QzlabDExRWhkTHJsQjdVZXhDRzNZMDFiUlE1c2pnT2xIaUhTRk1FZWV5eWl2d1NNbWZ4MjlORm1ia3VlY3RDWHpldHRZc2t6QWZNZ2FFN2pybmxTV200N2JWTW1XR2lwbXpLYmx1b2RKWjhPYlRWMFZ1ektUNUZTcw?oc=5"
-        }
-      ],
-      "stages": []
-    },
-    {
-      "anchors": [
-        "anthropic",
-        "争议",
-        "伟达",
-        "力挺",
-        "发声",
-        "引争",
-        "拆桥",
-        "指过",
-        "河拆",
-        "研究",
-        "究引",
-        "英伟",
-        "被指",
-        "达发",
-        "过河",
-        "限制"
-      ],
-      "concepts": [],
-      "first_seen": "Mon, 21 Dec 2026 16:24:17 +0000",
-      "id": "3e831c02f599429bcc",
-      "person": "马斯克",
-      "published": "Mon, 21 Dec 2026 07:42:00 +0000",
-      "reports": [
-        {
-          "key": "3e831c02f599429bcc",
-          "phase": "争议线索",
-          "published": "Mon, 21 Dec 2026 07:42:00 +0000",
-          "publisher": "news.mydrivers.com",
-          "rumor": true,
-          "source": "驱动之家",
-          "stage": "争议线索",
-          "trusted": false,
-          "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1JenRuRnEzemYyZE5TeDVnV1VoakJXUmNIVVBFQkpveHBDSHR1dGgyM1V2MlJhY1AyYkhpU1hwTS1OSXZ4bUZVWkNEczZSMGJsVk5NaHdWcm0?oc=5"
-        }
-      ],
-      "stages": []
-    },
-    {
-      "anchors": [
-        "claims",
-        "dangers",
-        "engineer",
-        "fired",
-        "grok",
-        "team",
-        "warning",
-        "xai"
-      ],
-      "concepts": [],
-      "first_seen": "Mon, 21 Dec 2026 16:24:17 +0000",
-      "id": "5ad6bbae91bf05bd10",
-      "person": "马斯克",
-      "published": "Mon, 21 Dec 2026 09:06:03 +0000",
-      "reports": [
-        {
-          "key": "5ad6bbae91bf05bd10",
-          "phase": "突发事件",
-          "published": "Mon, 21 Dec 2026 09:06:03 +0000",
-          "publisher": "techtimes.co.uk",
-          "rumor": false,
-          "source": "www.techtimes.co.uk",
-          "stage": "突发事件",
-          "trusted": false,
-          "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQOUJxUDdRbWlxWHdOUElRbEtZQ1BkTHk5dDI0di1rakFNUXJEbW5jTUlxYWg4b2RudkNJS3FnWnBaZ25NRDBIMDhDZVBDc3hQU3hDc1psa0RMeHl1MERkN2ZCWkF3eUVMVUktRTlrTHRudDc5akdyXzZwbl9kdkVndEVJZFFBY0gxWG1nMVplaHQ?oc=5"
-        }
-      ],
-      "stages": []
-    },
-    {
-      "anchors": [
-        "being",
-        "clothes",
-        "drinking",
-        "feminism",
-        "justify",
-        "remarks",
-        "short",
-        "smoking",
-        "used",
-        "veteran",
-        "wearing"
-      ],
-      "concepts": [],
-      "first_seen": "Mon, 21 Dec 2026 16:24:17 +0000",
-      "id": "97d97676e8e22b7dd1",
-      "person": "Seema Pahwa",
-      "published": "Mon, 21 Dec 2026 09:30:00 +0000",
-      "reports": [
-        {
-          "key": "97d97676e8e22b7dd1",
-          "phase": "道歉回应",
-          "published": "Mon, 21 Dec 2026 09:30:00 +0000",
-          "publisher": "newsgram.com",
-          "rumor": false,
-          "source": "NewsGram",
-          "stage": "道歉回应",
-          "trusted": false,
-          "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPcnBnOEFqM0V4Rk55bGtfVEZQZGZZMmhQN2d2Z3lwRkFIVC02MzNxa2wtM3VId0l6MXB4a2NSS0gyaVJWUmZ5Z2NIdWwyN2JFY1hCOUdwck5CNEk3YmtqeUpZQ3lrTGNFYnZFaGhkTW95YXNIQ3pXaE5tWXo2RzhzR1diVFhfX3JXQXl1bmZrSdIBnAFBVV95cUxOZUMtd0VMZjdFV2lQWWN1bUNFTDNuT2VfRVM4LWVzV1QtX3BreW1ibU5CRWNrUXRhYmdaUG1jX0dRMVNoem8wbTFpdG9OVW5MdnNaRFZJa2FRYWZsQ251VG1DeXNLNDc5WFR6RG5SdFhVaWtWR1AyY0FoaGlDSTc3VHo1MUR1RGNYMHQ0QVZERWc5Y1FtQWpYekNwTEU?oc=5"
-        },
-        {
-          "key": "0fe5a5df819b662e33",
-          "phase": "道歉回应",
-          "published": "Tue, 22 Dec 2026 09:14:13 +0000",
-          "publisher": "menafn.com",
-          "rumor": false,
-          "source": "Mena FN",
-          "stage": "道歉回应",
-          "trusted": false,
-          "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQMjB4WkZiSi0ybElSMEt6S0FMUF9DVDVCang2TDQyNG1XYjYteml1NV83b2tTQV9mbVBaSW9rbDBfZ1FKVGlyZ1Q2S2JlUFlWSTlYbEJ1Z29LUVlndElZVF80bXNFSDJJOTFETXZUTlBJR1BwZHhrcGt6bFFPWjVnQWJEWGVXSjFlM21BV25uMzdXSkRleEhCd0dKc3IzeHpNdTBEdFdsWGZrZw?oc=5"
-        }
-      ],
-      "stages": []
-    },
-    {
-      "anchors": [
-        "们适",
-        "去向",
-        "可能",
-        "后去",
-        "国生",
-        "在美",
-        "子们",
-        "孩子",
-        "应得",
-        "役后",
-        "很好",
-        "得很",
-        "生活",
-        "留在",
-        "美国",
-        "能留",
-        "谈退",
-        "退役",
-        "适应"
-      ],
-      "concepts": [],
-      "first_seen": "Mon, 21 Dec 2026 16:24:17 +0000",
-      "id": "c4ade8f2d96d79293b",
-      "person": "梅西",
-      "published": "Mon, 21 Dec 2026 11:50:48 +0000",
-      "reports": [
-        {
-          "key": "c4ade8f2d96d79293b",
-          "phase": "突发事件",
-          "published": "Mon, 21 Dec 2026 11:50:48 +0000",
-          "publisher": "m.qie.tv",
-          "rumor": false,
-          "source": "企鹅体育",
-          "stage": "突发事件",
-          "trusted": false,
-          "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1zR3VIZFB2RHNYajRJRk5waWtVMXpzeHc0U3JOYURiT2h4SmkwNElsNmstTDBqUWcyalZLZ2lValF1UXJJOFYzbjN4RFRJN3dsa2sxa3NfMnd3cnU1RlZnYQ?oc=5"
-        }
-      ],
-      "stages": []
-    },
-    {
-      "anchors": [
-        "come",
-        "football",
-        "game",
-        "legends",
-        "retirement",
-        "spotlight",
-        "steals",
-        "tevez",
-        "together"
-      ],
-      "concepts": [],
-      "first_seen": "Mon, 21 Dec 2026 16:24:17 +0000",
-      "id": "15d0968b13fd2a38ba",
-      "person": "梅西",
-      "published": "Mon, 21 Dec 2026 12:01:00 +0000",
-      "reports": [
-        {
-          "key": "15d0968b13fd2a38ba",
-          "phase": "突发事件",
-          "published": "Mon, 21 Dec 2026 12:01:00 +0000",
-          "publisher": "footballtransfers.com",
-          "rumor": false,
-          "source": "www.footballtransfers.com",
-          "stage": "突发事件",
-          "trusted": false,
-          "url": "https://news.google.com/rss/articles/CBMihwJBVV95cUxOb2t2MmptcHdvUVFPeFh0T3NjTjIyRjE5ZEtCZUNhX1dxMEYyT0hXdGZEVURCZkVYdWsyX3pSdWl6TWs0RVJTVDZXazNDV1pOWlVNb09CR3dGdjlGUHFuZ21nMVBNYk1vNFNzaTlwbDVCdm9MRHJMeS1zN1R0dnh1elhtRE9CYlktNkpiVlVySGk3WUp5SG16RDRRZDZLbHI2LVhDMzZCcS1HRHdyYlB0UDFORlNoNGpRNmxVSzNSdmxUdWU1T3d3TnY2T0VpQmxhZzBCRE1EajhWMC1hZVF6X3VSaEV2cE5iOEJUR2o3MUNJWHdTaFQwTG85cWRJSEpfaXJwODBmSQ?oc=5"
-        }
-      ],
-      "stages": []
-    },
-    {
-      "anchors": [
-        "china",
-        "company",
-        "cooperation",
-        "management"
-      ],
-      "concepts": [],
-      "first_seen": "Mon, 21 Dec 2026 16:24:17 +0000",
-      "id": "c85e28c2017f495821",
-      "person": "Vinh Tu Sam",
-      "published": "Mon, 21 Dec 2026 13:39:20 +0000",
-      "reports": [
-        {
-          "key": "c85e28c2017f495821",
-          "phase": "法律进展:被捕",
-          "published": "Mon, 21 Dec 2026 13:39:20 +0000",
-          "publisher": "news.laodong.vn",
-          "rumor": false,
-          "source": "Laodong.vn",
-          "stage": "法律进展",
-          "trusted": false,
-          "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxONVpQN1dROW5vQXNmSjc1UDQyYmtLOTVaLVhtNXhSYnhSdE9na1NzYklUdEhrTEY3cDNGUmszMWU5Z0RFVGFNYjF3YWtETWhOM3pxTGNjNUdWcU5rN1JFaTFsd0dBMFZBdEROUDl4bFVpNlNGMVY2X3RPWUFLOTl3VmEtTmVKVHhZX1FFcmRFSExJVVlGQkJrdHJaLW43T09UUTk1YkxGTzhSY1BxLTEyckFvUGF3cDJVSjBEb0pNNHZOSlBUeUE?oc=5"
-        }
-      ],
-      "stages": []
-    },
-    {
-      "anchors": [
-        "carlos",
-        "chat",
-        "chose",
-        "hint",
-        "life",
-        "lionel",
-        "locker",
-        "major",
-        "miami",
-        "post",
-        "retirement",
-        "reveals",
-        "room",
-        "tevez"
-      ],
-      "concepts": [],
-      "first_seen": "Mon, 21 Dec 2026 16:24:17 +0000",
-      "id": "0db8c79e1b568cea8b",
-      "person": "梅西",
-      "published": "Mon, 21 Dec 2026 15:01:59 +0000",
-      "reports": [
-        {
-          "key": "0db8c79e1b568cea8b",
-          "phase": "突发事件",
-          "published": "Mon, 21 Dec 2026 15:01:59 +0000",
-          "publisher": "goal.com",
-          "rumor": false,
-          "source": "Goal.com",
-          "stage": "突发事件",
-          "trusted": false,
-          "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOMzB5M2wwa1dRTGZlOWVlQUU5UWpZV0d0Z3pDVW5VRjZWQVhoMk91SGJuVjRJeWJjTVdtY1hHT0VJMmV0czNOYUYxTjZxMG5LdHVRLXV6b0NEQ2djZzMwQ0s1RFZlNEhHMFBXVlpHOTl0RWdwdGd3bEVSVDlOaHBLSGdQbEpubUh1Rmh6eDkxX0JKb1VHSFpvM25ob01jS2xIeDdpU2NwTC1qN3ZndFBYRQ?oc=5"
-        }
-      ],
-      "stages": []
-    },
-    {
-      "anchors": [
-        "award",
-        "birthday",
-        "fan",
-        "follow",
-        "nomination",
-        "pregnancy",
-        "rumors"
-      ],
-      "concepts": [],
-      "first_seen": "Mon, 21 Dec 2026 16:24:17 +0000",
-      "id": "5d8e8b4b194208ddf5",
-      "person": "泰勒斯威夫特",
-      "published": "Mon, 21 Dec 2026 15:14:35 +0000",
-      "reports": [
-        {
-          "key": "5d8e8b4b194208ddf5",
-          "phase": "争议线索",
-          "published": "Mon, 21 Dec 2026 15:14:35 +0000",
-          "publisher": "ibtimes.com.au",
-          "rumor": false,
-          "source": "International Business Times Australia",
-          "stage": "争议线索",
-          "trusted": false,
-          "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOYkRwZ1g5c2tUS2JZbVdERklvbzRRYVpqYm1YbGtqNmotVFpQQWpCQmZFUm1ONWd2bTVYbnY5Q3RnVFpZYmVxaFhOM2l1R1k5NjBIYkhEU2Jjbmtxc0RIcktSYmw5RmkybXc3RmNNUkg2UUpGQkFBNWV0eE51WEJUZDI1aDF1UEx0NmptZUdrNFRfWDlCNXRNS29ZOA?oc=5"
-        }
-      ],
-      "stages": []
-    },
-    {
-      "anchors": [
         "gave",
         "mls",
         "quality",
@@ -1139,6 +822,17 @@
           "stage": "争议线索",
           "trusted": false,
           "url": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxNb2xOVEhmWDhvQWtSTmZFQkRzYW9rMmh3OEpnWDQ4bUhCZ2YxdVdwci1uLU9ueHRZQ0YyTG51c2JMNXU4YWt6dVF1LUJrb0JTS1hxNFpzZFpBaW11YkNnQzVkcEJPQmJaMDgzMHlISjVQX2tBUEFsV1ExZTd3OUNVbUhzUWhZeFRKRjd5Z2ZocHhjVXhiaTdGSHhwT1Z3OE9vOERaSnY2dlpPbmZpSzFrcjNqNUNwdmdJbHZ3XzdiUXdxb3BsckdzaWFMeHd5ZE1GWjd6UzAwUmdSb2NzNWRBWlQxX0VDRjQ1d3l0LTNfTTlKTTBUeE1tMXFjTQ?oc=5"
+        },
+        {
+          "key": "4fe8d03d27a1615c5b",
+          "phase": "突发事件",
+          "published": "Thu, 24 Dec 2026 17:03:59 +0000",
+          "publisher": "si.com",
+          "rumor": false,
+          "source": "Sports Illustrated",
+          "stage": "突发事件",
+          "trusted": false,
+          "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPUC1WS3dnUzNsU0d5bFJpVldWM01nNVhCeXN6N1NyRzFKcnk3b2RWdHVsN2JwbEgwcjhvRF91XzRrdGlibzJpZFhwRjEzQUNhWE1wRXhNT1VfdEZBeUEtakZHOFA5OEZlaWNaR1pubUJTQUF0MFpjRHI5TTJIcE5ndUl5TXM4NHpBTFMyZkVqNFIzTkFBNlJOc2htSVoxRUpwQWZB?oc=5"
         }
       ],
       "stages": []
@@ -2563,10 +2257,75 @@
         }
       ],
       "stages": []
+    },
+    {
+      "anchors": [
+        "ahli",
+        "cele",
+        "cup",
+        "final",
+        "honor",
+        "ivan",
+        "striker",
+        "super",
+        "toney"
+      ],
+      "concepts": [],
+      "first_seen": "Thu, 24 Dec 2026 21:01:36 +0000",
+      "id": "dcfd1d02612939f6a1",
+      "person": "C罗",
+      "published": "Thu, 24 Dec 2026 17:19:14 +0000",
+      "reports": [
+        {
+          "key": "dcfd1d02612939f6a1",
+          "phase": "公开回应",
+          "published": "Thu, 24 Dec 2026 17:19:14 +0000",
+          "publisher": "worldsoccertalk.com",
+          "rumor": false,
+          "source": "World Soccer Talk",
+          "stage": "公开回应",
+          "trusted": false,
+          "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQZDRTbncxb0RaS1lCS2lrX0hDTXNjSnFicWZ0cXBOZGhybzZXcUR0WHRERTdfX3MtZWVwM2xPWkRydk5vVjFUUXIxNThYclU0RVgxQUJKTjJUdHBIU29QY2Rtejl5XzFvVm5TUGFja0JmNm9udE1HeGxHQTh2LTczZlhVb1EzZ2VZcW9feGl5TTltVlVkS0dtMENlTDU0dG80Q3FvbHpLcDZ0ZkhISEY0cVY0OHpvV0dvYlN3VzRfbDZwUjJMYnNUdW5vT0U0YjZ3R2xpODlYTHN5ZmNYQ3fSAeIBQVVfeXFMTlplWmR0Y0VLUnhSVXhKT1BjRXRUWlk4bFExZFdjcU9RSTlvTjF5aDd0Ym9PXzVRZk43TXU2eU1QdzFtUUJuTkRlNDIycV9BaTI0eGJpZGZQTEE0dDJjdnJvdDlBeXVlZ2NGaXFvM1I1VXMzNWstcFpwV25SUWNjUnUwbUdGX0ExTElTV1FzWmRWekxabGxoRGtEWWdVNXozeDRHS3VFLXNGVmo3bC1xNkZpWjk1c3hQSkNsX21TQXI4T3hYVDM1aFN3TG1iT3lvWlBWN1QyRWhKS21ZRXNxY0dKZw?oc=5"
+        }
+      ],
+      "stages": []
+    },
+    {
+      "anchors": [
+        "career",
+        "coach",
+        "international",
+        "left",
+        "lionel",
+        "mes",
+        "names",
+        "portugal",
+        "retirement",
+        "stain"
+      ],
+      "concepts": [],
+      "first_seen": "Thu, 24 Dec 2026 21:01:36 +0000",
+      "id": "fe08a5c3cc647e9940",
+      "person": "C罗",
+      "published": "Thu, 24 Dec 2026 18:17:22 +0000",
+      "reports": [
+        {
+          "key": "fe08a5c3cc647e9940",
+          "phase": "突发事件",
+          "published": "Thu, 24 Dec 2026 18:17:22 +0000",
+          "publisher": "worldsoccertalk.com",
+          "rumor": false,
+          "source": "World Soccer Talk",
+          "stage": "突发事件",
+          "trusted": false,
+          "url": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxPTUxldlROX0ZlX2tHcml0MTg2SjJpUU40V2FoYWxGQVJaUFFnY3FMMkxnV1pFOFFhbkNvUFdtZlBCd29JV2RxVTluTGFqRFVmTnBMOUtSeVBMdVZzc1BtMzJTVHk2YWlDNml4S0tGY2N5cFRJVE5rdVhONm9IZHRnOEdqVGJ1UjVxZE1uV05za3pWM1Y2Sjl6eDFfM2NNRVNSVlpHbFJnb2IzRXRYbk1JNUZTSzBHekYyUkw3UklfYm4wUzJRdjdsek1lM1FLY2prNWpyRHdzajFNaUFKX1Y5Wjg2NXFNRmpWbkp5TWU4Ukg5UzlwNTFYWDNqNNIB_wFBVV95cUxPZjZJdHdUc2tVcy1wT3RldFJLS2RxRGcwLXJMYVV0b0kwb3J5M2Z0NElDMkxGWFAtNlVhSWVLMHdLR3NIZTVYLWROUzYxeUlWdmRaWHRONkpuSGNXS1NwMGFxeUQzTU4xVXl4QVluRDY3UzJaWGFRNFBrcVNubzNKYnd0OGN0d3ZtaS1NNFhjVmMzMUpqOENXS0x6RWJud281UTVyRVF5S1E2V1FiNGxKNkE3OHRERkxEbUVlWTA1ZGc1S2pEXzNEUXpkMThQSDVCbWFkQTVibXdUV25EeTJIb2YzOTRDbG8yVmxVblZJZl92a1o0dWYxSUg2VjhhVEk?oc=5"
+        }
+      ],
+      "stages": []
     }
   ],
   "initialized": true,
-  "last_run": "Thu, 24 Dec 2026 15:56:38 +0000",
+  "last_run": "Thu, 24 Dec 2026 21:01:36 +0000",
   "seen": [
     "03038cc5992eba28c0",
     "0a15cae305063cf406",
