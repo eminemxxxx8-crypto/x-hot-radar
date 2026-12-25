@@ -2,449 +2,6 @@
   "events": [
     {
       "anchors": [
-        "fbl",
-        "shams",
-        "与耐",
-        "了竞",
-        "争条",
-        "克解",
-        "兰特",
-        "凯罗",
-        "发了",
-        "投资",
-        "新浪",
-        "新闻",
-        "杜兰",
-        "条款",
-        "浪新",
-        "特与",
-        "班凯",
-        "竞争",
-        "约背",
-        "罗斯",
-        "耐克",
-        "联赛",
-        "背后",
-        "解约",
-        "触发",
-        "赛触"
-      ],
-      "concepts": [
-        "nike"
-      ],
-      "first_seen": "Tue, 22 Dec 2026 03:56:39 +0000",
-      "id": "66702f5887fff2e039",
-      "person": "詹姆斯",
-      "published": "Mon, 21 Dec 2026 23:19:00 +0000",
-      "reports": [
-        {
-          "key": "66702f5887fff2e039",
-          "phase": "品牌解约",
-          "published": "Mon, 21 Dec 2026 23:19:00 +0000",
-          "publisher": "sina.cn",
-          "rumor": false,
-          "source": "手机新浪网",
-          "stage": "品牌解约",
-          "trusted": false,
-          "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE56QmFlTlAyVFBGeWRwOHlPcFotT3A4WTNMc3IwT0RpTkJlanduR1QzMk9tdFgzN09ILXJPbHpxYWNNS3VqaWR5UjFhLVJhaEJXYXE3b3VEd0RHdUxwaXhGcnJhZw?oc=5"
-        },
-        {
-          "key": "f2a968fb1e35f9ee64",
-          "phase": "品牌解约",
-          "published": "Tue, 22 Dec 2026 01:00:30 +0000",
-          "publisher": "sneakernews.com",
-          "rumor": false,
-          "source": "Sneaker News",
-          "stage": "品牌解约",
-          "trusted": false,
-          "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNdlFPc2g5a0ZMZGNNazg1cmV5WTd2SDBqaGN1TG9ERVoweHFIZHZjWDdqeUFER0Y1WGFRbXJqZWtwTUV5SE9qdDJPOFhJQ2ZaYnl6NlQwVUF3SGNfRUhhSS1jbWo5M0VOT1dXVHFMczFGQ1hUcWkxT25yWk5oT1hpRTlrN04ycnBibE1Z0gGLAUFVX3lxTE12UU9zaDlrRkxkY01rODVyZXlZN3ZIMGpoY3VMb0RFWjB4cUhkdmNYN2p5QURHRjVYYVFtcmpla3BNRXlIT2p0Mk84WElDZlpieXo2VDBVQXdIY19FSGFJLWNtajkzRU5PV1dUcUxzMUZDWFRxaTFPbnJaTmhPWGlFOWs3TjJycGJsTVk?oc=5"
-        },
-        {
-          "key": "18310b9f495b535904",
-          "phase": "品牌解约",
-          "published": "Tue, 22 Dec 2026 01:33:00 +0000",
-          "publisher": "sina.cn",
-          "rumor": false,
-          "source": "手机新浪网",
-          "stage": "品牌解约",
-          "trusted": false,
-          "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE56bmNBeU9ya21JY3J3SnFuUy1zcllnVmtZMko5alhQN0Q5VEIybWFnWGM3RnV6TDVTQkRlMjdPcW1yblhpeTJaamVhZ3dqYXBmX3BUd3RpbDNHTjA1QUQyeEtpUQ?oc=5"
-        },
-        {
-          "key": "dd96e7260ad1c81fd2",
-          "phase": "品牌解约",
-          "published": "Tue, 22 Dec 2026 01:57:00 +0000",
-          "publisher": "sports.yahoo.com",
-          "rumor": false,
-          "source": "Yahoo Sports",
-          "stage": "品牌解约",
-          "trusted": false,
-          "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQaU5MblZCT2hYNExKN0swY3Jjc3Q2Sk03T1dDZUhTOUtJVHFCa2NlV1AyeWF0VW02QmlDbk5hNXNadW83TTBwcE5HOExxQUc0dlNNTFN4SzFRR2lkUTFlRnBvWmlwYmxDSV9TTEVWNjRCbzByMzVDUGQxZmNoeTVjeGE2a01lalBUUWZqQ3JR?oc=5"
-        },
-        {
-          "key": "b8ea17be9d87800f19",
-          "phase": "品牌解约",
-          "published": "Tue, 22 Dec 2026 02:18:00 +0000",
-          "publisher": "sports.yahoo.com",
-          "rumor": false,
-          "source": "Yahoo Sports",
-          "stage": "品牌解约",
-          "trusted": false,
-          "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNdFY2cWJtdTFTQ0dkU1F6LVVvQUNSU2M2bjNFTUd1YVBGLXNaRkxxS2dlQjh0VTNaOTJmdjJ6aHJ4M1lqZkt1UTF0Qldad19yRlRHaEFLbkNLSVdGNzNKamE1aDA4Q3Z0eEpZTEc4ODh4UHcyQnZZaXFodjRhZVNESEYwcmhlYk40MGFrMFZ6OA?oc=5"
-        },
-        {
-          "key": "42f4db8d3249c35d42",
-          "phase": "品牌解约",
-          "published": "Tue, 22 Dec 2026 03:55:15 +0000",
-          "publisher": "sports.ndtv.com",
-          "rumor": false,
-          "source": "NDTV Sports",
-          "stage": "品牌解约",
-          "trusted": false,
-          "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxPci12VUNoUGZmLVdqZG5qdndsanJyOEZ4TlVDLTQ4RllqUXFvUkFIRzNFTm85MThhay1wdDZiVDl2WmZzNEhpUkNNajhsa19BV3ItVERuZE0yM3BOd19maHZEQ0paaEQydHN0LXF6c2lIY2Z1RlM1MzgxdGZkTHFOUnBqaUVVeDZXQnpOTkphSlFGb1pHWHpEYzRwTTFXbHpONEFYemFPbjFodVloaW1pazZfUHExNFFoOW1aandwczN0cldqRXNTWnNCY1ZxTnBOdlh4SmxRN3NLdGowSXc5bW1tRDl1SzFvekJQdDVhaw?oc=5"
-        },
-        {
-          "key": "2fafdccb00c41b9fde",
-          "phase": "品牌解约",
-          "published": "Tue, 22 Dec 2026 06:46:47 +0000",
-          "publisher": "basketballnews.com",
-          "rumor": false,
-          "source": "BasketballNews.com",
-          "stage": "品牌解约",
-          "trusted": false,
-          "url": "https://news.google.com/rss/articles/CBMiqgJBVV95cUxOOUF4RUtOTkZaQlVndVoySm9IUjFEY0NnNUF6YW5JMHV3c3ZmVUo4WV9BRDJ5RHZCbk4xSkdNM19LVjExaW5TSF9lSm4tcWxnbE9OVEkwQ1ZSR1gzQ0diWTNDdllXNnAzSWs4RlU4a2pyWnF1Zk8xcGlMaGZPVUhvUnZsQWsyb3VMeUlVVVZSempsdFRtS0twUnJjdzVKR0ctd0cwcFd2RFhGeVdCN0h0NnQzaEFsVm5ZaFBDQUw2aGtpZlhhUHlMYW9UUUVxUkRDQjF2b1pJSTd3M1gweWd1dkdWazVTdzlSbHU0Ung1UGtGbDc4LUdSZm55andnOVkxaWN4aXV5TXk5Z0k5WDNxa0xhOV9NX0lxd3dKUFkwOFdrZmpCOGZaTnhn?oc=5"
-        },
-        {
-          "key": "f548c0153e1431cd09",
-          "phase": "突发事件",
-          "published": "Tue, 22 Dec 2026 07:42:06 +0000",
-          "publisher": "hoopswire.com",
-          "rumor": true,
-          "source": "Hoops Wire",
-          "stage": "突发事件",
-          "trusted": false,
-          "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQeDRBaTNtNU9Md196eTRvU21BR2pPT0w4ZVNVTDFMTkdWT19teXFyd1IxWmFPZXFPaG9DQXJuZlZrRnRHX3ZKZlB4Qkk0ZEx3R3NjSFlIcGZwN1dmNnFBaFA2UjF0eHJTRnJhYWwzSU5SZFhuVFZrY3M4MjEwcG1oVHF6Z3ZXODdBWlVBSlFyNTBlOU9LMG83cVEwSzZXRkt2TW5veTQ1dUFxenJmX2c?oc=5"
-        },
-        {
-          "key": "7f18e553b5ed5b416f",
-          "phase": "品牌解约",
-          "published": "Tue, 22 Dec 2026 09:09:19 +0000",
-          "publisher": "givemesport.com",
-          "rumor": false,
-          "source": "GiveMeSport",
-          "stage": "品牌解约",
-          "trusted": false,
-          "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNUXdYOUkxY3RMaXVSbHlvTGduNU1QRW5pSEtrWUtfNGNwXzlwS2E3VjlBSGg2QjROVUVzNm9hV1VRZ0FSYjZHSUl6eGxOX1FQSVpBYmpBeXllRFNjQ1VPSTBYOVNHb2NxYmZ0Z0ZYM2hnLTFTOXcxaU9BbklfZl9tMWdxRUdIU3Fkc2pQdEZjQmlvQ0ZidnFHNHI3VQ?oc=5"
-        },
-        {
-          "key": "4a4a58cd9bd9e2ff8c",
-          "phase": "品牌解约",
-          "published": "Tue, 22 Dec 2026 12:51:34 +0000",
-          "publisher": "sports.yahoo.com",
-          "rumor": true,
-          "source": "Yahoo Sports",
-          "stage": "品牌解约",
-          "trusted": false,
-          "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOR19LOWFtSkxFUno0ajgzVHdmQk1GZlhLamtGc09jbHhlRjdGbWg5TS00RmpORlhQeW8zOWpMdXUwOXczSWNRc2otTDRPbEJPVUNjZjdhaDlqNGw2UFdpOWF0NDU4ajYwSk0yRDdPWktOWXZrLW9oamhLLVZCbzhBNkFlZ3FFR3cxOEk2WUEwRnBrcTREZWNIY3g1UzI?oc=5"
-        },
-        {
-          "key": "099789291ec1a8768f",
-          "phase": "品牌解约",
-          "published": "Tue, 22 Dec 2026 16:00:47 +0000",
-          "publisher": "heavy.com",
-          "rumor": false,
-          "source": "Heavy.com",
-          "stage": "品牌解约",
-          "trusted": false,
-          "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQbV9jOENLN3FHLTJKV2JtY1FUU1pMMHp5X2FWQTd3TS1IV3RyajBDYks5TnBWa2FydGpvSlZpRGQ0MzZMbkhHN3FjZXlaeFZjYzc1TTlLa1NyNXRBM3ktWkM5SzZMQ0F5STZZeWxaQ0pvcmxEbTJTdkJ1SkhUZ2QybzMzR0NjaGZaWE1XQkFMa3lKT0xIS2RFN3lPc3k2SHBuM2VldUx3?oc=5"
-        },
-        {
-          "key": "2b53c8725fb13579aa",
-          "phase": "品牌解约",
-          "published": "Tue, 22 Dec 2026 16:34:16 +0000",
-          "publisher": "dallassportsjournal.com",
-          "rumor": true,
-          "source": "Dallas Hoops Journal",
-          "stage": "品牌解约",
-          "trusted": false,
-          "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPcUduVzZsc2ZRRG5QZXNabGZsUGpUNWpMOTBOdXRDUGp4LU9zczF1NlNvRm5BVVhxeWdEY2JjRGFLbXVmVHBRNWZjZjE4LXNtdlFKWUNxOUtHaW5iUXp4NnNTdkhINjhQVmRmblBPOFg1dVVaNEdMZTVMemdPOHJZcGhQMmFRTFFuNzJRWHczRlQyNTFKN1E?oc=5"
-        },
-        {
-          "key": "8b85f6ff98bf1be2f4",
-          "phase": "品牌解约",
-          "published": "Tue, 22 Dec 2026 19:07:16 +0000",
-          "publisher": "basketballnews.com",
-          "rumor": false,
-          "source": "BasketballNews.com",
-          "stage": "品牌解约",
-          "trusted": false,
-          "url": "https://news.google.com/rss/articles/CBMiggJBVV95cUxPWFR5aVVRM3NfNmEtcnBKQ1ZRdlJCbnZoekZCV3E2UjZpNWR5OXRIUlJxdGFSVnhRemtZSUJOazZ6Rm5rUTl4MFhKcjdLMHVOVF9fUUVlTEt5TWp4UzJ2QnJ6UWM2Zko0a1ltdUlka2diYVZGejFrU2pqTEthVGcwZlM4elROVTJrRVFQYlVMQUNBUFA5NEhqcDJHQjZTajlIMDVmUjdKd0kzWEY5M0pSNF90Y1JkUDR1b1VQZjYxRDh0QlY4VnRxOUwtUHBqNzZSd29kbjhONkJqQWRab25yeEF1dENZRDZnQm5PZFZGbmNzbFFyajBFZWUxc1E2OXhyNnc?oc=5"
-        },
-        {
-          "key": "b7e33ef87e1884ebde",
-          "phase": "品牌解约",
-          "published": "Tue, 22 Dec 2026 19:33:31 +0000",
-          "publisher": "thegrio.com",
-          "rumor": true,
-          "source": "TheGrio",
-          "stage": "品牌解约",
-          "trusted": false,
-          "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOVy1sNlcweld1djFtOVpjVHg5SVlzU19SR2dKMnlKSURPUTJNRldBWHhEVXJxMzAxVXd1VjE4eXNGVDhsNGJ6ZmtrUC1lcDVfcml5cFgxMjJUWEprcmFSUGdIamNIMUVJQWswNWtrLWhGWGdjeEQ5SzltVmM2azVjbQ?oc=5"
-        },
-        {
-          "key": "83483d858f2d4cddd3",
-          "phase": "突发事件",
-          "published": "Tue, 22 Dec 2026 20:30:00 +0000",
-          "publisher": "dailysabah.com",
-          "rumor": false,
-          "source": "Daily Sabah",
-          "stage": "突发事件",
-          "trusted": false,
-          "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPUUkzdzVINFlYSE5nbHpLUlJVTTFiZ0hja2g3aXlXZDU4Vk9valF3Y1RSanR3VkJwajVLcFlCVVNJZ0o3dnlLLTlJQURCTWtkREQ0a2FuTEVac21TZTVmZHMwc3hmSlpUdWNKeUVDbDZiT0doRXgzUFg0aHFSbDdVRVRlS1ptVFlhekZoZFpFNTlZaDhjdEg2WV9vVEs5TVNFa00yMkp5ONIBrAFBVV95cUxPUXo5UmlFdXhQZ0lORThHWGZIdHpLWW9hLUUtc1NaM3Z6R0NRX045TnZCaEg0Y1JPelNTSDlOZ213UzRxcWxBZW5rQUdrMWRxNGJmdVcwckl0YV9xWWlFS2tYcjBlRkd6V0hid0hoLW5kMEs4aWZNazNoeXVOU0I1ZVFFelVaV1JaZE9IaGRpNUZVaXIwd2JkbzZDT0V5dmUweE85Z1NSNndKNzg3?oc=5"
-        },
-        {
-          "key": "737872f9e09b3ead21",
-          "phase": "突发事件",
-          "published": "Tue, 22 Dec 2026 20:57:45 +0000",
-          "publisher": "marca.com",
-          "rumor": false,
-          "source": "MARCA",
-          "stage": "突发事件",
-          "trusted": false,
-          "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxNUkdXT2ZSWmlCMHJUOWJwYXpnbk1mM0hrRjB3bDVGbS1wX1lPWjlxaFFVcmkyUE55eWJpeko2UWNoY2JLTy1mZi1BN2FSeHUtUW54dzZXakdkNXZ5VWxCZkpKclMtZm1vcXpBeUl2bC1NWHRNTExXSEhHLWdGUlF2LUNiQS04dGlCbE1HaTZMZmhmbFVJU01IOWQ1U0FuS3YxQXNqYjdGNjNHODdWZEdjMllnVXZlNlAzT0ZUT0ZsN01KUWJFa2JGcXppSUpZUzdyb0llNmkzZDFoMnVIVkZid1Awc9IB4wFBVV95cUxQV1VZNWFZQlFQQUxIMDVlY2hOcDFlZDh1ZFR3Zm9RLU9RUjE4M016dUtHSDNBTURTZHBIU25UUF9ER0I0OTMtNC0tWHBJUXNfcGFremxxazFUNlBkOUlPN3R3T2pRcUdydFlsZDhTd0Z3MWlmaG13MEk0czFBbTM4Qk9tbkFueldhUHpYR29ldTJsV2p5aGJIUVJyR2ZWNHJ1X1FPRVFNbk1PS0l6UjlwNlBvNTM2N0ZFeHdWUnc5YU5RV2RnVWlXT3ZLWV9pamZXWTdXM0hEQmJ6Zi1WVkFaUmpxaw?oc=5"
-        },
-        {
-          "key": "85dfeff8b1df53c1bf",
-          "phase": "突发事件",
-          "published": "Wed, 23 Dec 2026 00:43:59 +0000",
-          "publisher": "basketnews.com",
-          "rumor": false,
-          "source": "BasketNews.com",
-          "stage": "突发事件",
-          "trusted": false,
-          "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPdnlTTVVfQ2x6bVpWeTg5a0l1bEN0Yk5HYWh1ZWJ3QUNHS0ZzbFJUWDNaam1LQ01SR0FfRFY4TW1FX0xhQjEzb193NUtLXzVpTE03c2ROU0Z4NVdIdlFxQjk2Q3VLZzg1NlZfcGNRbWFoNmt2T19LeWVVV20zRVBFLU5FSTYzQnZ3RU91SEw1Q3dIcmdxU29tNE5kOGtuZ0YtR3duOU93?oc=5"
-        },
-        {
-          "key": "1085eaaa96369af8a0",
-          "phase": "品牌解约",
-          "published": "Wed, 23 Dec 2026 16:55:00 +0000",
-          "publisher": "real923la.iheart.com",
-          "rumor": false,
-          "source": "REAL 92.3",
-          "stage": "品牌解约",
-          "trusted": false,
-          "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPMnhGZE0taDBucTNVdi1ibFRpSGRub0RRallqVGkyeGdoLXA3T1hQSDZmSDVsaEJLQlYyc0lqYV9feENKVV9oOHNnb2lJMlJLNktRNnp6YnUwQzl5MUtrYmFkSDN0eFpiZlQxaGI5OXJfXzRDeExMNXhoOXZkQktWOFBLMzlYaVczLUFaODhuU3UtVkNLTk54bm9BWWpNcjhWenBUWnU4dVZXWENiQUJvYm9STHNISmdh?oc=5"
-        },
-        {
-          "key": "e8a5f4f5a0c38d82cc",
-          "phase": "品牌解约",
-          "published": "Thu, 24 Dec 2026 02:15:00 +0000",
-          "publisher": "basketnews.com",
-          "rumor": false,
-          "source": "BasketNews.com",
-          "stage": "品牌解约",
-          "trusted": false,
-          "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQSWU5UXMtN0VsSXZWWlk4MWJHa3hQMHNFOGVpUmJqcUlzaTV6b0Nnd3hxMG9ZeU0yXzQxeWtEVDRDMG90d0ZtbG54OFVmcUhkMWxYUUZEZVo2UVVZalJ1TUdHVkJVZ2RTUlpDN0F5c3JoZ21XeENfSmZpUjJDcWxFemhaUUJDTmRoUzFaQ3F6WFFuSEFFZTNWWnZhemJackRZSkJmRA?oc=5"
-        },
-        {
-          "key": "c3256d593f09731595",
-          "phase": "争议线索",
-          "published": "Thu, 24 Dec 2026 02:23:00 +0000",
-          "publisher": "heavy.com",
-          "rumor": false,
-          "source": "Heavy.com",
-          "stage": "争议线索",
-          "trusted": false,
-          "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQbmJ4STBsUmY4WWtWUU82TzVDVFh6LV9hcm0xZlJqQ2NPNlpudjJNUUFWWlAtMko4NVVXc1lJRkd4NjlCeXJubV92LTlwRU5IR2gzeUljMTZzYV9LV1ZoV2hSZFZVa2x0R3A1YWlfc29sRDd4VGNyRHlkV2F6WExYUmtXN3BwTDZMOHluZHlka2tmMEJk?oc=5"
-        },
-        {
-          "key": "0a45bf193833b79a09",
-          "phase": "突发事件",
-          "published": "Thu, 24 Dec 2026 02:48:00 +0000",
-          "publisher": "sports.yahoo.com",
-          "rumor": false,
-          "source": "Yahoo Sports",
-          "stage": "突发事件",
-          "trusted": false,
-          "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOWGc2bkJ3R2NrZDhEN3FkY2dNUFBEVzIwaGhEZGxyRENPTnBTOXNqVXhmc29aWGExb1hsT1lZS0Z1VFM0T2NWeDZGR0FSZFc2SnM2MDNkb3JERHZHRC1zQkpTeldOcnd2aXU4S2VXUzRiS1JtdXdrSG82MGJlb0ptWjRubjVFRWFDRzk2Q01JNTduQktu?oc=5"
-        },
-        {
-          "key": "7e6c0e0244517da87a",
-          "phase": "品牌解约",
-          "published": "Thu, 24 Dec 2026 03:15:00 +0000",
-          "publisher": "sports.yahoo.com",
-          "rumor": false,
-          "source": "Yahoo Sports",
-          "stage": "品牌解约",
-          "trusted": false,
-          "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQcTBmV0JBNTE4MUxqd2NrOEZmT3ZPWExsX09KaDZaQTAxa25MV2YxVmZJWVR2T0loT0c2YlczSE1abUZNWGwzcWF6Qk16QlZTR0FnUlpNTF9MUXFidEFlb2drS1pQTDFTRVVicWFwUTY4M1ZPNG5PUVVHa096NnA5V3FaTEd4cWU2YUw3WDNB?oc=5"
-        },
-        {
-          "key": "4836b117019524785d",
-          "phase": "品牌解约",
-          "published": "Thu, 24 Dec 2026 03:29:02 +0000",
-          "publisher": "newsbreak.com",
-          "rumor": false,
-          "source": "NewsBreak: Local News & Alerts",
-          "stage": "品牌解约",
-          "trusted": false,
-          "url": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxOeFdrVGljanRWaUtzMnpRZG4yU2lteHJERDVFdWkwMnpQVTZGQnlmV0x4SXlzb29zZTJpRjFpem5WNjloRmF1aXlXRmxKWTRzS1JlOHF3enNyZmItbVk2ZXZ2Zk5SZm5oZzd3QUpJUlFJYkV0N1laTnpkNEhRUFZSM3NuNXY2UjZ5a2pyQnhyYnROYlM2emM1d1V1UHY0dC1NVTZHbEh6OXBLTzZyVTlfNjY1S0gzVktkazcyb3d5MG85S2ZtY0xnNHp2NzNHbmlId1lOUkJBZ3hlVGprSzJWX2N0aU1fNGJBaWpuVnlKYVhhY0FvWjg4VlBrcnc0Zw?oc=5"
-        },
-        {
-          "key": "611c52f38c29060f50",
-          "phase": "公开回应",
-          "published": "Thu, 24 Dec 2026 03:36:37 +0000",
-          "publisher": "houseofheat.co",
-          "rumor": false,
-          "source": "House of Heat°",
-          "stage": "公开回应",
-          "trusted": false,
-          "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPa2EzZG9fMVRNV2JwVjl4dnNkQWJKS19sd1VyQ0dpWENWTmVIbjgyaE05OFJ3VkotdGZRb1pCMHhfbWo2ZDR0b3ZvVWNRUEpweFplSHZoZ0FyQ25LLXJHeWJoSThVc1FzdG5vM3BmbDVOeG9mckJFNks2aHFNdHZxcw?oc=5"
-        },
-        {
-          "key": "3a6e41fbbd6ce04ca3",
-          "phase": "突发事件",
-          "published": "Thu, 24 Dec 2026 03:44:00 +0000",
-          "publisher": "sports.yahoo.com",
-          "rumor": false,
-          "source": "Yahoo Sports",
-          "stage": "突发事件",
-          "trusted": false,
-          "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNYmo4RDRXQWEzMDJyRDVCb3RlU05aRDQtTy1lUHJiOUwzejZKQkwzQ1h5V1dFVGtiVEU3cHVnRkdtNFBSRDNEeE80QUtocXl4WlJLeUJDNlFxcmp2VmpscXdveENSV0IycUlic1pvaEpMdWhqQTVSX0IwaXlaWU42cDY3eWhJTmlsWTc5RGRkOHU?oc=5"
-        },
-        {
-          "key": "049a7b7d845b754b1b",
-          "phase": "品牌解约",
-          "published": "Thu, 24 Dec 2026 04:48:00 +0000",
-          "publisher": "m.dongqiudi.com",
-          "rumor": false,
-          "source": "懂球帝",
-          "stage": "品牌解约",
-          "trusted": false,
-          "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE9KZ09nejROWnV5bWstdWZ4Z2hMcXRUR0U2SVFzUzQxOU85ZUlDLXlUX2RiVlZvUWx2T3ZrRGhYRUl3YlZOZEdLRlVTNXlaUQ?oc=5"
-        },
-        {
-          "key": "de6f1409e140f75c87",
-          "phase": "公开回应",
-          "published": "Thu, 24 Dec 2026 04:49:59 +0000",
-          "publisher": "dallassportsjournal.com",
-          "rumor": false,
-          "source": "Dallas Hoops Journal",
-          "stage": "公开回应",
-          "trusted": false,
-          "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQbFNLb1YtVlBBSGtWNlFRc3R1WXcxZjZQZ0QyNl9udFN2MFV4U096Wm41TzdhN2M0amx5el9RamJnR3k0NUxrYXpmNHMtMFNaZlNybjFEWG91aXRvZEpVMFd6cUtSb2k3dXpWbGNmdUE1QWtiZ3lFM0hidTNTWlBNQWdkYXkybjY3SWsxZk9XUnRZSTIx?oc=5"
-        },
-        {
-          "key": "2617aa992cc54fbab1",
-          "phase": "突发事件",
-          "published": "Thu, 24 Dec 2026 05:41:40 +0000",
-          "publisher": "newsbreak.com",
-          "rumor": false,
-          "source": "NewsBreak: Local News & Alerts",
-          "stage": "突发事件",
-          "trusted": false,
-          "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxOTFFrOGFJTWdSV0VBU3ZlRUlKN0ZKWnBHQW1EYnI4YkR2VWxzVTJqV1JiNHE2d2ZRYVIwVmh4Z3ZmMkhGLUl1UFBEa3VzcnA4c0xMczlRRHNsVzNkSDhDLWFGZkt3MzZBRm4xQ0RaMGNGZE53elBnb1NmUTcxcHFMM0RHVmlob0ZmX3Rnb0NXWm1DSFFBZDYyYVhraG5vWElYVXhxZ0xXRm02eDRmX0thQmNEcjlRNk8tWW1JTkp1OV91ZzdyNURla2ZEMW9VbVRtVWxwM29rV0VOd1FiclhSbUFncUdyMF81aFA3STdPUjQ?oc=5"
-        },
-        {
-          "key": "99b0beb4b8860edb8f",
-          "phase": "品牌解约",
-          "published": "Thu, 24 Dec 2026 05:46:27 +0000",
-          "publisher": "m.sohu.com",
-          "rumor": false,
-          "source": "搜狐网",
-          "stage": "品牌解约",
-          "trusted": false,
-          "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNejFRdkNsOVZpYk9OQWtrZGxCYkVhVnVlT1ZCR1NpVXU1XzB3YW1VNERlbmhIQjYtNl9HRmpVOUZDdWFHQVQ1WFVFM1JHVzJlZlFQNHM1dnpVRHJZZVFBblZxRTN4SGYzSXVpMXpORjBmdlp1d1NOZGpJbmJEZ21KdEt0TzBWT29yVFRhSw?oc=5"
-        },
-        {
-          "key": "e88f6c9f0c3278559a",
-          "phase": "品牌解约",
-          "published": "Thu, 24 Dec 2026 06:03:08 +0000",
-          "publisher": "forbes.com",
-          "rumor": false,
-          "source": "Forbes",
-          "stage": "品牌解约",
-          "trusted": false,
-          "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOVGVHMjNzeTQ3a25XT2JyR0FyNVpOVWpPSENnS2NIcXFsNE1JMHpQTDZLTDNxampSVEFNX0lsTzdiaTBMdWxhSzZPclBXTENvQjdsSkV1M3I1ejh3RHpNVmUtSXNGZ0xkWEFRTjBHUFNnd1o3TXJGTWJfZ0FIc0RLbEhUY1Z1eVQ1S20zWTZMSjBBdXRBTV9PcVByM2UyWm42c2xZQ00xOURSRVNFaE5tRHR5bzU2MUFIMlZDMzRnNVQ3RGVzYVAxUEZhTmMwN0c2?oc=5"
-        },
-        {
-          "key": "929caaf33d9a6a59f3",
-          "phase": "争议线索",
-          "published": "Thu, 24 Dec 2026 06:34:24 +0000",
-          "publisher": "brobible.com",
-          "rumor": false,
-          "source": "BroBible",
-          "stage": "争议线索",
-          "trusted": false,
-          "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxOaE80Y1JQR1ZET0lCMEc0dHJEcWNZQjJqTUt5STlPb1E0eEliZjJpRklDcWcyMFZCa1pCUVI1bkZpUC10ZWpvWV9mRTdObnlBd3Q1c1JodVcyUWVsQXNqMVJ1RjVBQ1Flemw3UjVZdWo4VTB3ZEFROGFLR0dSaVFSdHdyTWQ0T0xMX3BENE5fWUtnejhaV1NSY245dFhjUmlkQU1GelVENkd1NlJBRnh1VHFZM2IzUXpnZjhXMnBxdkNzckRXbjZCZi0tRTFicVd6NnRlRHdfTEZJQ2s?oc=5"
-        },
-        {
-          "key": "436119a3029b44d1cb",
-          "phase": "突发事件",
-          "published": "Thu, 24 Dec 2026 06:42:22 +0000",
-          "publisher": "sportstar.thehindu.com",
-          "rumor": false,
-          "source": "Sportstar",
-          "stage": "突发事件",
-          "trusted": false,
-          "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxNQVNEMmRkbXZzbFVHaUpRWEYxWjRKdDBZVUZyVlJwR25jZmV6MGdyV0NtUm5xdWxxRVJQUUJiYjNHWjI4eS1qWC1aUEhwdkd3MzFqdGduX3M3cDVNeHJRX1hURXNManFhSUJSUDZYWFV3VHJMYXhwLTZ4QmlkTElaWlotRmdDWVlPcVl4V0JvYnd6b21EVWhSTUFBbjl5OXlHZ2g4S2hBRjJsUXpvV1RMTlpKaXMyYk9jMjFsS1A1ekFRUkZYVG56UWluTWdTZzRJNGhQcVBHNklycFlDREIw0gHmAUFVX3lxTE56QmVEZE0wcWxKM19PZmU2ZFAzVkh0aDBRbnNpWU1nRTJCSjR2T2Zad25fVWdrdjJTY0RzVnZxMWc5YW9RZjR2SGFvUElUMV94dC0xd0laV05NMFEyNkEyVkhReHVTZTFXSFd5UEx1ZkhObElNc2ZRdHpkMEpnV1VOTzlGVUhkWERwMW9DdEd5YmY2Q05zZk1tSWEycDNEUXIwZDVkbUNic2M1RTBkVl9nV2lwb29tVnQ5Z0tCZjhLSGwtZU1USUhuQTZBWklVeXBrM2xSSHJzNXp4MHlBclAzWG1kZUZR?oc=5"
-        },
-        {
-          "key": "3dd7db11dbb73c0f1d",
-          "phase": "争议线索",
-          "published": "Thu, 24 Dec 2026 11:12:45 +0000",
-          "publisher": "basketballnews.com",
-          "rumor": false,
-          "source": "BasketballNews.com",
-          "stage": "争议线索",
-          "trusted": false,
-          "url": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxNb2xOVEhmWDhvQWtSTmZFQkRzYW9rMmh3OEpnWDQ4bUhCZ2YxdVdwci1uLU9ueHRZQ0YyTG51c2JMNXU4YWt6dVF1LUJrb0JTS1hxNFpzZFpBaW11YkNnQzVkcEJPQmJaMDgzMHlISjVQX2tBUEFsV1ExZTd3OUNVbUhzUWhZeFRKRjd5Z2ZocHhjVXhiaTdGSHhwT1Z3OE9vOERaSnY2dlpPbmZpSzFrcjNqNUNwdmdJbHZ3XzdiUXdxb3BsckdzaWFMeHd5ZE1GWjd6UzAwUmdSb2NzNWRBWlQxX0VDRjQ1d3l0LTNfTTlKTTBUeE1tMXFjTQ?oc=5"
-        },
-        {
-          "key": "4fe8d03d27a1615c5b",
-          "phase": "突发事件",
-          "published": "Thu, 24 Dec 2026 17:03:59 +0000",
-          "publisher": "si.com",
-          "rumor": false,
-          "source": "Sports Illustrated",
-          "stage": "突发事件",
-          "trusted": false,
-          "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPUC1WS3dnUzNsU0d5bFJpVldWM01nNVhCeXN6N1NyRzFKcnk3b2RWdHVsN2JwbEgwcjhvRF91XzRrdGlibzJpZFhwRjEzQUNhWE1wRXhNT1VfdEZBeUEtakZHOFA5OEZlaWNaR1pubUJTQUF0MFpjRHI5TTJIcE5ndUl5TXM4NHpBTFMyZkVqNFIzTkFBNlJOc2htSVoxRUpwQWZB?oc=5"
-        }
-      ],
-      "stages": []
-    },
-    {
-      "anchors": [
-        "assist",
-        "chip",
-        "giggs",
-        "mockery",
-        "ryan",
-        "shot"
-      ],
-      "concepts": [],
-      "first_seen": "Tue, 22 Dec 2026 03:56:39 +0000",
-      "id": "93263332c046f36660",
-      "person": "梅西",
-      "published": "Tue, 22 Dec 2026 03:16:42 +0000",
-      "reports": [
-        {
-          "key": "93263332c046f36660",
-          "phase": "公开回应",
-          "published": "Tue, 22 Dec 2026 03:16:42 +0000",
-          "publisher": "chosun.com",
-          "rumor": false,
-          "source": "조선일보",
-          "stage": "公开回应",
-          "trusted": false,
-          "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNaWpZUW1zeFpHZGtadE9udnNBR2JQSkdXTTFKb3V2TUdRbjU0dmtCT196bDlKNGZwRnR0bmlHY3BvdFA4Z0E0YktUdUg2TWxWSnJWNkJBa05KWm55NjVGT0JyOUVBejhmTXE2dzMtM1IxM2xTSlBaQkpPYzZoMDl0ZTR4ZlJ5UQ?oc=5"
-        }
-      ],
-      "stages": []
-    },
-    {
-      "anchors": [
         "nba",
         "nike",
         "与其",
@@ -1766,6 +1323,17 @@
           "stage": "道歉回应",
           "trusted": false,
           "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxObElkTDBDbGwxTzRGTFZwYWh1QzhzZ3JLMFk0UnFfQ2tJaXBvRlRrOVd0Q2llcDllVWRkYUROdmFWak91SzlrZHQ4cXFCYU45VWQ3NUUyVnViSVpOSVM5SmhkRmZLRWVZMl9kTzdFeUF3clNNejc3QXhQZnpJT19uWVdJNTE3V1lr?oc=5"
+        },
+        {
+          "key": "08ac1834312f16bc7f",
+          "phase": "道歉回应",
+          "published": "Fri, 25 Dec 2026 05:27:05 +0000",
+          "publisher": "ent.china.com",
+          "rumor": false,
+          "source": "中华网娱乐",
+          "stage": "道歉回应",
+          "trusted": false,
+          "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5rbEt5dFZLd1ZHZ3VBckhUdkU2cjVlVXVpQUNHamZVQm5wUHB1b2xRQXNkYmt1a18tcUxTRXN5R0N6Zk4wVE4xRGh2VVNIZjlJN09XSlE4Qk9ueEJBQTBfNkkwV085RndpLXlNdmx3?oc=5"
         }
       ],
       "stages": []
@@ -1899,10 +1467,48 @@
         }
       ],
       "stages": []
+    },
+    {
+      "anchors": [
+        "anupam",
+        "bjp",
+        "congress",
+        "dalal",
+        "four",
+        "gaddar",
+        "gandhi",
+        "kher",
+        "office",
+        "outside",
+        "rahul",
+        "video",
+        "watch",
+        "written",
+        "youth"
+      ],
+      "concepts": [],
+      "first_seen": "Fri, 25 Dec 2026 07:41:46 +0000",
+      "id": "95b067f5bdc8db7337",
+      "person": "Hits Back",
+      "published": "Fri, 25 Dec 2026 06:21:30 +0000",
+      "reports": [
+        {
+          "key": "95b067f5bdc8db7337",
+          "phase": "法律进展:被捕",
+          "published": "Fri, 25 Dec 2026 06:21:30 +0000",
+          "publisher": "newsx.com",
+          "rumor": false,
+          "source": "NewsX",
+          "stage": "法律进展",
+          "trusted": false,
+          "url": "https://news.google.com/rss/articles/CBMiigJBVV95cUxOOEJLaWZ3aVFJNVl3OTlndENRTXRiQldvTE1OanVBaEtjNjljemdZLW9GZ1Mzc0NVRzFmVVB3VEgtczBUdmFYRU9KcDdOOTVnTFNtOWphZ0tvcDBCVG03OVdJb1ZERng2V1U2T1Yzb2l0RTVhVnZTNEZsOUVSeDlhaWhReS00Y2tjWTJVMG1nd1FXaU9HeDRaR2h2LWxzV3dxUzhPQS1OaDVFck54X1FSNjctcjhmalRYOUFjaGpWUnFhcmswX2p3VkJyZDJhQnc2UDhyQTVjSy1RcWV5T3RrajBLOVFiRzN6dUpjUHJkRC1BbDZKYmtMUjVGbkxlRlJBSDVUS3dBSWJmd9IBjwJBVV95cUxQS3dmWW1maFQxM2xDZWdWQ014eURTSXVnbnVCU2FPYmY3Q3pjTGZCUFRZaktfNU92d2I2d3Nxd1hpanpxT3RZUVktVXctZjZYb1lSaTM1TEtoMG82UmxFdDBlTnd2NjRkRmhLMlNuak51Wk1qSHEyRmo3NnR4cHYyV2VCaC1PTlVza0ZhaTluMlRub1VTTVlOczU4eGpTQXBtTE1zZ2t1NmlzZ2tNMlFhNUpKdnFuQzVJLWw3VkprMFhOMkxuTEtBVWZMZ1VMZGVmZm1yY1RidTRnSUJZYnBveE5TTmJOOUdCeV8yRk5LWFNUTTBpVlZlZnRLQk1ueGN2OUlkWTZsRzZYSEpiOTZ3?oc=5"
+        }
+      ],
+      "stages": []
     }
   ],
   "initialized": true,
-  "last_run": "Fri, 25 Dec 2026 01:13:43 +0000",
+  "last_run": "Fri, 25 Dec 2026 07:41:46 +0000",
   "seen": [
     "03038cc5992eba28c0",
     "0a15cae305063cf406",
