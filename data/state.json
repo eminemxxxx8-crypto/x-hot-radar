@@ -1,155 +1,6 @@
 {
   "events": [
     {
-      "anchors": [],
-      "concepts": [],
-      "first_seen": "Tue, 22 Dec 2026 17:56:14 +0000",
-      "id": "17b54375b40d1da720",
-      "person": "Momtaz Begum",
-      "published": "Tue, 22 Dec 2026 14:21:59 +0000",
-      "reports": [
-        {
-          "key": "17b54375b40d1da720",
-          "phase": "法律进展:被捕",
-          "published": "Tue, 22 Dec 2026 14:21:59 +0000",
-          "publisher": "newagebd.net",
-          "rumor": false,
-          "source": "New Age BD",
-          "stage": "法律进展",
-          "trusted": false,
-          "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQVzhJb21jQ2l1U0I2RWlRVm1QaTVidWxkR3Z4RzdjYk5iLUw1OTBzQ1RrTm9kWENZbUV4TDJpZlVRdHRWYVVxRmhSSGRQaGdrUHI2LUk2Vy00U3IxUm5XQzhKeDNnWGtjYWVYcmRtYm5PYllXcWdyQ3pHSHBTSjh0NWN1di16ZHhJTGlUX0EwYWJhRjg?oc=5"
-        }
-      ],
-      "stages": []
-    },
-    {
-      "anchors": [
-        "aide",
-        "case",
-        "stays"
-      ],
-      "concepts": [],
-      "first_seen": "Tue, 22 Dec 2026 17:56:14 +0000",
-      "id": "109e7fb32b56961d1b",
-      "person": "梅西",
-      "published": "Tue, 22 Dec 2026 15:44:00 +0000",
-      "reports": [
-        {
-          "key": "109e7fb32b56961d1b",
-          "phase": "法律进展:被捕",
-          "published": "Tue, 22 Dec 2026 15:44:00 +0000",
-          "publisher": "timesofindia.indiatimes.com",
-          "rumor": false,
-          "source": "The Times of India",
-          "stage": "法律进展",
-          "trusted": false,
-          "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQOFhkVVgzYW1Qc2ktcUt2VGRXUk1kWEdhYkwtRXZNTXhPZmtTa2ZvZ3VaeUo4Q0xMMlFpYXZ2V2FlUzVBV1pkZEdoSkFvc0JZR0pzMFBVUW5ESWs0THlkTXJxZDFoTklNSW02Y2d6dmQzNEYyQlRDTnZianhJVVd1T3FkWl91UUtRZE5YTUtSWkVsS1FkOFpWZDM4dkRXdHRkcWdySng2d2jSAa4BQVVfeXFMT1M3THNDbTlGbFJUTzVSRWJjU0FSc2FHMVFHQ3ZJTER5cU90NFQzSEJuSGwtWHRHdG5KeUkxZFZhY3Itd2Fuc0NEcnU4a0ZxZXpmN1pGbjZ3Smp6ZmZhOFc4SXo5ZUFXeHplbjdydm5VNzQ5MW5GeXc1Slk2OUFnQTQwdnF3dkF3Q3BmZXY1dVRrNHVyQlBSRU84emJWenFxeFlzclhzUXlIU2lEZmVB?oc=5"
-        }
-      ],
-      "stages": []
-    },
-    {
-      "anchors": [
-        "admission",
-        "doncic",
-        "favorite",
-        "lakers",
-        "luka",
-        "makes",
-        "split"
-      ],
-      "concepts": [],
-      "first_seen": "Tue, 22 Dec 2026 17:56:14 +0000",
-      "id": "708a4301f85a9c7147",
-      "person": "詹姆斯",
-      "published": "Tue, 22 Dec 2026 16:47:58 +0000",
-      "reports": [
-        {
-          "key": "708a4301f85a9c7147",
-          "phase": "突发事件",
-          "published": "Tue, 22 Dec 2026 16:47:58 +0000",
-          "publisher": "sports.yahoo.com",
-          "rumor": false,
-          "source": "Yahoo Sports",
-          "stage": "突发事件",
-          "trusted": false,
-          "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQYnAwdkR4aGtSTmQ0Nk5pQ0FhemlQZ0ZVQldCcjZVdm5tNktCMndOVXB1LUYxWDJSbXBpOGRPZnRJc3A5cjVRZE1hZllkN2FYT0lhbG9EdFdEZVNvbDNDN0ZyekhQYmxOblM5Ymc5QmNncEtXRlVmZ2tkTjhjRy1vaGRuSlJvUnBrT2R3?oc=5"
-        },
-        {
-          "key": "71c4d0f13738989f17",
-          "phase": "品牌解约",
-          "published": "Wed, 23 Dec 2026 21:01:12 +0000",
-          "publisher": "clutchpoints.com",
-          "rumor": false,
-          "source": "ClutchPoints",
-          "stage": "品牌解约",
-          "trusted": false,
-          "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNLTZPbzViOHJ6Q3FxR3BIeHM2bGloRG5kTnJoNGRYbXRBX3VCZFNEc2hsNWVDTXh1eTFSa0puYmpoZWozUWhNTUJKY0dudEhwUlNMSmRFazU2NlI4d1RwaU1JN2t1Yl9qSTljdFJHVmM0MHFvNGt4S1RCWmxoTmY4M3dQTFJ5WVhtNlBRaWZWZFRlVW01UVpYVTRlRjdqMnozdzJ6b2xIWHdMV3NNejFIYTBhUU1lN2twS0g1dE9B?oc=5"
-        }
-      ],
-      "stages": []
-    },
-    {
-      "anchors": [
-        "appearance",
-        "championship",
-        "cover",
-        "knicks",
-        "makes"
-      ],
-      "concepts": [],
-      "first_seen": "Tue, 22 Dec 2026 17:56:14 +0000",
-      "id": "a743fdf65073a0e156",
-      "person": "泰勒斯威夫特",
-      "published": "Tue, 22 Dec 2026 17:22:00 +0000",
-      "reports": [
-        {
-          "key": "a743fdf65073a0e156",
-          "phase": "争议线索",
-          "published": "Tue, 22 Dec 2026 17:22:00 +0000",
-          "publisher": "nypost.com",
-          "rumor": false,
-          "source": "New York Post",
-          "stage": "争议线索",
-          "trusted": false,
-          "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPekZXZ1g2THN3SHdVVmItTHBLWk9EZUtIZmI3U2s0YUFLQ3VnamJLZkVuajlGRFc5Y0xBOWdBa2Fnc1VRZ2lYTkZsTm5jdzh5OVVFaFR0SnBKS3BTb0M0TTA5MjYzRU5EUXEyUGZkQkxsMHRJd0dfcnp5Q1ppZV9zWm5UVXdlbUhfdkdsWmlOODdDZ0JCeUVzMDh3U3VpNjh3QW9XcmJvLU1QM2ppYlQ5ekxlVQ?oc=5"
-        }
-      ],
-      "stages": []
-    },
-    {
-      "anchors": [
-        "brat",
-        "california",
-        "claiming",
-        "did",
-        "fewer",
-        "mom",
-        "rights",
-        "spoiled",
-        "than"
-      ],
-      "concepts": [],
-      "first_seen": "Tue, 22 Dec 2026 17:56:14 +0000",
-      "id": "79fe748d1bbc2f7803",
-      "person": "Olivia Rodrigo",
-      "published": "Tue, 22 Dec 2026 17:45:00 +0000",
-      "reports": [
-        {
-          "key": "79fe748d1bbc2f7803",
-          "phase": "争议线索",
-          "published": "Tue, 22 Dec 2026 17:45:00 +0000",
-          "publisher": "thenerdstash.com",
-          "rumor": false,
-          "source": "The Nerd Stash",
-          "stage": "争议线索",
-          "trusted": false,
-          "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxQM2RDSHFZNGZQbEQwZ3hKT1g5cXdWVVExcHhTOU1hYnZLRTRRSnpvZlVFckEtUHRpOUpHODlpUFZXN28zWGNVRU1XWmh6Q3dsY0RBSFBMNGVkWkZUTHZldnB2eEdUdHdsdmhwamNoSUFpV3VDRlNvaTh2LVdkbjZRbm9Ic3BSMks4RUFEUXoxc2dLcFNmVWM3RjViUlM2eTZPR0t3ZUpWQnhNd2FKOUlHZ2E0UFRURGItRWxtdmU5RTF6VU5KLUl3dk1IN3BsSlF6OXZpZmdTS3Q0b28tUWxJeDdFNTBuaEltOTgzRWdMYw?oc=5"
-        }
-      ],
-      "stages": []
-    },
-    {
       "anchors": [
         "nike",
         "变废",
@@ -1470,10 +1321,166 @@
         }
       ],
       "stages": []
+    },
+    {
+      "anchors": [
+        "克或",
+        "利益",
+        "博弈",
+        "品牌",
+        "弈待",
+        "待算",
+        "或与",
+        "星品",
+        "牌利",
+        "球星",
+        "益博",
+        "算账",
+        "耐克",
+        "解约"
+      ],
+      "concepts": [
+        "nike"
+      ],
+      "first_seen": "Fri, 25 Dec 2026 20:35:12 +0000",
+      "id": "80fb9abfdb723a17f7",
+      "person": "詹姆斯",
+      "published": "Fri, 25 Dec 2026 15:18:13 +0000",
+      "reports": [
+        {
+          "key": "80fb9abfdb723a17f7",
+          "phase": "品牌解约",
+          "published": "Fri, 25 Dec 2026 15:18:13 +0000",
+          "publisher": "k.sina.com.cn",
+          "rumor": false,
+          "source": "新浪网",
+          "stage": "品牌解约",
+          "trusted": false,
+          "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE1nRFFnWEpzSGo4aFBQQkphbk1NQlVvR3JHVXp5QW5FZ0E0Y0pKbHVGZ0p4LUJodEw3Q2thQWNJNWVTY2hCLXVXYi1jbnY1VWJSUTZVMVdLS3huY1ZIR1ZSdElaV19aSjZWYlJna0JMVHRsUQ?oc=5"
+        },
+        {
+          "key": "c6f677554eebf306eb",
+          "phase": "争议线索",
+          "published": "Fri, 25 Dec 2026 19:27:58 +0000",
+          "publisher": "sports.yahoo.com",
+          "rumor": false,
+          "source": "Yahoo Sports",
+          "stage": "争议线索",
+          "trusted": false,
+          "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPM2ZvbksyNFFYQUZZM253LTJOc0tOOE9ZRWpSenQ4MGxHNmJ2eTdOVGl3aEh6eXdncjhUYzZGY1ZKX0tPSDliaWcwcGdVcWlmZjNfQmZBN0cwQ0IxTEQtUkwxRUd4NkdKYkljdDZSX0pPOFBLNE9PVHF6N3BsY3RLalRkcHIyWG0yUDVrMQ?oc=5"
+        }
+      ],
+      "stages": []
+    },
+    {
+      "anchors": [
+        "african",
+        "athlete",
+        "dies",
+        "south"
+      ],
+      "concepts": [],
+      "first_seen": "Fri, 25 Dec 2026 20:35:12 +0000",
+      "id": "c9ef5e0c10cd6c7aaa",
+      "person": "Clarence Munyai",
+      "published": "Fri, 25 Dec 2026 15:19:00 +0000",
+      "reports": [
+        {
+          "key": "c9ef5e0c10cd6c7aaa",
+          "phase": "突发事件",
+          "published": "Fri, 25 Dec 2026 15:19:00 +0000",
+          "publisher": "nessma.tv",
+          "rumor": false,
+          "source": "Nessma TV",
+          "stage": "突发事件",
+          "trusted": false,
+          "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQbG1CYm5xejg0WVYyTmtMVXMwZzFGekpuUlBGUFhVVGh4ZVRteUdySjB2Vy1IZUg4TDNkRXpTSE5KRW14b1Yza3pmeXNHTldacHJwWDBQZTRUcmR5X0dOOXdDRmlrMzY2M2RZVjFSczhaMmJxZnFwWmNIbmVaVThzMVlqdDJOU25LSFpROXdBUTJSQjVoblHSAZsBQVVfeXFMUFFvWV9SVmRuRnJuX2R4a3Z6Yi1qR1NKV09oZGFpbnNvSWlwZmhadF9mS09tdW9nVzM4SEZlc0s5aDZQSVFMa3ZRQzBfeEQzTk52QXUyQTFWV1RZZUJjX01pYWwySnBjbVQ0VVJ6YWludWpsQ3BLZmhWYWwyT0xxMVNJX3FndjNNRUJ2Q1pXNlBWUG43c25hcWNPeHM?oc=5"
+        }
+      ],
+      "stages": []
+    },
+    {
+      "anchors": [
+        "中国",
+        "人民",
+        "公开",
+        "历史",
+        "史怀",
+        "国人",
+        "妥并",
+        "对中",
+        "并非",
+        "开道",
+        "怀有",
+        "敬意",
+        "有敬",
+        "本意",
+        "欠妥",
+        "言辞",
+        "辞欠",
+        "道歉",
+        "非本"
+      ],
+      "concepts": [],
+      "first_seen": "Fri, 25 Dec 2026 20:35:12 +0000",
+      "id": "bb5047a088bd71840d",
+      "person": "姆巴佩",
+      "published": "Fri, 25 Dec 2026 16:00:15 +0000",
+      "reports": [
+        {
+          "key": "bb5047a088bd71840d",
+          "phase": "道歉回应",
+          "published": "Fri, 25 Dec 2026 16:00:15 +0000",
+          "publisher": "m.qie.tv",
+          "rumor": false,
+          "source": "企鹅体育",
+          "stage": "道歉回应",
+          "trusted": false,
+          "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBXVzRNNDlRRDBJNWpGeldaakdKLTRoUm0ydlA3YXlxOE9GbWpqSTdKXzNZSzhNNDJ0dVVxd0tlaFVWUGFIbjREdWVwQXhvUkZ6SllEOGNSWm1LaXgtUklNcA?oc=5"
+        }
+      ],
+      "stages": []
+    },
+    {
+      "anchors": [
+        "baby",
+        "break",
+        "christmas",
+        "eve",
+        "joke",
+        "kelce",
+        "little",
+        "outrage",
+        "prime",
+        "song",
+        "taylor",
+        "travis",
+        "video",
+        "want"
+      ],
+      "concepts": [],
+      "first_seen": "Fri, 25 Dec 2026 20:35:12 +0000",
+      "id": "830d0187be32e718e9",
+      "person": "泰勒斯威夫特",
+      "published": "Fri, 25 Dec 2026 19:51:14 +0000",
+      "reports": [
+        {
+          "key": "830d0187be32e718e9",
+          "phase": "争议线索",
+          "published": "Fri, 25 Dec 2026 19:51:14 +0000",
+          "publisher": "thecomeback.com",
+          "rumor": false,
+          "source": "The Comeback",
+          "stage": "争议线索",
+          "trusted": false,
+          "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxOUl9hODFJNDVWY0xKZmdFdTdnbjlKQjEzSHJJY2U0dHFLbkNSOEs1N2xuMThCOHZiSjVXOERUUUl6V1o1UG92TFBQMDlvcFBfUXZKNGFFTFRnNWN0NjNFQUI4LWVtZk9CdXhOMElIT2dEOW1kNEd1bnZzT1lUZlBpbEJNRml6SU1xZDFCX3BGRjNLbjEtUEp0NjN1RkdYNXRIcUMzYktZR3hSYkN0VHlUNUYwMGtWV2g0dExrZVhXMjVYd1dBNTdXOWZCOTAwV18xMDBJLXFSYUw0bmduVDdWeDBueG5ZLXViQkNpQlZlUmxDZw?oc=5"
+        }
+      ],
+      "stages": []
     }
   ],
   "initialized": true,
-  "last_run": "Fri, 25 Dec 2026 15:13:44 +0000",
+  "last_run": "Fri, 25 Dec 2026 20:35:12 +0000",
   "seen": [
     "03038cc5992eba28c0",
     "0a15cae305063cf406",
