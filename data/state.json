@@ -2,72 +2,6 @@
   "events": [
     {
       "anchors": [
-        "nike",
-        "变废",
-        "合作",
-        "合约",
-        "年闹",
-        "废纸",
-        "约变",
-        "终身",
-        "解约",
-        "身合",
-        "闹翻"
-      ],
-      "concepts": [],
-      "first_seen": "Tue, 22 Dec 2026 22:44:15 +0000",
-      "id": "bfad4c3406b9fefcf1",
-      "person": "杜兰特",
-      "published": "Tue, 22 Dec 2026 18:11:00 +0000",
-      "reports": [
-        {
-          "key": "bfad4c3406b9fefcf1",
-          "phase": "品牌解约",
-          "published": "Tue, 22 Dec 2026 18:11:00 +0000",
-          "publisher": "cacnews.ca",
-          "rumor": false,
-          "source": "加拿大新闻网",
-          "stage": "品牌解约",
-          "trusted": false,
-          "url": "https://news.google.com/rss/articles/CBMiREFVX3lxTE1xcm1RMy1TZHRmNHRSd2hKdW5NWmZPWHg4UTI5RUk2UUJndUpkSGEzQVl5OEVpN25Gdjk1SnN6dTRWRnRn?oc=5"
-        }
-      ],
-      "stages": []
-    },
-    {
-      "anchors": [
-        "club",
-        "influential",
-        "long",
-        "nassr",
-        "retirement",
-        "reveals",
-        "role",
-        "set",
-        "term"
-      ],
-      "concepts": [],
-      "first_seen": "Tue, 22 Dec 2026 22:44:15 +0000",
-      "id": "67206c2cf0b53ec6d7",
-      "person": "C罗",
-      "published": "Tue, 22 Dec 2026 21:14:30 +0000",
-      "reports": [
-        {
-          "key": "67206c2cf0b53ec6d7",
-          "phase": "突发事件",
-          "published": "Tue, 22 Dec 2026 21:14:30 +0000",
-          "publisher": "worldsoccertalk.com",
-          "rumor": true,
-          "source": "World Soccer Talk",
-          "stage": "突发事件",
-          "trusted": false,
-          "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxNMWdJbk9uLTMwUDBSZ3BBS3ZmN0RFTXYtZzQ1ZkE2dnB3TmRKbS1SaDdkeER0YnltZ25Kd3VNaTIwdDI0Y09uTUdLWVBMX2RsLUo1Y3lFSXE4VFFVdENlaThLTWRVVVVGZVhXVW5hTHNSUHBhaldFMjZrODd2RzBBWVJjWklrUlpQak04T3c5cU9jNFB0NVRoYVNpVUtRTk0xdEUydmxJeUJEeHcxUTdRU0NnRWRRb1lueEd5ODVGajF0RE1xZUNQU0ZmanQ2QVlDb2dZelBqdjJYZ3QwVGljenVrR07SAeQBQVVfeXFMTTFnSW5Pbi0zMFAwUmdwQUt2ZjdERU12LWc0NWZBNnZwd05kSm0tUmg3ZHhEdGJ5bWduSnd1TWkyMHQyNGNPbk1HS1lQTF9kbC1KNWN5RUlxOFRRVXRDZWk4S01kVVVVRmVYV1VuYUxzUlBwYWpXRTI2azg3dkcwQVlSY1pJa1JaUGpNOE93OXFPYzRQdDVUaGFTaVVLUU5NMXRFMnZsSXlCRHh3MVE3UVNDZ0VkUW9ZbnhHeTg1RmoxdERNcWVDUFNGZmp0NkFZQ29nWXpQanYyWGd0MFRpY3p1a0dO?oc=5"
-        }
-      ],
-      "stages": []
-    },
-    {
-      "anchors": [
         "band",
         "bassist",
         "beloved",
@@ -1477,10 +1411,89 @@
         }
       ],
       "stages": []
+    },
+    {
+      "anchors": [
+        "亿美",
+        "价值",
+        "住价",
+        "保住",
+        "元合",
+        "免遭",
+        "出未",
+        "协退",
+        "合同",
+        "妥协",
+        "揭秘",
+        "未来",
+        "来联",
+        "美元",
+        "联赛",
+        "解约",
+        "退出",
+        "遭解"
+      ],
+      "concepts": [],
+      "first_seen": "Sat, 26 Dec 2026 00:31:42 +0000",
+      "id": "64920945261c5f3b81",
+      "person": "詹姆斯",
+      "published": "Fri, 25 Dec 2026 22:36:00 +0000",
+      "reports": [
+        {
+          "key": "64920945261c5f3b81",
+          "phase": "品牌解约",
+          "published": "Fri, 25 Dec 2026 22:36:00 +0000",
+          "publisher": "k.sina.com.cn",
+          "rumor": false,
+          "source": "新浪网",
+          "stage": "品牌解约",
+          "trusted": false,
+          "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE9ZNFlaWWwzdmlfNTJGeVFXbFFhSXBzZWlmSFE5Y0RPSExGNWpPWUkzaHZHZ2lZcWJvaUJIWHoyR1JuMUIxSjZ4N09Sa1hnNEpXamRUN1dHYzBOdVdlT2pzYzZ1OFhNNXZhczhpNTcyZm1RQQ?oc=5"
+        }
+      ],
+      "stages": []
+    },
+    {
+      "anchors": [
+        "争议",
+        "亚马",
+        "仅第",
+        "凯恩",
+        "出炉",
+        "大球",
+        "尔前",
+        "年度",
+        "度百",
+        "星出",
+        "球星",
+        "百大",
+        "罗费",
+        "费兰",
+        "马尔"
+      ],
+      "concepts": [],
+      "first_seen": "Sat, 26 Dec 2026 00:31:42 +0000",
+      "id": "2a8fd98d62a6a9daf7",
+      "person": "梅西",
+      "published": "Fri, 25 Dec 2026 23:10:39 +0000",
+      "reports": [
+        {
+          "key": "2a8fd98d62a6a9daf7",
+          "phase": "争议线索",
+          "published": "Fri, 25 Dec 2026 23:10:39 +0000",
+          "publisher": "m.qie.tv",
+          "rumor": false,
+          "source": "企鹅体育",
+          "stage": "争议线索",
+          "trusted": false,
+          "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9oZGUtdWFiUnlsM3FhcWtPMEVZTmlOWFl1SHFRaFU2SDkxZ2lKdDFQZWo3dVQ1NVhlUmRMeGs0czIwVlZYbTNsQm0tWmtfdXd1SzlRVWdjbmkxeGhuY2FWSQ?oc=5"
+        }
+      ],
+      "stages": []
     }
   ],
   "initialized": true,
-  "last_run": "Fri, 25 Dec 2026 20:35:12 +0000",
+  "last_run": "Sat, 26 Dec 2026 00:31:42 +0000",
   "seen": [
     "03038cc5992eba28c0",
     "0a15cae305063cf406",
