@@ -2,191 +2,6 @@
   "events": [
     {
       "anchors": [
-        "anthropic",
-        "下场",
-        "仁勋",
-        "全网",
-        "抵制",
-        "网抵",
-        "遭全",
-        "黄仁"
-      ],
-      "concepts": [],
-      "first_seen": "Wed, 23 Dec 2026 09:48:26 +0000",
-      "id": "1a5e8de129ff2194d4",
-      "person": "马斯克",
-      "published": "Wed, 23 Dec 2026 04:36:39 +0000",
-      "reports": [
-        {
-          "key": "1a5e8de129ff2194d4",
-          "phase": "争议线索",
-          "published": "Wed, 23 Dec 2026 04:36:39 +0000",
-          "publisher": "thepaper.cn",
-          "rumor": false,
-          "source": "ThePaper.cn",
-          "stage": "争议线索",
-          "trusted": false,
-          "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1nQjRfQWRUZnpSZzFONDhLMDZCc1ctV1JYdTBmYV92bUR0MmdBcl8wNVU1NXltajRseTRhVXhzTFZHZ3V2UGVqSVh6OWc1UUU3OEhKdlIzb0NaTzl4eFNEUw?oc=5"
-        }
-      ],
-      "stages": []
-    },
-    {
-      "anchors": [
-        "making",
-        "police",
-        "policeman",
-        "punjabi",
-        "sing",
-        "station",
-        "veteran"
-      ],
-      "concepts": [],
-      "first_seen": "Wed, 23 Dec 2026 09:48:26 +0000",
-      "id": "383bc35772e976a288",
-      "person": "Naseebo Lal",
-      "published": "Wed, 23 Dec 2026 05:24:18 +0000",
-      "reports": [
-        {
-          "key": "383bc35772e976a288",
-          "phase": "法律进展:被捕",
-          "published": "Wed, 23 Dec 2026 05:24:18 +0000",
-          "publisher": "images.dawn.com",
-          "rumor": false,
-          "source": "Dawn",
-          "stage": "法律进展",
-          "trusted": false,
-          "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTFA2QmdmcWlNNnVvSjFmNFFPdThlTzY2REctZGNUeHNkeHo2RkZEUjhtNllNTnR0TWV4aWFHVW43emFTOHVIc0t1a1RSeEY?oc=5"
-        }
-      ],
-      "stages": []
-    },
-    {
-      "anchors": [
-        "officer",
-        "performs",
-        "police",
-        "songs",
-        "station"
-      ],
-      "concepts": [],
-      "first_seen": "Wed, 23 Dec 2026 09:48:26 +0000",
-      "id": "7e7d2ce88d9366106a",
-      "person": "Naseebo Lal",
-      "published": "Wed, 23 Dec 2026 05:55:49 +0000",
-      "reports": [
-        {
-          "key": "7e7d2ce88d9366106a",
-          "phase": "法律进展:被捕",
-          "published": "Wed, 23 Dec 2026 05:55:49 +0000",
-          "publisher": "dailyausaf.com",
-          "rumor": false,
-          "source": "Daily Ausaf",
-          "stage": "法律进展",
-          "trusted": false,
-          "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPOTYwZTlWLWQ0MV9QSkUycUQzRjZGSTg5c1o3bmRrdjRmR1dPU1FsRzJmel9MamxlaExVQjlGNVJ5UmtJNTNoa0FZZzFXNm5ZTHBzRWd2T28xZDVsQmNRQldRUW1wbmtoTEwydUNoejdUZzU3Y2lGcjB0NGc0WG9FdVpaYTJUOHhEN0FNOTRLX1JWcm1zTUpLRkJ3dUdtN053OFNhU2tTXzVfenNvY3I3cV91YmhjQWfSAbwBQVVfeXFMUEUwOEItbnFlV0VZTDBmUUpVSWlQcXZObnVnR0Via1hWaFFXanFaS1ZWZHAzWFQ1WFFzZ2pVX2N1aElpT3B2OTdxenlIbExoMFZ3ZzJEa1doa2tWQXBHT2RWMVdKY1YyakxpVi01SEx4Z2JJWWVwUGRpZUtJa25IMzBJalY2T0xSU2FZbksyb3ZIUC04UGNVaTBRdFRjRXZHWUo3M3UyX2VGdzNpSUFET3p6ZU9kVXFlbjROZF8?oc=5"
-        }
-      ],
-      "stages": []
-    },
-    {
-      "anchors": [
-        "dissolves",
-        "durant",
-        "everything",
-        "futures",
-        "kevin",
-        "league",
-        "lemoney",
-        "lifetime",
-        "react",
-        "save",
-        "split",
-        "stake"
-      ],
-      "concepts": [],
-      "first_seen": "Wed, 23 Dec 2026 09:48:26 +0000",
-      "id": "921fcb602b85c7fa5b",
-      "person": "詹姆斯",
-      "published": "Wed, 23 Dec 2026 06:49:33 +0000",
-      "reports": [
-        {
-          "key": "921fcb602b85c7fa5b",
-          "phase": "突发事件",
-          "published": "Wed, 23 Dec 2026 06:49:33 +0000",
-          "publisher": "newsbreak.com",
-          "rumor": true,
-          "source": "NewsBreak: Local News & Alerts",
-          "stage": "突发事件",
-          "trusted": false,
-          "url": "https://news.google.com/rss/articles/CBMitwJBVV95cUxPaG00UjVoTnI3Y0t4VEpHWHVNMFl6Z0dDWGxCN3dEOGg2SzFFdnZ5NDIzZ0UwOUY5SGtSYWo1SzRMVDNaQmxMZGE5UXNpeVJzeG9udmZwWmZ4c3JieF9tN2tMZDRxNmd6bFRMa3hYRjhoV2RCZXhTX1RKVEZXajlrTUlrMW44VXQtZXk5SG9ZZlp6ejVES3pWRWZvSmh2dld4YlBVZXJ2REx4cl9McWpOZHZFVUlxQmFpMjB1RXdteFRjc0kxUEtOQ3JuUFZnMFZlR3V5Y0U3NjZGTmRpRGlnbjlBVUFON3JGOTNsU2xHYkZ2eTcwRTNtcXN2YXpjS2FhZVFCdXRBaDBpT29STElvQkRXS3dMV2NpX2FRMUFMbXd0bm04bGxUTEVhc1pqNm0tay0zbDFMbw?oc=5"
-        }
-      ],
-      "stages": []
-    },
-    {
-      "anchors": [
-        "argentina",
-        "award",
-        "beats",
-        "biggest",
-        "cup",
-        "world"
-      ],
-      "concepts": [],
-      "first_seen": "Wed, 23 Dec 2026 09:48:26 +0000",
-      "id": "044f0966ae34f1dc36",
-      "person": "梅西",
-      "published": "Wed, 23 Dec 2026 08:00:22 +0000",
-      "reports": [
-        {
-          "key": "044f0966ae34f1dc36",
-          "phase": "争议线索",
-          "published": "Wed, 23 Dec 2026 08:00:22 +0000",
-          "publisher": "scorenigeria.com.ng",
-          "rumor": false,
-          "source": "Score Nigeria",
-          "stage": "争议线索",
-          "trusted": false,
-          "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOdXphdVlEU2Y5N29iMnhoaVBfbVMzd3k1VGk3d3Y1NENRbnR0U0YtTVlwNV9LSGNIMEROdGxpdVFSYlpQY3R3WHdlRnhXQVN6YUZ1WjZxTXBxYThsQ0FORk10V1lEYVJyOTl0ZlMyR3d3cng3blY4X21FTC1vSTluTEpCanFUdTdSdUg5Y2FzcHFrTnBzbUdoRkh4NlVSYm1Q?oc=5"
-        }
-      ],
-      "stages": []
-    },
-    {
-      "anchors": [
-        "bernardo",
-        "delivers",
-        "kylian",
-        "madrid",
-        "monaco",
-        "silva",
-        "similar",
-        "verdict",
-        "very"
-      ],
-      "concepts": [],
-      "first_seen": "Wed, 23 Dec 2026 09:48:26 +0000",
-      "id": "8942c56cd63b5b2a0f",
-      "person": "姆巴佩",
-      "published": "Wed, 23 Dec 2026 08:55:42 +0000",
-      "reports": [
-        {
-          "key": "8942c56cd63b5b2a0f",
-          "phase": "法律进展:判决",
-          "published": "Wed, 23 Dec 2026 08:55:42 +0000",
-          "publisher": "goal.com",
-          "rumor": false,
-          "source": "Goal.com",
-          "stage": "法律进展",
-          "trusted": false,
-          "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNX3BtMW5mM3JLdnc5ZVJfZENYWGRWbXo0NG9sRW1xYU9UOXRnQ1Q4QW5RakRkelZlalY3WjNENnc1V203QnoxSUhHYkRvX195RDZ6OFdTMG9CSDdOSU5USmxTUzV5TnFKdHVrWWtFb0kzUV9pMkt1d1FBZU1ybS1PeDJIYi1HVFNaWUFLMV9uaGdQRzB1VkF6cDZFa2NiVkR2?oc=5"
-        }
-      ],
-      "stages": []
-    },
-    {
-      "anchors": [
         "boobie",
         "death",
         "gta",
@@ -1582,10 +1397,195 @@
         }
       ],
       "stages": []
+    },
+    {
+      "anchors": [
+        "issue",
+        "jtbc",
+        "newsroom",
+        "photo"
+      ],
+      "concepts": [],
+      "first_seen": "Sat, 26 Dec 2026 13:39:33 +0000",
+      "id": "7b0a10377b13aaad8f",
+      "person": "Chuu Disables Comments",
+      "published": "Sat, 26 Dec 2026 10:13:02 +0000",
+      "reports": [
+        {
+          "key": "7b0a10377b13aaad8f",
+          "phase": "争议线索",
+          "published": "Sat, 26 Dec 2026 10:13:02 +0000",
+          "publisher": "starnewskorea.com",
+          "rumor": false,
+          "source": "스타뉴스",
+          "stage": "争议线索",
+          "trusted": false,
+          "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFA3eS1TTzJJQnhGcTdBMzBkWFo3QXZTenNmU0FscE5ER2tpNXVFUFFmZktBUXU3bXVYTUJzemVCNkpPeTRHbGVBSEZGT2RaeVFpQzFDajFTYk9JOEZDWnZ5SVZyYmxaM21sZnphMkJYSW90ZjAwTV9n?oc=5"
+        }
+      ],
+      "stages": []
+    },
+    {
+      "anchors": [
+        "attack",
+        "did",
+        "investigation",
+        "jimmy",
+        "keep",
+        "panetta",
+        "secret",
+        "starlink",
+        "throttling",
+        "traitor",
+        "ukraine",
+        "vows"
+      ],
+      "concepts": [],
+      "first_seen": "Sat, 26 Dec 2026 13:39:33 +0000",
+      "id": "f09ba4785cbe2adc99",
+      "person": "马斯克",
+      "published": "Sat, 26 Dec 2026 11:15:14 +0000",
+      "reports": [
+        {
+          "key": "f09ba4785cbe2adc99",
+          "phase": "公开回应",
+          "published": "Sat, 26 Dec 2026 11:15:14 +0000",
+          "publisher": "stocktwits.com",
+          "rumor": false,
+          "source": "Stocktwits",
+          "stage": "公开回应",
+          "trusted": false,
+          "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPZ0s4UmZ5bkVTR3dCbVVGLTczaFNOS054VUpSb3BQRlplMXVnc0t3cjM5ak9vRWFqMzZXT05mcmNSWWwwQWNmbTZwR0ZpZ19sblBJSTRIMGJud0VjbEF5cUYwRDZyeGZmQ2dDZEtrbjNUaGptWUdZWTZxX2V0VVExYzV0djI3YW5UYXBwQWVFTDFiREIxQ1dqOE8tRXRYdTQ5d21LWnI2UHNhYXJyV0pLRjhLRGQyZmRQcWZIb0xYeWpjazZZLWtGV05R?oc=5"
+        }
+      ],
+      "stages": []
+    },
+    {
+      "anchors": [
+        "chaos",
+        "city",
+        "ender",
+        "fifa",
+        "file",
+        "football",
+        "manchester",
+        "year"
+      ],
+      "concepts": [],
+      "first_seen": "Sat, 26 Dec 2026 13:39:33 +0000",
+      "id": "76ab257e5b1e239988",
+      "person": "C罗",
+      "published": "Sat, 26 Dec 2026 11:25:06 +0000",
+      "reports": [
+        {
+          "key": "76ab257e5b1e239988",
+          "phase": "争议线索",
+          "published": "Sat, 26 Dec 2026 11:25:06 +0000",
+          "publisher": "hindustantimes.com",
+          "rumor": false,
+          "source": "Hindustan Times",
+          "stage": "争议线索",
+          "trusted": false,
+          "url": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxQSGtHMTFGQ3dTZ1g2VjUtMWRKRjU2RkVmdGNOaFE3aUxRR2UxdW9lTzhGc0diaFFualZkd2Z0c2RRdjlvWnRYN3oydEZqblBFcFhfeDg5QUtWNHgtVmdZaWl0WTMwWGlsdGN1Ymh2Y3dwN1dUbnRsUEdaRUtvaWUybVNoSHF2TkEzdl9EbG9Udk1VU29hazRINVIyR0lkLV90MDJURndqZVloMlk3SklGWF93TXJORkhwOFpReUxTeVhSMUdtM1dmOXB6cGxDMjB0Q0R4bG11TzJhQ0FZSV9XMUFsTzEweU9HSGc2OFVLczlwcUxRRDZ4dmhwTWVkUdIBgwJBVV95cUxQQjRwc21pTW5YWEtwd1FaYW03R0ZBZy1OZGRQTWRvRE9KdlNBbG9rTG1vLTR5dko3QWk1WEJVQmF3bEdKVTIzeG1CSTBrcVpOSy1YOE1lUVotUXZPVFdlaWhDM0VQX3poV2xPUU85OS1PalJRRy1mTWhJZlBKUjc5amwtNFFrVWgyR3lkdWZxSWpmRk9oVU12OW5zdk85WDdwZU1iM1d0YXlUNVZ1UjY0R1Y3dGZxeC1WQkF2QXpmN0JMR0VCMUZuMmxNRlBIWE5YRlR0MXJTUk80VDBWNXozTGdKZGR5QkhzWkdCVnNNOWZNdGxmN0E1aF9FZGxiQzNfaE5N?oc=5"
+        }
+      ],
+      "stages": []
+    },
+    {
+      "anchors": [
+        "armband",
+        "captain",
+        "iraqi",
+        "league",
+        "nigerian",
+        "taking"
+      ],
+      "concepts": [],
+      "first_seen": "Sat, 26 Dec 2026 13:39:33 +0000",
+      "id": "2de4f313ff3d53946f",
+      "person": "Amutu Sparks",
+      "published": "Sat, 26 Dec 2026 12:12:48 +0000",
+      "reports": [
+        {
+          "key": "2de4f313ff3d53946f",
+          "phase": "争议线索",
+          "published": "Sat, 26 Dec 2026 12:12:48 +0000",
+          "publisher": "freepressjournal.in",
+          "rumor": false,
+          "source": "Free Press Journal",
+          "stage": "争议线索",
+          "trusted": false,
+          "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOSWJPalkyODB2dVVxbEhkS1FqVXVCUnpsWS1mOTMwOTI4SnBJR3pxRFdoTDdRVlppMFZ2M19Ld2kzR0p2SUtEeG5Ya2kxNG1GN09hbXFHTS1sYVVmWVdHLXZ6VGNCdDR2MEJmaWY1UkV6aVNicHhBS3hZUHZwblRmdjlqZTNzdDVZc2IxYjhwUlM3dThOajIxWDdVMW5IbEdCZmVmQk5ZVTNnUFloSEgyUHAzVTZwT3hSQWRCUlp6QUtvY0h3aHZsUNIBzgFBVV95cUxQb1JpcWFzNkJyLUphMUVVSnRMTWxnX0N0N3BFWDQtQVZ3Nk5JbFVlUUw1a19MNEtCMWhSTkZLMWF2WURMZUZ2aDE1ZDdfeGFSTDBqZDRYQXg0SlRzd1VsazFZX2lTSjUzaVFuRDY3aV8wYUxGVGpmZ3JIRUVwRkV4bUxsRElIVkgyTGpRVzFGLUlFTW9HOUhVZEFRcDJIYTdlanNfVThPclE5VTZ0QURKbFNYZ2Zrck03U05GR1NQbHVnRG0xU3pGSC14b0V1UQ?oc=5"
+        }
+      ],
+      "stages": []
+    },
+    {
+      "anchors": [
+        "不退",
+        "与爱",
+        "同台",
+        "向续",
+        "子同",
+        "季目",
+        "意向",
+        "本季",
+        "标冲",
+        "爱子",
+        "目标",
+        "续约",
+        "退役"
+      ],
+      "concepts": [],
+      "first_seen": "Sat, 26 Dec 2026 13:39:33 +0000",
+      "id": "084c87080e8dd3dfac",
+      "person": "C罗",
+      "published": "Sat, 26 Dec 2026 12:40:55 +0000",
+      "reports": [
+        {
+          "key": "084c87080e8dd3dfac",
+          "phase": "突发事件",
+          "published": "Sat, 26 Dec 2026 12:40:55 +0000",
+          "publisher": "m.qie.tv",
+          "rumor": false,
+          "source": "企鹅体育",
+          "stage": "突发事件",
+          "trusted": false,
+          "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5ja1QxZVpTamlFdHcyVFZKN0xNZVJuRHpnbHhYbzRmdHc0MFpvN2gta3o0VVZzYklzR0dJLVFVRXZQMnpONVhOc24xQzNQMlMxaTdrRWtPZFFXY1BwbWFFVg?oc=5"
+        }
+      ],
+      "stages": []
+    },
+    {
+      "anchors": [
+        "black",
+        "pitt",
+        "treatment",
+        "women"
+      ],
+      "concepts": [],
+      "first_seen": "Sat, 26 Dec 2026 13:39:33 +0000",
+      "id": "9492a484303d308ef8",
+      "person": "Defends His Character",
+      "published": "Sat, 26 Dec 2026 13:03:16 +0000",
+      "reports": [
+        {
+          "key": "9492a484303d308ef8",
+          "phase": "争议线索",
+          "published": "Sat, 26 Dec 2026 13:03:16 +0000",
+          "publisher": "dailywire.com",
+          "rumor": false,
+          "source": "The Daily Wire",
+          "stage": "争议线索",
+          "trusted": false,
+          "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPRVk2WmdtNTBLUmNaakZaa2xaN1dPTF92NktFbjIta3BHYy1LdDJvQk5McU9TWFVBby1pNTA4aFhkdG56clI2LTJBV21PM0UxTHpZWmJXdjVTT0psQXRYNHhteTFNX0hhREdzY0kyY3VpRzNkVHc2cEM5T3J1SVUxX00yRFJDUGcxb0VhZ21YWHk2VDdlUEp6alEtT0F5ZFdIUFp3T3BLZEoxRmFxdVhCQVNzekgxQQ?oc=5"
+        }
+      ],
+      "stages": []
     }
   ],
   "initialized": true,
-  "last_run": "Sat, 26 Dec 2026 06:33:09 +0000",
+  "last_run": "Sat, 26 Dec 2026 13:39:33 +0000",
   "seen": [
     "03038cc5992eba28c0",
     "0a15cae305063cf406",
