@@ -2,111 +2,6 @@
   "events": [
     {
       "anchors": [
-        "band",
-        "bassist",
-        "beloved",
-        "dies",
-        "founding",
-        "influential",
-        "rock"
-      ],
-      "concepts": [],
-      "first_seen": "Wed, 23 Dec 2026 02:57:29 +0000",
-      "id": "0742022e735a268df8",
-      "person": "泰勒斯威夫特",
-      "published": "Tue, 22 Dec 2026 22:21:34 +0000",
-      "reports": [
-        {
-          "key": "0742022e735a268df8",
-          "phase": "突发事件",
-          "published": "Tue, 22 Dec 2026 22:21:34 +0000",
-          "publisher": "vice.com",
-          "rumor": false,
-          "source": "VICE",
-          "stage": "突发事件",
-          "trusted": false,
-          "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPRElUclFRUy1rMXFCTUNqc0gtbXpjUTNaNkZQYXhwSHJKZVdaQWQ1SVBlTTRXNkh1Smd5ZFpMamR2OTdUbHctN1Zwc1JFX3E3OE5TSVBjY01CUnBwdVJfeEFOa0hOWDdtRGJLWHhCQl9WN085MTJxTDltYTBUU2stN213MlBscHA4aWJPdUNuYkk5RnBtaklxUWgtM1RSVWNWajJCZTJZQWRxdWpDZ2ZRX1dScDdYZUxidnVNdVNYS21yZjJF?oc=5"
-        }
-      ],
-      "stages": []
-    },
-    {
-      "anchors": [
-        "再见",
-        "合同",
-        "官宣",
-        "宣解",
-        "止终",
-        "终止",
-        "终身",
-        "解约",
-        "身合"
-      ],
-      "concepts": [],
-      "first_seen": "Wed, 23 Dec 2026 02:57:29 +0000",
-      "id": "1bc4e2f2e28e8246d9",
-      "person": "杜兰特",
-      "published": "Wed, 23 Dec 2026 00:38:52 +0000",
-      "reports": [
-        {
-          "key": "1bc4e2f2e28e8246d9",
-          "phase": "品牌解约",
-          "published": "Wed, 23 Dec 2026 00:38:52 +0000",
-          "publisher": "m.sohu.com",
-          "rumor": false,
-          "source": "搜狐网",
-          "stage": "品牌解约",
-          "trusted": false,
-          "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNM0lrb3BHb0trTHZndS15M3NlME8wYm5VZmRrMXVnWTdNYkhHU1o4NHo2QzUxYWt3ckhYeDNlRmdUVEtBWHNRZUhpdFZmc3d5bS0tMksxaUVvZXdZQWFFYnBZRkRUWk1YSGNFbDVjWmh0VHhKOUtBYmhadm9kRUZfbEMwbURRUFpMSTdnMg?oc=5"
-        },
-        {
-          "key": "13065dddb6d80dca8d",
-          "phase": "品牌解约",
-          "published": "Wed, 23 Dec 2026 01:46:53 +0000",
-          "publisher": "m.sohu.com",
-          "rumor": false,
-          "source": "搜狐网",
-          "stage": "品牌解约",
-          "trusted": false,
-          "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQTjBzcEtHWkVZYUYtV05UaFdFS1dEUnQtdFhOVWlwTXprNE5aTW1hZXZadEJaaDRtUmRCLVVldFcybDRNZGUySkRWelRtSTN5M2V5OXVoOFRsUExPcmhpbmRKWV8zMjZMRGFic2J1YnZtX3UwbXpFY1IxU2tfcDZsZl9XVWt1YVRMZ0ZwNg?oc=5"
-        }
-      ],
-      "stages": []
-    },
-    {
-      "anchors": [
-        "合约",
-        "告别",
-        "官宣",
-        "宣解",
-        "恒合",
-        "永恒",
-        "约终",
-        "终止",
-        "解约"
-      ],
-      "concepts": [],
-      "first_seen": "Wed, 23 Dec 2026 02:57:29 +0000",
-      "id": "49cc36c3092470ed1a",
-      "person": "杜兰特",
-      "published": "Wed, 23 Dec 2026 00:48:41 +0000",
-      "reports": [
-        {
-          "key": "49cc36c3092470ed1a",
-          "phase": "品牌解约",
-          "published": "Wed, 23 Dec 2026 00:48:41 +0000",
-          "publisher": "m.sohu.com",
-          "rumor": false,
-          "source": "搜狐网",
-          "stage": "品牌解约",
-          "trusted": false,
-          "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPcm5ZejdDQnZCQTBlQjdVSkhZTWt4azVFeU5UTUxmU2VEemZnYXRNVlFucDA5UkpHNXpaUkhNNUFxWGFacU5oLTl5OTBXQnRodnN5TlhLVmRMaWNMUUFmT1dTTmJBNDRWdUg0cHk3SHVnMFJqcFNYQmZHTUFvN3ZoZnd5Sk9jZnRuNUlGdw?oc=5"
-        }
-      ],
-      "stages": []
-    },
-    {
-      "anchors": [
         "anthropic",
         "下场",
         "仁勋",
@@ -1490,10 +1385,207 @@
         }
       ],
       "stages": []
+    },
+    {
+      "anchors": [
+        "乌克",
+        "争议",
+        "众议",
+        "克兰",
+        "兰限",
+        "内塔",
+        "升级",
+        "叛徒",
+        "员为",
+        "塔众",
+        "帕内",
+        "指责",
+        "星链",
+        "议升",
+        "议员",
+        "责帕",
+        "速争",
+        "链乌",
+        "限速"
+      ],
+      "concepts": [],
+      "first_seen": "Sat, 26 Dec 2026 06:33:09 +0000",
+      "id": "2d55e71b3a36ae6039",
+      "person": "马斯克",
+      "published": "Sat, 26 Dec 2026 01:05:13 +0000",
+      "reports": [
+        {
+          "key": "2d55e71b3a36ae6039",
+          "phase": "争议线索",
+          "published": "Sat, 26 Dec 2026 01:05:13 +0000",
+          "publisher": "ceoeconomy.com",
+          "rumor": false,
+          "source": "CEO Economy",
+          "stage": "争议线索",
+          "trusted": false,
+          "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPbE05YzIxMlU1dm5qekc1RFRIb0Vta0MxMVh3bXBZUDlhc01NdTVCTkNIUWltMFlyeVBqUWk1ZXhNNGdyYVZndVhVcERweXlZYmpHMHNzRVhLQ0hUdE5qZ3ZpRVpoa2pkM3NPUV8ySkw2UU1lcWlPTW4yRVFxckI5eHpodFhqTkk5Sl9lWkYzNTA4LUtQN0VMV3FvS05OVmhQVkdWZ1I0QQ?oc=5"
+        }
+      ],
+      "stages": []
+    },
+    {
+      "anchors": [
+        "争议",
+        "亚洲",
+        "名如",
+        "大球",
+        "如下",
+        "完整",
+        "年度",
+        "度百",
+        "排名",
+        "整排",
+        "无缘",
+        "洲球",
+        "球员",
+        "球星",
+        "百大",
+        "缘年",
+        "罗无"
+      ],
+      "concepts": [],
+      "first_seen": "Sat, 26 Dec 2026 06:33:09 +0000",
+      "id": "14f9436dd71c872c88",
+      "person": "梅西",
+      "published": "Sat, 26 Dec 2026 01:55:51 +0000",
+      "reports": [
+        {
+          "key": "14f9436dd71c872c88",
+          "phase": "争议线索",
+          "published": "Sat, 26 Dec 2026 01:55:51 +0000",
+          "publisher": "m.sohu.com",
+          "rumor": false,
+          "source": "搜狐网",
+          "stage": "争议线索",
+          "trusted": false,
+          "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNb1hzRnFDUWFYTmJJTDZ3bEtvM0d2cFl0Rlh5MmRvWTUzOWRLaUxDVmdfOTRHM3lQdU9iRlVuNDdwWGpCWi1EOFhxSW9NZUotZXhYOTItSnVDOTVwcm1zZENlQUNXajFMWGxBNUdzRXBLNEd5Y3pjQmtqMi1lRDVqcDVOWTFPRmhW?oc=5"
+        }
+      ],
+      "stages": []
+    },
+    {
+      "anchors": [
+        "argument",
+        "domestic",
+        "monica",
+        "physical",
+        "santa",
+        "scrubs",
+        "suspicion",
+        "turned",
+        "violence"
+      ],
+      "concepts": [],
+      "first_seen": "Sat, 26 Dec 2026 06:33:09 +0000",
+      "id": "5eb18569813968bc8f",
+      "person": "Robert Maschio",
+      "published": "Sat, 26 Dec 2026 02:49:14 +0000",
+      "reports": [
+        {
+          "key": "5eb18569813968bc8f",
+          "phase": "法律进展:被捕",
+          "published": "Sat, 26 Dec 2026 02:49:14 +0000",
+          "publisher": "newsbreak.com",
+          "rumor": false,
+          "source": "NewsBreak: Local News & Alerts",
+          "stage": "法律进展",
+          "trusted": false,
+          "url": "https://news.google.com/rss/articles/CBMimAJBVV95cUxOTTRzV0NVTDFNWkdaODVubnVSbnFyR0JMQXNWZzMweEFnd2xPTkdZS3hXRmZrNzEzc3ZMSjk1V0wxUEZPcmZaM3NISW82VzdLRnN6MEcxVVZPeklSeXhrdkEyMkdqSklvX3UwRGlGaTV0MklfODhfQWo5RjBGOFFwbHJyeTBIb0U3dm9PcW1BRWRPdmVlN0NMSVNCQ1JmZHNhNDNQTkFyRDhTTmlCZjZfbXR0TTN1OHM3SEZMSVlTaWl5RlExWWxFTkc0eVpwOGlSQTNmRVItUUNwM3l0YS1YN0ZqdS1fTEtxVDhKamR2VlVZZUtlSGoxam1RUkR3djNhVkNGUzY1cDVsZ3FPN0dJUlhydDJKeWZ0?oc=5"
+        }
+      ],
+      "stages": []
+    },
+    {
+      "anchors": [
+        "nba",
+        "与终",
+        "中国",
+        "中的",
+        "位动",
+        "公开",
+        "击布",
+        "动摇",
+        "危机",
+        "合同",
+        "国安",
+        "地位",
+        "安踏",
+        "布朗",
+        "开抨",
+        "抨击",
+        "朗转",
+        "机中",
+        "然解",
+        "的地",
+        "的耐",
+        "突然",
+        "终身",
+        "耐克",
+        "解约",
+        "身合",
+        "转投"
+      ],
+      "concepts": [
+        "nike"
+      ],
+      "first_seen": "Sat, 26 Dec 2026 06:33:09 +0000",
+      "id": "a8b4166cb19ea900cf",
+      "person": "杜兰特",
+      "published": "Sat, 26 Dec 2026 03:34:31 +0000",
+      "reports": [
+        {
+          "key": "a8b4166cb19ea900cf",
+          "phase": "品牌解约",
+          "published": "Sat, 26 Dec 2026 03:34:31 +0000",
+          "publisher": "starnewskorea.com",
+          "rumor": false,
+          "source": "스타뉴스",
+          "stage": "品牌解约",
+          "trusted": false,
+          "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE4wQnBJTHdsVDh5Vm92bDhpUE5OUlpMN05sa3FmRC1taTBEZ29oYWE2U1ozRG5uLWs2NWlFTWFQaW4tZW5IQnRRUnFDV1RBbXR1U2hTa1RHMVlweHVPZmVIcGhfOWR6SkRJb1B6VU82Y0xoUEd2YXN4VE5B?oc=5"
+        }
+      ],
+      "stages": []
+    },
+    {
+      "anchors": [
+        "argentina",
+        "award",
+        "chess",
+        "explained",
+        "faustino",
+        "oro",
+        "snub",
+        "storm"
+      ],
+      "concepts": [],
+      "first_seen": "Sat, 26 Dec 2026 06:33:09 +0000",
+      "id": "d276b9e79000ea78c7",
+      "person": "梅西",
+      "published": "Sat, 26 Dec 2026 04:16:00 +0000",
+      "reports": [
+        {
+          "key": "d276b9e79000ea78c7",
+          "phase": "争议线索",
+          "published": "Sat, 26 Dec 2026 04:16:00 +0000",
+          "publisher": "timesofindia.indiatimes.com",
+          "rumor": false,
+          "source": "The Times of India",
+          "stage": "争议线索",
+          "trusted": false,
+          "url": "https://news.google.com/rss/articles/CBMiygJBVV95cUxQYnlVX1VJUS12ZG5rZEFKY1hlTDgzRWpOd05SanF4eUdVNFU1NXltcGhBLUEzTDVjOXpaTlpIbnVwcnVZVEF2QUNGbnM1aTRtc0o1SlJVZnBTYTN4dnlnMzd2ZkpFNXk1YTVubU03MjRxZm1telBjTEpjXzZIOExiSDZTX0hQb1pqS1RwZk9hcktCaC1zVDFVNFBnS1oweE9fOExwWHVtMVNLa1M0MVU5amtQWWt1MnNIQlMxeXpYckJ4UGdHdnl4N1FTbHVsaE5tMVZzNUR2MlROc1hMWUlhY2R3V3UyTFJEaGdBOXYxT3otV2dST1NMSG9vUzNQLUY2QjNkTTBHQTA2RTF6aURUay0xZ0FDTmd1TTRBWElxWTRIVlZMd1JneVozT0xZcU80cEVKVXJsSno4bnpydW8wTEhiUjZLeThNUlHSAf8BQVVfeXFMUDAyS1JMOWF1bS12MS1tbDdybmpfcXVZZVBZc1ZUZWZyZkFPXzNJZjZxYXM1a1VpWFRHa3FwY0otLXBwdTQzakZSZnhnN1VlQURTNHZrbEhWVEhidVhLWUw1YnE3S0F5TlFtdlVieXRqa1hJU1o1akp3NGNGX0FfNWdpTTBXYzFYaFFhSDR5djdaeFBOcXN6X09LQzBXcmlWT0xScW1UbkotNlM4Wk9Xb0xNRHJzUnpMQnZSMlJ6aS1WU1p6V0d0YTh5Q3pTbXVOeG1tcmItZkUwVnZjU3MzWDJKQnFYS0lSVm5jRkxkeWRscEtBYU9qNEdWcmVMZGJZ?oc=5"
+        }
+      ],
+      "stages": []
     }
   ],
   "initialized": true,
-  "last_run": "Sat, 26 Dec 2026 00:31:42 +0000",
+  "last_run": "Sat, 26 Dec 2026 06:33:09 +0000",
   "seen": [
     "03038cc5992eba28c0",
     "0a15cae305063cf406",
