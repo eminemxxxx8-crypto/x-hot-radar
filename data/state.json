@@ -2,49 +2,6 @@
   "events": [
     {
       "anchors": [
-        "不可",
-        "么快",
-        "仍穿",
-        "到合",
-        "可能",
-        "合适",
-        "后仍",
-        "大不",
-        "快找",
-        "找到",
-        "新球",
-        "沃尔",
-        "球鞋",
-        "的新",
-        "约后",
-        "能这",
-        "脚大",
-        "解约",
-        "这么",
-        "适的"
-      ],
-      "concepts": [],
-      "first_seen": "Thu, 24 Dec 2026 02:00:28 +0000",
-      "id": "f50b296d5a68156d59",
-      "person": "杜兰特",
-      "published": "Thu, 24 Dec 2026 01:41:15 +0000",
-      "reports": [
-        {
-          "key": "f50b296d5a68156d59",
-          "phase": "品牌解约",
-          "published": "Thu, 24 Dec 2026 01:41:15 +0000",
-          "publisher": "sports.sina.cn",
-          "rumor": false,
-          "source": "Sina Sports",
-          "stage": "品牌解约",
-          "trusted": false,
-          "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxORXhqeWxDaWtSYzg2QnNXSEV0YXgxVm1ZbDVwVnpZV2YtRGlJMGpaX2FQMHBRWThYQUtQMktxeWVQbXYtQV9jN2lGY0lmOGF6Yk8zTVlVbkNqLWhVTHVLWXk0QXVncjB0VGo0QVRsZGxLYlh4dE94a0ZpaHpBR3ItZVVjRlc?oc=5"
-        }
-      ],
-      "stages": []
-    },
-    {
-      "anchors": [
         "anthony",
         "list",
         "mackie"
@@ -780,6 +737,17 @@
           "stage": "争议线索",
           "trusted": false,
           "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPM2ZvbksyNFFYQUZZM253LTJOc0tOOE9ZRWpSenQ4MGxHNmJ2eTdOVGl3aEh6eXdncjhUYzZGY1ZKX0tPSDliaWcwcGdVcWlmZjNfQmZBN0cwQ0IxTEQtUkwxRUd4NkdKYkljdDZSX0pPOFBLNE9PVHF6N3BsY3RLalRkcHIyWG0yUDVrMQ?oc=5"
+        },
+        {
+          "key": "d0d16c262fd367d2ae",
+          "phase": "品牌解约",
+          "published": "Sun, 27 Dec 2026 03:24:00 +0000",
+          "publisher": "hitc.com",
+          "rumor": false,
+          "source": "HITC",
+          "stage": "品牌解约",
+          "trusted": false,
+          "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxORWljV3h6WnBJV1R1bkIySnhSanljMmhLZGMtQmxIUkdZMTNvZXF2RmFlZnVJbWhGSi1FUzlOaFMzVk9GN2p4aDVxa3FsYlZUcDhDelRrZVZ2TGtiR3Z6Ylh2TE9zOXZ0eS0tMWRtcGd1dzlTWERoN2VEY1ZsNVoxRFBDZ1ZEQmdRZnhrZWEzV04xNkxtXzFCdXZmWjdLMXpoZlNXWHFreERYNWJzQm5RN0kzUE1DOFdScGFVdC1TOGpvdHZS?oc=5"
         }
       ],
       "stages": []
@@ -1482,10 +1450,113 @@
         }
       ],
       "stages": []
+    },
+    {
+      "anchors": [
+        "agree",
+        "barkley",
+        "behind",
+        "bryant",
+        "charles",
+        "couldn",
+        "done",
+        "jordan",
+        "keeps",
+        "kobe",
+        "lost",
+        "michael",
+        "mind",
+        "nba",
+        "split",
+        "world"
+      ],
+      "concepts": [],
+      "first_seen": "Sun, 27 Dec 2026 07:45:33 +0000",
+      "id": "29c769737d8df83e94",
+      "person": "詹姆斯",
+      "published": "Sun, 27 Dec 2026 03:54:52 +0000",
+      "reports": [
+        {
+          "key": "29c769737d8df83e94",
+          "phase": "突发事件",
+          "published": "Sun, 27 Dec 2026 03:54:52 +0000",
+          "publisher": "newsbreak.com",
+          "rumor": false,
+          "source": "NewsBreak: Local News & Alerts",
+          "stage": "突发事件",
+          "trusted": false,
+          "url": "https://news.google.com/rss/articles/CBMiswJBVV95cUxOZ3BqQjhsNjJ6a3k2SU5OT1g3VHBqMURzUVN4ME5rUHM5SEtTZmRDeU85VUtGRE4wYVZIOUhmTTI2aHhwN19jNUtVekJsUXoxakRzRTVMT0ZITWxydmdoTEhtVFNwSnQxT1ZSdXZlcGtGWTVvSmdFaXJuZHRTYk50eFlEV1RrQkYzTVBVd3I1aE9pbHRjTmxNdWdhaHVUdXpkT2NpUENWT3E4NkU5RjN0YWZ2a3haY1JxMUFpNlVlVWhkVExoRUtiOXVHRTJqVXRqa3Nhd2NYcDlwZEhNcjk1RnpNUnhheVpwd1RNOUlGclNveE9jTzJqMXdSc1Y1akZxOTZ0Ty1feGRXZlNrMl9YaVRKRXFLZGdlWWVIWmdRQV9XaElaMFA5bVZBY2R6S3VHZXlN?oc=5"
+        }
+      ],
+      "stages": []
+    },
+    {
+      "anchors": [
+        "afcon",
+        "cup",
+        "drama",
+        "football",
+        "glory",
+        "international",
+        "retirement",
+        "ronaldo",
+        "spain",
+        "world"
+      ],
+      "concepts": [],
+      "first_seen": "Sun, 27 Dec 2026 07:45:33 +0000",
+      "id": "9b743a406a896b0859",
+      "person": "梅西",
+      "published": "Sun, 27 Dec 2026 04:25:04 +0000",
+      "reports": [
+        {
+          "key": "9b743a406a896b0859",
+          "phase": "突发事件",
+          "published": "Sun, 27 Dec 2026 04:25:04 +0000",
+          "publisher": "gulfnews.com",
+          "rumor": false,
+          "source": "Gulf News",
+          "stage": "突发事件",
+          "trusted": false,
+          "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQWG80SG5BNUNDTGcyWjZWVU9SenpPaEsxV1FnQkhxZHpqX0pKb1lJblpiY3JpbEFaQ2p0TzFiUHJycWowN3ZnTzNsWHNmSFRHcnBsWHg4M0hmZ091d3hDcnE0cVNtMmMxdjhiaDZORWJHMmR1Z0syRGRYUVF6VnQxaGo5T0ZjWmhBdFVlNE1CTGQ4WjA1X2FRcE5icDRBQ0loRk9aRFdUNGEwbVZ5YTl4QVJ1ak1Wd2VQRWRjSnZhT2xIVVdlYWhtYzJvN05nd9IB3gFBVV95cUxNSTZEMU5YbDVmSW1mS3duSms2VUV1ZHk0dXBHR3lwYks5cnlHWkZBVUtrT0pVRXpyNWpja1dxOGhwRGhKUXRrSG1ZOEZvLUVoM0Z3WktPc0MwQUVmV1NiMWlKVURmS1BKNlRKQkFLMjBiUENXWHZzMzNiVnY1eVFWSTl1d1BYWGVwMm1pa1UxTm9HVkJzUVNhdm03MW5ROEFrRC01VHhJOVJtcUxERFlRZzFqTDdoSlBCRk1PZmk5bnpIVVJzQVZBWmh5T2UtT29EY095UHRDWXBPcTF3bUE?oc=5"
+        }
+      ],
+      "stages": []
+    },
+    {
+      "anchors": [
+        "clarifies",
+        "durga",
+        "khan",
+        "king",
+        "puja",
+        "rukh",
+        "scene",
+        "shah"
+      ],
+      "concepts": [],
+      "first_seen": "Sun, 27 Dec 2026 07:45:33 +0000",
+      "id": "fd69ed81405490941e",
+      "person": "Anjaliee Kapoor Rai",
+      "published": "Sun, 27 Dec 2026 06:48:11 +0000",
+      "reports": [
+        {
+          "key": "fd69ed81405490941e",
+          "phase": "争议线索",
+          "published": "Sun, 27 Dec 2026 06:48:11 +0000",
+          "publisher": "zoomtventertainment.com",
+          "rumor": false,
+          "source": "Zoom TV",
+          "stage": "争议线索",
+          "trusted": false,
+          "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNbVZMT255UlJPcFhoSlZ0ckJaVmw0UXNxSFdhSXZocUJzVjVzU2I5MTZRT3B1WkNVZ0lwQkZhY1E2R19YZlBQcEtMWVBNdm9MaGFYX01TdVdNV2I4anZ1eERqR0pqWmVvMHFNTUE1X1RpbHNnOExVNWw3eTBiOVpOTWdJc0w1ZXpyb05VSHpfaXRyYmhWbXlzQ2JhV2pyUTVraEQtMmdNWUE0amdIV0E1NlF5YTJ5V0VMTVN6eGF2UEpVcW5VSTdyMl9zNjJBUQ?oc=5"
+        }
+      ],
+      "stages": []
     }
   ],
   "initialized": true,
-  "last_run": "Sun, 27 Dec 2026 01:36:46 +0000",
+  "last_run": "Sun, 27 Dec 2026 07:45:33 +0000",
   "seen": [
     "03038cc5992eba28c0",
     "0a15cae305063cf406",
