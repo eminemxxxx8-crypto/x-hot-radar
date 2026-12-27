@@ -2,71 +2,6 @@
   "events": [
     {
       "anchors": [
-        "athlete",
-        "centered",
-        "ers",
-        "never",
-        "post",
-        "rockets",
-        "seen",
-        "self",
-        "social",
-        "steelers"
-      ],
-      "concepts": [
-        "social-post"
-      ],
-      "first_seen": "Thu, 24 Dec 2026 15:56:38 +0000",
-      "id": "bc1fc91be8867cb93a",
-      "person": "詹姆斯",
-      "published": "Thu, 24 Dec 2026 12:01:44 +0000",
-      "reports": [
-        {
-          "key": "bc1fc91be8867cb93a",
-          "phase": "争议线索",
-          "published": "Thu, 24 Dec 2026 12:01:44 +0000",
-          "publisher": "sports.yahoo.com",
-          "rumor": false,
-          "source": "Yahoo Sports",
-          "stage": "争议线索",
-          "trusted": false,
-          "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQMHhVa3EyUmR4TmllanFUVzdPLVdFTWpoWWdxMlFJSWYtSHpobVlibGh2SFJvRnNyZlM2Q1dJUW9nVWlKTURrSC1CUUYtWk5Yb0sxTHlRUlF4NnhDOU5FMVpLMmFxT1ZjY1FpajIwYlBtUDVFLXdzcW9SekRaSnBEbVVSLXpUT0NrS1E?oc=5"
-        }
-      ],
-      "stages": []
-    },
-    {
-      "anchors": [
-        "allegations",
-        "death",
-        "denial",
-        "employee",
-        "hour",
-        "spacex",
-        "workweeks"
-      ],
-      "concepts": [],
-      "first_seen": "Thu, 24 Dec 2026 15:56:38 +0000",
-      "id": "987e8a5ad3d4e22977",
-      "person": "马斯克",
-      "published": "Thu, 24 Dec 2026 12:21:50 +0000",
-      "reports": [
-        {
-          "key": "987e8a5ad3d4e22977",
-          "phase": "法律进展:起诉",
-          "published": "Thu, 24 Dec 2026 12:21:50 +0000",
-          "publisher": "benzinga.com",
-          "rumor": false,
-          "source": "Benzinga",
-          "stage": "法律进展",
-          "trusted": false,
-          "url": "https://news.google.com/rss/articles/CBMihwJBVV95cUxPeHVxQVFZWlJrakZnUnhONW5WUVZ4eUhHS2FFR2xObkFjeFZNRWtuOEpLV3pkTDNiYzJOSHpNQXhlZWNaRFpUX3E0bXZtOFJYT2FEZXBnU0lhXzF2OFQ4R0JGOFVmRUk5RlcxVlQzN3ZiVUZNakFLM1A3bTd1RGZOWUdGTm1MalRTRGtkUHB2eUhYV0VCb2xJX3h1TGtiZkhVMVAxQUp5c2gxV0dnOVZzZDhJWGJTRU5QcEJhR200MnRDX1ZpVEhaWklQODhJanRTMVhEMjMtb2xEWXV3NlRCRGJDcERNOWhvU1gwUFl0MThYUTFWcUNOQnhwQjNFak93dXplMXFEWQ?oc=5"
-        }
-      ],
-      "stages": []
-    },
-    {
-      "anchors": [
         "ahli",
         "cele",
         "cup",
@@ -381,6 +316,28 @@
           "stage": "品牌解约",
           "trusted": false,
           "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxORWljV3h6WnBJV1R1bkIySnhSanljMmhLZGMtQmxIUkdZMTNvZXF2RmFlZnVJbWhGSi1FUzlOaFMzVk9GN2p4aDVxa3FsYlZUcDhDelRrZVZ2TGtiR3Z6Ylh2TE9zOXZ0eS0tMWRtcGd1dzlTWERoN2VEY1ZsNVoxRFBDZ1ZEQmdRZnhrZWEzV04xNkxtXzFCdXZmWjdLMXpoZlNXWHFreERYNWJzQm5RN0kzUE1DOFdScGFVdC1TOGpvdHZS?oc=5"
+        },
+        {
+          "key": "e2051fd7638746899c",
+          "phase": "品牌解约",
+          "published": "Sun, 27 Dec 2026 15:14:04 +0000",
+          "publisher": "newsbreak.com",
+          "rumor": false,
+          "source": "NewsBreak: Local News & Alerts",
+          "stage": "品牌解约",
+          "trusted": false,
+          "url": "https://news.google.com/rss/articles/CBMivAJBVV95cUxOZmU3OUstcjB3TmFBRGlPM0NUTW5iRlRIcEhSajlXNEllRHQ0MjJncmQzdENYeFUtS1RaYUV4OHRrdGVhMkFVeGwtRWw4V0ViVlhIR0NycnVObXNKQUVVNEYyaENrOW9IdGluUXRmQnZIUG9tbTNzcGhuSEgxRzdFcl9IYWV4N1phT2E3T1VjVGtFQkJRRjBHaTRnbWptMFhMd2F3cDJRcnlJdVQyQzlCSEE5a0F5TXNhUWFmMEVsVHFPcTlROUs4Ml8wVDZLblJjNzMtNDNTclQwRG83dGtvbUtQRWhJMVEyak9HVWZxWDJzWkhHWmZMTnplRWEwd3c0MW1hZm1qaEtBVFZfU0gyUDRVWXVGcmpHaWJhZjRBTnVBMm1MMTJ3VTFJZE9CVjhCMXFxU2t2NnVvMnJm?oc=5"
+        },
+        {
+          "key": "a01ebe25452b1da4e5",
+          "phase": "突发事件",
+          "published": "Sun, 27 Dec 2026 17:54:50 +0000",
+          "publisher": "marca.com",
+          "rumor": false,
+          "source": "MARCA",
+          "stage": "突发事件",
+          "trusted": false,
+          "url": "https://news.google.com/rss/articles/CBMikwJBVV95cUxPVlFIN1dVRDE1OXJFRUNIYkcyb1lKdk15ZDVGT3c1MXg1WHRNMF9UeWZNTjV6bzZzSDdwblg1LVo3amUtaDlSak1jeVB4NGt4YWtZcnh1WmNMQjdncUw1NVQwYjRDUWV6QzlCZzcxb3J3TERZOFdLWnl6NUVzNXFnRXlpUzJ5ZnhxLXNUM0FySXp3RndfbDIzemU0bUhnbzdVR3lRNkR2b2wyandQalk2SWJTTzdkNUxjOVVnZjJsSzNIVTVvSVFqeFVuUWdkSnNUZ0R4Z2FtNjVOakFPdzBBRnI4TVBYNzQxNXJMUlVsYUU2dzlxeFl3bDZMX1V6VWFKWTdqbGVyQ2x1d0dQdzVxcVlqaw?oc=5"
         }
       ],
       "stages": []
@@ -1310,10 +1267,73 @@
         }
       ],
       "stages": []
+    },
+    {
+      "anchors": [
+        "cardiac",
+        "dies",
+        "found"
+      ],
+      "concepts": [],
+      "first_seen": "Sun, 27 Dec 2026 19:16:29 +0000",
+      "id": "bf3d0cfe591486cc55",
+      "person": "Hayden Panettiere",
+      "published": "Sun, 27 Dec 2026 16:39:13 +0000",
+      "reports": [
+        {
+          "key": "bf3d0cfe591486cc55",
+          "phase": "法律进展:被捕",
+          "published": "Sun, 27 Dec 2026 16:39:13 +0000",
+          "publisher": "abcnews.com",
+          "rumor": false,
+          "source": "ABC News - Breaking News, Latest News and Videos",
+          "stage": "法律进展",
+          "trusted": false,
+          "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9zSjV5eGxNbk1wWUlEX0trWENkcE90aUtQQ3c2YVVXT05lbHJFYjB3bjd6NVFXM2Y5YnloR2JhaFRUUjl1Ym13MEozamxLeWhuNnlkUzFPaS1DdEgySlZHNUEyc1ZrMWZSMUdpRDJOUzRpMEVrOWfSAXtBVV95cUxOa0lEdXdRSVBuaS1vazlmNXhzeTVuSGhnVXpxdDNGTFJEYTc4cEpGeEJEREw0by00M185SzEyeXZERlU5RnJIbnREZ1RsV0tmNnRpTmtPM3NLblBiS1ZtYndUbGNybDZGdjVrR0dRMlRhbXZ3cFhxT2c0Qms?oc=5"
+        }
+      ],
+      "stages": []
+    },
+    {
+      "anchors": [
+        "ipo",
+        "spacex",
+        "万亿",
+        "争议",
+        "亿美",
+        "估值",
+        "值豪",
+        "元估",
+        "发射",
+        "射与",
+        "星舰",
+        "美元",
+        "舰发",
+        "豪赌"
+      ],
+      "concepts": [],
+      "first_seen": "Sun, 27 Dec 2026 19:16:29 +0000",
+      "id": "98d1d3f10c212d6b93",
+      "person": "马斯克",
+      "published": "Sun, 27 Dec 2026 18:39:07 +0000",
+      "reports": [
+        {
+          "key": "98d1d3f10c212d6b93",
+          "phase": "争议线索",
+          "published": "Sun, 27 Dec 2026 18:39:07 +0000",
+          "publisher": "k.sina.com.cn",
+          "rumor": false,
+          "source": "新浪网",
+          "stage": "争议线索",
+          "trusted": false,
+          "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQQ3V0MnNjMk11ck1pNEJPLVR1Wmo1V1JpMmp1bDRHOXo1NUtSbkJPVUtUc292Z3BaUlBUZFg5Q1VfOHBFc2k0aEUtODZLeXFzUHQwS243NWxZOFJvSks4Nmd3eVlLVm1UNVFxZmU5djNhTl81dUxIQ09UR1BxeWh6SEYwaw?oc=5"
+        }
+      ],
+      "stages": []
     }
   ],
   "initialized": true,
-  "last_run": "Sun, 27 Dec 2026 14:50:23 +0000",
+  "last_run": "Sun, 27 Dec 2026 19:16:29 +0000",
   "seen": [
     "03038cc5992eba28c0",
     "0a15cae305063cf406",
