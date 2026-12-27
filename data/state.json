@@ -1451,10 +1451,41 @@
         }
       ],
       "stages": []
+    },
+    {
+      "anchors": [
+        "amazon",
+        "another",
+        "christmas",
+        "eve",
+        "fan",
+        "joke",
+        "pregnancy",
+        "swifties"
+      ],
+      "concepts": [],
+      "first_seen": "Sun, 27 Dec 2026 01:36:46 +0000",
+      "id": "5ed350e8c220938245",
+      "person": "泰勒斯威夫特",
+      "published": "Sun, 27 Dec 2026 00:30:00 +0000",
+      "reports": [
+        {
+          "key": "5ed350e8c220938245",
+          "phase": "争议线索",
+          "published": "Sun, 27 Dec 2026 00:30:00 +0000",
+          "publisher": "yahoo.com",
+          "rumor": false,
+          "source": "Yahoo",
+          "stage": "争议线索",
+          "trusted": false,
+          "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNTGVnNk05akdhUHBHWThPeFlqMEprVkFLeVVXWXoyaFlmZkwzcXBTR0RmYUcxMzF1VDZocjhBQ18ybmtLVThWaHJvRTVULTQwS1o2ZXpHX1dFdS05YXg2blI3TTNiU2N5QUNEc2FlYnBfaTJUamJ3dFk2R09aOWtnTXRGUHB4UlpNTFlQSGZ0ZkFyWlI2Y21TYkpsUUJvUXhrQUEtWg?oc=5"
+        }
+      ],
+      "stages": []
     }
   ],
   "initialized": true,
-  "last_run": "Sat, 26 Dec 2026 22:14:52 +0000",
+  "last_run": "Sun, 27 Dec 2026 01:36:46 +0000",
   "seen": [
     "03038cc5992eba28c0",
     "0a15cae305063cf406",
