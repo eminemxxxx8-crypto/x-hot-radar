@@ -2,71 +2,6 @@
   "events": [
     {
       "anchors": [
-        "ahli",
-        "cele",
-        "cup",
-        "final",
-        "honor",
-        "ivan",
-        "striker",
-        "super",
-        "toney"
-      ],
-      "concepts": [],
-      "first_seen": "Thu, 24 Dec 2026 21:01:36 +0000",
-      "id": "dcfd1d02612939f6a1",
-      "person": "C罗",
-      "published": "Thu, 24 Dec 2026 17:19:14 +0000",
-      "reports": [
-        {
-          "key": "dcfd1d02612939f6a1",
-          "phase": "公开回应",
-          "published": "Thu, 24 Dec 2026 17:19:14 +0000",
-          "publisher": "worldsoccertalk.com",
-          "rumor": false,
-          "source": "World Soccer Talk",
-          "stage": "公开回应",
-          "trusted": false,
-          "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQZDRTbncxb0RaS1lCS2lrX0hDTXNjSnFicWZ0cXBOZGhybzZXcUR0WHRERTdfX3MtZWVwM2xPWkRydk5vVjFUUXIxNThYclU0RVgxQUJKTjJUdHBIU29QY2Rtejl5XzFvVm5TUGFja0JmNm9udE1HeGxHQTh2LTczZlhVb1EzZ2VZcW9feGl5TTltVlVkS0dtMENlTDU0dG80Q3FvbHpLcDZ0ZkhISEY0cVY0OHpvV0dvYlN3VzRfbDZwUjJMYnNUdW5vT0U0YjZ3R2xpODlYTHN5ZmNYQ3fSAeIBQVVfeXFMTlplWmR0Y0VLUnhSVXhKT1BjRXRUWlk4bFExZFdjcU9RSTlvTjF5aDd0Ym9PXzVRZk43TXU2eU1QdzFtUUJuTkRlNDIycV9BaTI0eGJpZGZQTEE0dDJjdnJvdDlBeXVlZ2NGaXFvM1I1VXMzNWstcFpwV25SUWNjUnUwbUdGX0ExTElTV1FzWmRWekxabGxoRGtEWWdVNXozeDRHS3VFLXNGVmo3bC1xNkZpWjk1c3hQSkNsX21TQXI4T3hYVDM1aFN3TG1iT3lvWlBWN1QyRWhKS21ZRXNxY0dKZw?oc=5"
-        }
-      ],
-      "stages": []
-    },
-    {
-      "anchors": [
-        "career",
-        "coach",
-        "international",
-        "left",
-        "lionel",
-        "mes",
-        "names",
-        "portugal",
-        "retirement",
-        "stain"
-      ],
-      "concepts": [],
-      "first_seen": "Thu, 24 Dec 2026 21:01:36 +0000",
-      "id": "fe08a5c3cc647e9940",
-      "person": "C罗",
-      "published": "Thu, 24 Dec 2026 18:17:22 +0000",
-      "reports": [
-        {
-          "key": "fe08a5c3cc647e9940",
-          "phase": "突发事件",
-          "published": "Thu, 24 Dec 2026 18:17:22 +0000",
-          "publisher": "worldsoccertalk.com",
-          "rumor": false,
-          "source": "World Soccer Talk",
-          "stage": "突发事件",
-          "trusted": false,
-          "url": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxPTUxldlROX0ZlX2tHcml0MTg2SjJpUU40V2FoYWxGQVJaUFFnY3FMMkxnV1pFOFFhbkNvUFdtZlBCd29JV2RxVTluTGFqRFVmTnBMOUtSeVBMdVZzc1BtMzJTVHk2YWlDNml4S0tGY2N5cFRJVE5rdVhONm9IZHRnOEdqVGJ1UjVxZE1uV05za3pWM1Y2Sjl6eDFfM2NNRVNSVlpHbFJnb2IzRXRYbk1JNUZTSzBHekYyUkw3UklfYm4wUzJRdjdsek1lM1FLY2prNWpyRHdzajFNaUFKX1Y5Wjg2NXFNRmpWbkp5TWU4Ukg5UzlwNTFYWDNqNNIB_wFBVV95cUxPZjZJdHdUc2tVcy1wT3RldFJLS2RxRGcwLXJMYVV0b0kwb3J5M2Z0NElDMkxGWFAtNlVhSWVLMHdLR3NIZTVYLWROUzYxeUlWdmRaWHRONkpuSGNXS1NwMGFxeUQzTU4xVXl4QVluRDY3UzJaWGFRNFBrcVNubzNKYnd0OGN0d3ZtaS1NNFhjVmMzMUpqOENXS0x6RWJud281UTVyRVF5S1E2V1FiNGxKNkE3OHRERkxEbUVlWTA1ZGc1S2pEXzNEUXpkMThQSDVCbWFkQTVibXdUV25EeTJIb2YzOTRDbG8yVmxVblZJZl92a1o0dWYxSUg2VjhhVEk?oc=5"
-        }
-      ],
-      "stages": []
-    },
-    {
-      "anchors": [
         "anupam",
         "bjp",
         "congress",
@@ -338,6 +273,17 @@
           "stage": "突发事件",
           "trusted": false,
           "url": "https://news.google.com/rss/articles/CBMikwJBVV95cUxPVlFIN1dVRDE1OXJFRUNIYkcyb1lKdk15ZDVGT3c1MXg1WHRNMF9UeWZNTjV6bzZzSDdwblg1LVo3amUtaDlSak1jeVB4NGt4YWtZcnh1WmNMQjdncUw1NVQwYjRDUWV6QzlCZzcxb3J3TERZOFdLWnl6NUVzNXFnRXlpUzJ5ZnhxLXNUM0FySXp3RndfbDIzemU0bUhnbzdVR3lRNkR2b2wyandQalk2SWJTTzdkNUxjOVVnZjJsSzNIVTVvSVFqeFVuUWdkSnNUZ0R4Z2FtNjVOakFPdzBBRnI4TVBYNzQxNXJMUlVsYUU2dzlxeFl3bDZMX1V6VWFKWTdqbGVyQ2x1d0dQdzVxcVlqaw?oc=5"
+        },
+        {
+          "key": "f0588e014f0937ff46",
+          "phase": "品牌解约",
+          "published": "Sun, 27 Dec 2026 19:52:56 +0000",
+          "publisher": "talkbasket.net",
+          "rumor": false,
+          "source": "TalkBasket.net",
+          "stage": "品牌解约",
+          "trusted": false,
+          "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPQkFzQU9jeW1wZWlBRkY2SFNZbWRnajhrQkZ2THhqNmNhWHZ6SXhWbjNFR1BOXzQ2YW9yYzhqSFJUYXV4Y0hYa041OVJhZWZBQ3BvdUczRkFJTGNNVXExM2VrWU14Y0piNHhhSlRqNjRnajdCOC1KWWVSRXpsMDFDTi1rSG9mQzUxQ2VXTnFwVkN5dmc?oc=5"
         }
       ],
       "stages": []
@@ -444,6 +390,17 @@
           "stage": "争议线索",
           "trusted": false,
           "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxOUl9hODFJNDVWY0xKZmdFdTdnbjlKQjEzSHJJY2U0dHFLbkNSOEs1N2xuMThCOHZiSjVXOERUUUl6V1o1UG92TFBQMDlvcFBfUXZKNGFFTFRnNWN0NjNFQUI4LWVtZk9CdXhOMElIT2dEOW1kNEd1bnZzT1lUZlBpbEJNRml6SU1xZDFCX3BGRjNLbjEtUEp0NjN1RkdYNXRIcUMzYktZR3hSYkN0VHlUNUYwMGtWV2g0dExrZVhXMjVYd1dBNTdXOWZCOTAwV18xMDBJLXFSYUw0bmduVDdWeDBueG5ZLXViQkNpQlZlUmxDZw?oc=5"
+        },
+        {
+          "key": "70c3f08a30d0d2ca34",
+          "phase": "争议线索",
+          "published": "Sun, 27 Dec 2026 21:13:00 +0000",
+          "publisher": "mensjournal.com",
+          "rumor": false,
+          "source": "Men's Journal",
+          "stage": "争议线索",
+          "trusted": false,
+          "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQckpXZ2FnYWIwVUFKOEVUYWFQd2lQeUxQZ1BBOXlLb0piZGFpcFVkT1dKSzR3OHA4Nm5rSE5wWXZCTzBCZUVYa0FqcmpWQ0gzUnFDREdqOEZHQ0FHbko4eVlKSUNkLWxaZi1XUDA5UkVGSzdKQW1hcEk3T3c2NlF3YXRQTzUySHoyUUVZSGQtMjU1RkZyY3F3aQ?oc=5"
         }
       ],
       "stages": []
@@ -1330,10 +1287,79 @@
         }
       ],
       "stages": []
+    },
+    {
+      "anchors": [
+        "ers",
+        "game",
+        "lakers",
+        "rumor",
+        "yesjulz"
+      ],
+      "concepts": [],
+      "first_seen": "Sun, 27 Dec 2026 22:56:59 +0000",
+      "id": "7fa401ec02522861a1",
+      "person": "詹姆斯",
+      "published": "Sun, 27 Dec 2026 20:05:07 +0000",
+      "reports": [
+        {
+          "key": "7fa401ec02522861a1",
+          "phase": "公开回应",
+          "published": "Sun, 27 Dec 2026 20:05:07 +0000",
+          "publisher": "heavy.com",
+          "rumor": true,
+          "source": "Heavy.com",
+          "stage": "公开回应",
+          "trusted": false,
+          "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPMUl0WGROalVWaS14VHd3NDBEX252dEhYYlNPdHBfVkE5OHBLSEZwR085V1NYdDlVRDJSOUl4b0JuNmdqblJxaGZzb2tFQnpfSjB1RmliaVhldFlydFNpT1JTYUJqZDBRWklCdGpXUkZhVGRpTmI2MFBpOGdFdGVoUHRPVTNweXltYlR3RE1YWXRHeHVhT1E?oc=5"
+        }
+      ],
+      "stages": []
+    },
+    {
+      "anchors": [
+        "chalamet",
+        "disick",
+        "elordi",
+        "excluding",
+        "family",
+        "gingerbread",
+        "house",
+        "including",
+        "jacob",
+        "jenner",
+        "kris",
+        "scott",
+        "thompson",
+        "timothee",
+        "travis",
+        "tristan",
+        "west",
+        "while"
+      ],
+      "concepts": [],
+      "first_seen": "Sun, 27 Dec 2026 22:56:59 +0000",
+      "id": "7aab6a0e9bd7008035",
+      "person": "坎耶",
+      "published": "Sun, 27 Dec 2026 21:02:30 +0000",
+      "reports": [
+        {
+          "key": "7aab6a0e9bd7008035",
+          "phase": "争议线索",
+          "published": "Sun, 27 Dec 2026 21:02:30 +0000",
+          "publisher": "radaronline.com",
+          "rumor": false,
+          "source": "RadarOnline",
+          "stage": "争议线索",
+          "trusted": false,
+          "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxQZzZnbFhfQkwzRjJsaFlYZUhJLUJJZmJsM1Ayejg2Tkh0d1c2UmF3am5iUmhJWk80ZXI1bm9mQ0QtWjZObWU0eWRuNnJkOU9BR2RCTndwUE5lZmJabkdJZWZnUjR2UE1NTlk3ZnBXY3FJWnI1UE5TUlBHN3NOU0FYZVlwOFpCazZFS3hUZXNzeVhDZDc2Tm1vNmxoTzkydDRoZi1KcmJKOUc4YmdETzlSTDlDeGVzcjZrZ2sxTmJsSldTU0lNWWxJM0FHQnhydkp0NUM4bUptYld3cHQwTm1DdFFfcVo?oc=5"
+        }
+      ],
+      "stages": []
     }
   ],
   "initialized": true,
-  "last_run": "Sun, 27 Dec 2026 19:16:29 +0000",
+  "last_run": "Sun, 27 Dec 2026 22:56:59 +0000",
   "seen": [
     "03038cc5992eba28c0",
     "0a15cae305063cf406",
