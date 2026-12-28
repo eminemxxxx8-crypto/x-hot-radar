@@ -2,44 +2,6 @@
   "events": [
     {
       "anchors": [
-        "anupam",
-        "bjp",
-        "congress",
-        "dalal",
-        "four",
-        "gaddar",
-        "gandhi",
-        "kher",
-        "office",
-        "outside",
-        "rahul",
-        "video",
-        "watch",
-        "written",
-        "youth"
-      ],
-      "concepts": [],
-      "first_seen": "Fri, 25 Dec 2026 07:41:46 +0000",
-      "id": "95b067f5bdc8db7337",
-      "person": "Hits Back",
-      "published": "Fri, 25 Dec 2026 06:21:30 +0000",
-      "reports": [
-        {
-          "key": "95b067f5bdc8db7337",
-          "phase": "法律进展:被捕",
-          "published": "Fri, 25 Dec 2026 06:21:30 +0000",
-          "publisher": "newsx.com",
-          "rumor": false,
-          "source": "NewsX",
-          "stage": "法律进展",
-          "trusted": false,
-          "url": "https://news.google.com/rss/articles/CBMiigJBVV95cUxOOEJLaWZ3aVFJNVl3OTlndENRTXRiQldvTE1OanVBaEtjNjljemdZLW9GZ1Mzc0NVRzFmVVB3VEgtczBUdmFYRU9KcDdOOTVnTFNtOWphZ0tvcDBCVG03OVdJb1ZERng2V1U2T1Yzb2l0RTVhVnZTNEZsOUVSeDlhaWhReS00Y2tjWTJVMG1nd1FXaU9HeDRaR2h2LWxzV3dxUzhPQS1OaDVFck54X1FSNjctcjhmalRYOUFjaGpWUnFhcmswX2p3VkJyZDJhQnc2UDhyQTVjSy1RcWV5T3RrajBLOVFiRzN6dUpjUHJkRC1BbDZKYmtMUjVGbkxlRlJBSDVUS3dBSWJmd9IBjwJBVV95cUxQS3dmWW1maFQxM2xDZWdWQ014eURTSXVnbnVCU2FPYmY3Q3pjTGZCUFRZaktfNU92d2I2d3Nxd1hpanpxT3RZUVktVXctZjZYb1lSaTM1TEtoMG82UmxFdDBlTnd2NjRkRmhLMlNuak51Wk1qSHEyRmo3NnR4cHYyV2VCaC1PTlVza0ZhaTluMlRub1VTTVlOczU4eGpTQXBtTE1zZ2t1NmlzZ2tNMlFhNUpKdnFuQzVJLWw3VkprMFhOMkxuTEtBVWZMZ1VMZGVmZm1yY1RidTRnSUJZYnBveE5TTmJOOUdCeV8yRk5LWFNUTTBpVlZlZnRLQk1ueGN2OUlkWTZsRzZYSEpiOTZ3?oc=5"
-        }
-      ],
-      "stages": []
-    },
-    {
-      "anchors": [
         "centre",
         "delhi",
         "plea",
@@ -1367,10 +1329,122 @@
         }
       ],
       "stages": []
+    },
+    {
+      "anchors": [
+        "awards",
+        "ceremony",
+        "overlooked"
+      ],
+      "concepts": [],
+      "first_seen": "Mon, 28 Dec 2026 10:25:08 +0000",
+      "id": "2f1a9f899feb98198a",
+      "person": "梅西",
+      "published": "Mon, 28 Dec 2026 02:43:30 +0000",
+      "reports": [
+        {
+          "key": "2f1a9f899feb98198a",
+          "phase": "争议线索",
+          "published": "Mon, 28 Dec 2026 02:43:30 +0000",
+          "publisher": "vietnam.vn",
+          "rumor": false,
+          "source": "Vietnam.vn",
+          "stage": "争议线索",
+          "trusted": false,
+          "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1pY3FGNF9yaVRLMlFxWUY1U29BRkpWVnk5RGpQX1UtRFlKUG5UM0E4NlhyazVROE9uTEhjVUk4aHdfandvODdXWEZ5c09fSnk0M1J5WXZZZkdqWHVzUGotSTRvczJmd2M2SnNtYzVHeks1NVRaTm9JQnpRcmJWLUU?oc=5"
+        }
+      ],
+      "stages": []
+    },
+    {
+      "anchors": [
+        "darshan",
+        "general",
+        "india",
+        "till",
+        "vip",
+        "visit"
+      ],
+      "concepts": [],
+      "first_seen": "Mon, 28 Dec 2026 10:25:08 +0000",
+      "id": "6eb4f4e18e691572fa",
+      "person": "Dhanush's Tirupati",
+      "published": "Mon, 28 Dec 2026 07:01:35 +0000",
+      "reports": [
+        {
+          "key": "6eb4f4e18e691572fa",
+          "phase": "争议线索",
+          "published": "Mon, 28 Dec 2026 07:01:35 +0000",
+          "publisher": "keralakaumudi.com",
+          "rumor": false,
+          "source": "Kerala Kaumudi",
+          "stage": "争议线索",
+          "trusted": false,
+          "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQcFVmQnhiT25SMkJFdzBDTjZiNWpzNGNYNGpnemFrQWtjd2JubEQweWZNcVBXVjNaVlY3N2NSMGlFekozU0JRNmNaV0xhc2J2U21DeE5BRTlPRXB3UE9FSVZBckNqaGRDQ0lRUllxMXIyQXRabllDMVVmUVg2X2lCWnlVZHNaREVyN1BDalAyRWROX2dYNzFB?oc=5"
+        }
+      ],
+      "stages": []
+    },
+    {
+      "anchors": [
+        "floods",
+        "girl",
+        "hit",
+        "letter",
+        "town"
+      ],
+      "concepts": [],
+      "first_seen": "Mon, 28 Dec 2026 10:25:08 +0000",
+      "id": "f4e8809950678f328b",
+      "person": "梅西",
+      "published": "Mon, 28 Dec 2026 07:11:33 +0000",
+      "reports": [
+        {
+          "key": "f4e8809950678f328b",
+          "phase": "公开回应",
+          "published": "Mon, 28 Dec 2026 07:11:33 +0000",
+          "publisher": "jadwallive.com",
+          "rumor": false,
+          "source": "jadwallive.com",
+          "stage": "公开回应",
+          "trusted": false,
+          "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTFBKUHpfQ19vR2MtQURHNUxkVDFQU1FVNEdNVkFpNGsySVBVaHk1X01FNlhnUzdBSHpnZjJCUDJjdVRlRHpLMThwT1Npd0k?oc=5"
+        }
+      ],
+      "stages": []
+    },
+    {
+      "anchors": [
+        "causes",
+        "finger",
+        "gesture",
+        "husband",
+        "middle",
+        "nfl"
+      ],
+      "concepts": [],
+      "first_seen": "Mon, 28 Dec 2026 10:25:08 +0000",
+      "id": "565dd0fed8210f219e",
+      "person": "泰勒斯威夫特",
+      "published": "Mon, 28 Dec 2026 08:14:59 +0000",
+      "reports": [
+        {
+          "key": "565dd0fed8210f219e",
+          "phase": "争议线索",
+          "published": "Mon, 28 Dec 2026 08:14:59 +0000",
+          "publisher": "bluewin.ch",
+          "rumor": false,
+          "source": "blue News",
+          "stage": "争议线索",
+          "trusted": false,
+          "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNM25zbkRGeGhXdkJOQ3F4ZGVKNThmZEs2VXZiR2NHcHZHQUh6aTZGbGZGck42OEhuWG1tQ19QU2ZrTlk4b2dUZVFEQkQ4Z0ZiNUdEazRReG5FdE1QeUhma3Q4cW43RXRtc1poWlViUjJUSlBQLXFacDY0ZTFqZkpLdnBiSnp6aTlaY240X3VGQjhrTjdrdlBiT2VyLVZ5XzA5eDk5QXJybnE5UjRoSkdVUkthRDlaZw?oc=5"
+        }
+      ],
+      "stages": []
     }
   ],
   "initialized": true,
-  "last_run": "Mon, 28 Dec 2026 02:41:29 +0000",
+  "last_run": "Mon, 28 Dec 2026 10:25:08 +0000",
   "seen": [
     "03038cc5992eba28c0",
     "0a15cae305063cf406",
