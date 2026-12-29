@@ -2,85 +2,6 @@
   "events": [
     {
       "anchors": [
-        "亿美",
-        "价值",
-        "住价",
-        "保住",
-        "元合",
-        "免遭",
-        "出未",
-        "协退",
-        "合同",
-        "妥协",
-        "揭秘",
-        "未来",
-        "来联",
-        "美元",
-        "联赛",
-        "解约",
-        "退出",
-        "遭解"
-      ],
-      "concepts": [],
-      "first_seen": "Sat, 26 Dec 2026 00:31:42 +0000",
-      "id": "64920945261c5f3b81",
-      "person": "詹姆斯",
-      "published": "Fri, 25 Dec 2026 22:36:00 +0000",
-      "reports": [
-        {
-          "key": "64920945261c5f3b81",
-          "phase": "品牌解约",
-          "published": "Fri, 25 Dec 2026 22:36:00 +0000",
-          "publisher": "k.sina.com.cn",
-          "rumor": false,
-          "source": "新浪网",
-          "stage": "品牌解约",
-          "trusted": false,
-          "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE9ZNFlaWWwzdmlfNTJGeVFXbFFhSXBzZWlmSFE5Y0RPSExGNWpPWUkzaHZHZ2lZcWJvaUJIWHoyR1JuMUIxSjZ4N09Sa1hnNEpXamRUN1dHYzBOdVdlT2pzYzZ1OFhNNXZhczhpNTcyZm1RQQ?oc=5"
-        }
-      ],
-      "stages": []
-    },
-    {
-      "anchors": [
-        "争议",
-        "亚马",
-        "仅第",
-        "凯恩",
-        "出炉",
-        "大球",
-        "尔前",
-        "年度",
-        "度百",
-        "星出",
-        "球星",
-        "百大",
-        "罗费",
-        "费兰",
-        "马尔"
-      ],
-      "concepts": [],
-      "first_seen": "Sat, 26 Dec 2026 00:31:42 +0000",
-      "id": "2a8fd98d62a6a9daf7",
-      "person": "梅西",
-      "published": "Fri, 25 Dec 2026 23:10:39 +0000",
-      "reports": [
-        {
-          "key": "2a8fd98d62a6a9daf7",
-          "phase": "争议线索",
-          "published": "Fri, 25 Dec 2026 23:10:39 +0000",
-          "publisher": "m.qie.tv",
-          "rumor": false,
-          "source": "企鹅体育",
-          "stage": "争议线索",
-          "trusted": false,
-          "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9oZGUtdWFiUnlsM3FhcWtPMEVZTmlOWFl1SHFRaFU2SDkxZ2lKdDFQZWo3dVQ1NVhlUmRMeGs0czIwVlZYbTNsQm0tWmtfdXd1SzlRVWdjbmkxeGhuY2FWSQ?oc=5"
-        }
-      ],
-      "stages": []
-    },
-    {
-      "anchors": [
         "乌克",
         "争议",
         "众议",
@@ -1476,10 +1397,789 @@
         }
       ],
       "stages": []
+    },
+    {
+      "anchors": [
+        "ahead",
+        "award",
+        "felix",
+        "joao",
+        "lipped",
+        "nas",
+        "plans",
+        "remains",
+        "retirement",
+        "tight",
+        "winning"
+      ],
+      "concepts": [],
+      "first_seen": "Tue, 29 Dec 2026 03:36:21 +0000",
+      "id": "5532a5afa73202a9a1",
+      "person": "C罗",
+      "published": "Mon, 28 Dec 2026 20:41:11 +0000",
+      "reports": [
+        {
+          "key": "5532a5afa73202a9a1",
+          "phase": "突发事件",
+          "published": "Mon, 28 Dec 2026 20:41:11 +0000",
+          "publisher": "bolavip.com",
+          "rumor": false,
+          "source": "Bolavip US",
+          "stage": "突发事件",
+          "trusted": false,
+          "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxOV1oySURnR1JNZnh4amF5UkJsTWtucnBLMkFiUERPVnlkRDFKRzNaZVFQV0FJSFIwdVlJTDFIT2pVUHdGZ2VQTzRZc1NsamRlWnAtaWdyOVhLbU1DYUdyc2h4UmVSdC05am53QmF4WUl3NUxObVA2dFI4QjdCdUZKU19oUjFubGhnT0pRZDJTSmp2WlprdThlYlB0QXdHdHQzOENjZGNTdGNkb1Y2dTdYRHVjQWptX2NQTVRuU25mb3dEa2pqS0I1VW5CdEZMOTRTRVVyWXB1RWdfUnVqNmljeNIB5gFBVV95cUxQMVRUYmxJeVBLNXNEa2ZTRGVKZDBhcEtrVFNnVzVIR0FpQkY2M2lMN2dnc0Q3MmQtbm9RNW1IZzM0c2h4SW9GaVR4ZHlLS0xTVTVzcmYtWUd5ck1ZcmRuX1JrYWl4RzhnWE5rYUxrTzAyS2JOT25HSTNzVFBRMjRDWmJuUTViTDNmREEwY19fX1V0cm1FcjFENng4TEJxUTYzeks1S2hBS3IzWndNbE9CQzRnQzBmOVZLMnVVblczWUphbnlBV0NPcVdoQ2xJODBndlRrTHlTWnZQM0JyVW1ucTdJZUp4QQ?oc=5"
+        }
+      ],
+      "stages": []
+    },
+    {
+      "anchors": [
+        "addresses",
+        "career",
+        "goals",
+        "nears",
+        "retirement",
+        "timeline"
+      ],
+      "concepts": [],
+      "first_seen": "Tue, 29 Dec 2026 03:36:21 +0000",
+      "id": "72c9b76e72c9a747e8",
+      "person": "C罗",
+      "published": "Mon, 28 Dec 2026 20:43:53 +0000",
+      "reports": [
+        {
+          "key": "72c9b76e72c9a747e8",
+          "phase": "突发事件",
+          "published": "Mon, 28 Dec 2026 20:43:53 +0000",
+          "publisher": "sports.yahoo.com",
+          "rumor": false,
+          "source": "Yahoo Sports",
+          "stage": "突发事件",
+          "trusted": false,
+          "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQVmhyLWVDNjgzTTV2SzVtUVUxVDRoTWpWWUxRVkxtbjZFdDJxbFVKUTFRZFc4Q2Q3Mkk5d2x4Nl9SbkFZUkNzSlVrWm1ZbnFWTGtOMlZad3RXdU1TWW5jYW5CUUZJbV8wQWtZZ09HdFRTNkRaNi05eXU1amx4TWwtQkItX21JdmtMVGJ6UFhYQWdoSUQ1M0VPa0NpUWxheW1abnhiRGdn?oc=5"
+        }
+      ],
+      "stages": []
+    },
+    {
+      "anchors": [
+        "award",
+        "greatest",
+        "own",
+        "picture",
+        "ronaldo",
+        "way",
+        "wins"
+      ],
+      "concepts": [],
+      "first_seen": "Tue, 29 Dec 2026 03:36:21 +0000",
+      "id": "0895ad601285cd87df",
+      "person": "梅西",
+      "published": "Mon, 28 Dec 2026 20:44:38 +0000",
+      "reports": [
+        {
+          "key": "0895ad601285cd87df",
+          "phase": "公开回应",
+          "published": "Mon, 28 Dec 2026 20:44:38 +0000",
+          "publisher": "goal.com",
+          "rumor": false,
+          "source": "Goal.com",
+          "stage": "公开回应",
+          "trusted": false,
+          "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOeEhBVVV1VTVjMXllVmZWajdaRHBMZmR4MlNLalJTZ1ZSSThzbXc0Z1BiNFl4UFA1WXVqdWVDRV81NC1oYzVKSXR2YjhjRjk4c2tVUTZlU3d0TXF6OE5QY1Q3YVRvM0NDTDFwWS1MSjhtVWZVcXc4M1k3bzVBRjQwSHJyWWFjazhXYUI2eUhpeVRaUF9pX0s2Qy1UYWNHbkNrbllINHRJT0hQWFBRVmp4eDB4eWZ4SVVBcmFueQ?oc=5"
+        },
+        {
+          "key": "2de6072416391f164e",
+          "phase": "公开回应",
+          "published": "Mon, 28 Dec 2026 20:44:38 +0000",
+          "publisher": "goal.com",
+          "rumor": false,
+          "source": "Goal.com",
+          "stage": "公开回应",
+          "trusted": false,
+          "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQSUtGMmR2RkFtRGFtR0RPT0I2LWZPZ05JcnNjVm1yTFh5bXpyX0V4ZzN0aWdoQU53ODJJc25Jc3Y1Z3M3Y0pqZ3BsN01vX2pndVYwN28xQlp2dFN0YmFIX3M2allsZUxkYVE3OG5lX2pkalM2UEZIYlg2c2h2RGw3V0hWcjQyNXkxMk5KYUlkMl9wOTdzZ1diekJUaVY4NEQ3Y05odkFjN3ptM2pWRHZfTjdGWEdpZmpMRkRacUp0UEdYdw?oc=5"
+        }
+      ],
+      "stages": []
+    },
+    {
+      "anchors": [
+        "chinmayee",
+        "driver",
+        "front",
+        "masturbating",
+        "wife"
+      ],
+      "concepts": [],
+      "first_seen": "Tue, 29 Dec 2026 03:36:21 +0000",
+      "id": "3ad78cc3d4e376e82e",
+      "person": "Sumeet Raghavan",
+      "published": "Mon, 28 Dec 2026 22:01:56 +0000",
+      "reports": [
+        {
+          "key": "3ad78cc3d4e376e82e",
+          "phase": "法律进展:被捕",
+          "published": "Mon, 28 Dec 2026 22:01:56 +0000",
+          "publisher": "mumbaimirror.com",
+          "rumor": false,
+          "source": "Mumbai Mirror",
+          "stage": "法律进展",
+          "trusted": false,
+          "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNS2dweHUtUXE4LV9vX3RFNXNORUdHNkphR1VDZmVyRlJhQlllekJwXy1ad203THVyaFdtenU0R3BlQ3JmeU5vZGQ5NW5aMGE0QVlJYkxZaEVvbDl0dmFJbDloR04za2xROVpvRFF4V1NHM3N1Tjl1ODB1amEyY0RnTlR0TnNfRHpMQldnNGtPYmZvR0dBaFZOXzE3V2ZjWWp6aTFod2VxR09zYVFmVWR4NDYwTFR4bXZSd3BjNDBiR1hQdlBUYjY3cGtxRQ?oc=5"
+        }
+      ],
+      "stages": []
+    },
+    {
+      "anchors": [
+        "breaks",
+        "goal",
+        "milestone",
+        "possible",
+        "reaching",
+        "retirement",
+        "reveals",
+        "silence",
+        "whe"
+      ],
+      "concepts": [],
+      "first_seen": "Tue, 29 Dec 2026 03:36:21 +0000",
+      "id": "d85eee1413f3780186",
+      "person": "C罗",
+      "published": "Mon, 28 Dec 2026 22:46:38 +0000",
+      "reports": [
+        {
+          "key": "d85eee1413f3780186",
+          "phase": "突发事件",
+          "published": "Mon, 28 Dec 2026 22:46:38 +0000",
+          "publisher": "worldsoccertalk.com",
+          "rumor": false,
+          "source": "World Soccer Talk",
+          "stage": "突发事件",
+          "trusted": false,
+          "url": "https://news.google.com/rss/articles/CBMihAJBVV95cUxOV2xGTTdIdjFOOHF2X0Z6MlBIUU5lQUx5Y24wZW9NRWowZ3FXaUNzTnRWbDZPUERBbExQc0pEUFdzNW5aMVZqNmlTRktOanJGTDdLbk9URzkwSWlGaXlnbDNpUkRKUURKOWh6UkFTRlRyQ2dsNTJzMXNFajQzSG5NMFFTNE1mbWJFMk9INkhzTHNEZjJ0emQ0VFFFeHVJbnd5VWtQbmgwVmpyNzREVTFRTnpha2hsbk9GVUY4aVBReUlHVld1aGtDMVlTUE9mNG56bGtqUDFJM0MtTnI2WTVyMlY2c1ZMVU84TW41aEZpenRTbG0tajZ6Smx6Zi1rSWVZdFF0MdIBiAJBVV95cUxQYTFNclJCWTlOTm5YYWQ1OW9hbExWZXU1Tk5nMlVsQ0lldG5SckhXcXpNUjNpdGZXQWRxd1RoZU5KWjhVZnl5MmJwSkdIV09ualN3Yzg1Vi1XcnUtUUxUTlBVR0NJRG1hN1hNaGhvTlJUeF9zQkk1R1ctQVVLWjhsaUJEdTF2WGNWdHpNU0RpTVZtSmRlMHctdF9reUdlSkNRNUVmdHBFc0lNMFFHOS1HTkZJUG1qMGNDbDhOUGpEYXd6bGRkUmpjZ3dlNHpGc1FPd2VkT0hzOWF5aW4xRV9pUzJ5b2twX3IwSmI1eDg4TXhNRDUwZ2hKSE0tUTBsYTJNanR3NjlKZnA?oc=5"
+        }
+      ],
+      "stages": []
+    },
+    {
+      "anchors": [
+        "charges",
+        "famous",
+        "police"
+      ],
+      "concepts": [],
+      "first_seen": "Tue, 29 Dec 2026 03:36:21 +0000",
+      "id": "91b0a853e98ab78b56",
+      "person": "On Felony Drug",
+      "published": "Mon, 28 Dec 2026 23:46:00 +0000",
+      "reports": [
+        {
+          "key": "91b0a853e98ab78b56",
+          "phase": "法律进展:被捕",
+          "published": "Mon, 28 Dec 2026 23:46:00 +0000",
+          "publisher": "dailycaller.com",
+          "rumor": false,
+          "source": "The Daily Caller",
+          "stage": "法律进展",
+          "trusted": false,
+          "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPODNLWlR1d3NUX3Z2b2JYYi1NTXUzR001cUZtUnJkaW9mdFpCZHhNY2twR19EbUVNdkgwUVd3dm80b3BnUHRtdjl3RjVfRGhwcFpDWmRJWTBxQzFoeDJ3b1pHOF9TaE1sa0xxMjExTFJETUg2dnIzS3oyMEY1Nm5FdmVfdnk2Zmx4X1dyY3NIb1JNUEhOV2lwbjVyWjNzUFdrN2NfVUlqVmNkajNjazVvbFRNM2ZHTXJ2QkQ4Y0ZZNnFiV3J2eDMwbDln?oc=5"
+        }
+      ],
+      "stages": []
+    },
+    {
+      "anchors": [
+        "些传",
+        "们会",
+        "们很",
+        "仰望",
+        "会仰",
+        "传奇",
+        "奇数",
+        "子们",
+        "孩子",
+        "役了",
+        "很快",
+        "快要",
+        "我们",
+        "数据",
+        "新人",
+        "新浪",
+        "新闻",
+        "望新",
+        "浪新",
+        "环足",
+        "看着",
+        "着这",
+        "罗说",
+        "要退",
+        "说我",
+        "足奖",
+        "这些",
+        "退役"
+      ],
+      "concepts": [],
+      "first_seen": "Tue, 29 Dec 2026 03:36:21 +0000",
+      "id": "16ee7ecffe510d7405",
+      "person": "梅西",
+      "published": "Tue, 29 Dec 2026 00:15:00 +0000",
+      "reports": [
+        {
+          "key": "16ee7ecffe510d7405",
+          "phase": "突发事件",
+          "published": "Tue, 29 Dec 2026 00:15:00 +0000",
+          "publisher": "sina.cn",
+          "rumor": false,
+          "source": "新浪网",
+          "stage": "突发事件",
+          "trusted": false,
+          "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBNRU91YjZrOFBjeFRjd1hCNTljdF9ZVndvd2phcjFUSWlnV2NIQ3VkQkhTUDRkeEdhWDM3RnNzcE5UX3I3SDQ5c3lXNnVtMTI0bWdteUpyM2tMU05mb3hsNndQOA?oc=5"
+        },
+        {
+          "key": "2db874a986591d0f10",
+          "phase": "突发事件",
+          "published": "Tue, 29 Dec 2026 00:15:00 +0000",
+          "publisher": "sina.cn",
+          "rumor": false,
+          "source": "新浪网",
+          "stage": "突发事件",
+          "trusted": false,
+          "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1IcUlSRk0zTFdDQ2xKbWpSdDNOdkJ1dGs5TVlRMnB4OFV6VldRYXlnWS1DLUc3OEx1Z1EwQkVlakVmbWsxZ0JEZFBzOUo5X2d2eGZhbktfZGI5bE1BSlBkcVoyTQ?oc=5"
+        },
+        {
+          "key": "cd722455afd8da3646",
+          "phase": "突发事件",
+          "published": "Tue, 29 Dec 2026 02:20:00 +0000",
+          "publisher": "sina.cn",
+          "rumor": false,
+          "source": "新浪网",
+          "stage": "突发事件",
+          "trusted": false,
+          "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBmNkwxRlRLZE4yX1VvWjVJWE91WWUxRXRBdFRTdTdjdEpfYmZXYy1UNkZTVEotaHhjRzFuYkQ3MHRldlpvdGJPLTdONlhpX0cwWHRUVGhCV2tMSFI1NmVlQm9jTQ?oc=5"
+        }
+      ],
+      "stages": []
+    },
+    {
+      "anchors": [
+        "他呼",
+        "传闻",
+        "刷屏",
+        "吁和",
+        "呼吁",
+        "和平",
+        "屏的",
+        "役传",
+        "想支",
+        "持他",
+        "支持",
+        "新浪",
+        "新闻",
+        "早晨",
+        "更想",
+        "比起",
+        "浪新",
+        "的早",
+        "罗刷",
+        "起退",
+        "退役"
+      ],
+      "concepts": [],
+      "first_seen": "Tue, 29 Dec 2026 03:36:21 +0000",
+      "id": "5399859c1fdc5c70d9",
+      "person": "梅西",
+      "published": "Tue, 29 Dec 2026 00:53:00 +0000",
+      "reports": [
+        {
+          "key": "5399859c1fdc5c70d9",
+          "phase": "突发事件",
+          "published": "Tue, 29 Dec 2026 00:53:00 +0000",
+          "publisher": "sina.cn",
+          "rumor": true,
+          "source": "新浪网",
+          "stage": "突发事件",
+          "trusted": false,
+          "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE04OGZCcmpwNlBqekJtWTlVZ18yUFRfZDVlNmZnSkxnX0pDVXdNbGJZSndHX3piVG01Vi1GTUpHblZ6cTRpRHNZbjZXamo3bDhSZlNfM0RVUmFwZjhEOC0xRmVhcw?oc=5"
+        }
+      ],
+      "stages": []
+    },
+    {
+      "anchors": [
+        "不都",
+        "了吗",
+        "伟大",
+        "你压",
+        "别奖",
+        "力了",
+        "压力",
+        "吓死",
+        "大家",
+        "大特",
+        "奖最",
+        "奖杯",
+        "家吓",
+        "役了",
+        "快退",
+        "我和",
+        "最伟",
+        "杯镶",
+        "死了",
+        "水晶",
+        "特别",
+        "环足",
+        "给你",
+        "罗奖",
+        "罗获",
+        "罗说",
+        "获环",
+        "说大",
+        "说我",
+        "谁给",
+        "足奖",
+        "退役",
+        "都说",
+        "颗水"
+      ],
+      "concepts": [],
+      "first_seen": "Tue, 29 Dec 2026 03:36:21 +0000",
+      "id": "aff8dd492970c7720f",
+      "person": "梅西",
+      "published": "Tue, 29 Dec 2026 01:05:00 +0000",
+      "reports": [
+        {
+          "key": "aff8dd492970c7720f",
+          "phase": "突发事件",
+          "published": "Tue, 29 Dec 2026 01:05:00 +0000",
+          "publisher": "sina.cn",
+          "rumor": false,
+          "source": "新浪网",
+          "stage": "突发事件",
+          "trusted": false,
+          "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE8wWTFnVGExMUhmRzgwNkEtdjZKWGtwQjkzaEktUTlIdW96R05uUzNSU1VkT2dRbU9MaEdqYUUyeThJOGV0SWUtb1dhMDJ0VlBtMDduNE13bUNmNnQxVmp1Tkxubw?oc=5"
+        }
+      ],
+      "stages": []
+    },
+    {
+      "anchors": [
+        "亚马",
+        "人很",
+        "代人",
+        "代表",
+        "发言",
+        "在环",
+        "奖发",
+        "尔代",
+        "就要",
+        "己与",
+        "很快",
+        "快就",
+        "提到",
+        "时提",
+        "未来",
+        "环足",
+        "罗在",
+        "自己",
+        "表未",
+        "要退",
+        "言时",
+        "足奖",
+        "这代",
+        "退役",
+        "马尔"
+      ],
+      "concepts": [],
+      "first_seen": "Tue, 29 Dec 2026 03:36:21 +0000",
+      "id": "2e1982d68113061e23",
+      "person": "梅西",
+      "published": "Tue, 29 Dec 2026 01:06:18 +0000",
+      "reports": [
+        {
+          "key": "2e1982d68113061e23",
+          "phase": "突发事件",
+          "published": "Tue, 29 Dec 2026 01:06:18 +0000",
+          "publisher": "k.sina.com.cn",
+          "rumor": false,
+          "source": "新浪网",
+          "stage": "突发事件",
+          "trusted": false,
+          "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9zSjNpcmxhYkRoZ3ZmdEhEWllWelVFdEktRmxoU3hQMkpUNzlKOERRMkZrSmI2UjNHa3JnUm1ndlB1TW10N2JWc3NxRUE2OFcyclpUemhKX1BKb2RBVXR3dzVpMEFFcjNPUGVCZEVIbFB3MVE?oc=5"
+        }
+      ],
+      "stages": []
+    },
+    {
+      "anchors": [
+        "一家",
+        "争议",
+        "先生",
+        "合影",
+        "家合",
+        "岁金",
+        "年度",
+        "度最",
+        "无缘",
+        "最佳",
+        "环足",
+        "球先",
+        "生无",
+        "缘环",
+        "罗一",
+        "获年",
+        "足奖",
+        "金球"
+      ],
+      "concepts": [],
+      "first_seen": "Tue, 29 Dec 2026 03:36:21 +0000",
+      "id": "5b3ad1bf77f6426b1a",
+      "person": "姆巴佩",
+      "published": "Tue, 29 Dec 2026 01:50:47 +0000",
+      "reports": [
+        {
+          "key": "5b3ad1bf77f6426b1a",
+          "phase": "争议线索",
+          "published": "Tue, 29 Dec 2026 01:50:47 +0000",
+          "publisher": "m.sohu.com",
+          "rumor": false,
+          "source": "搜狐网",
+          "stage": "争议线索",
+          "trusted": false,
+          "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOYmdiRjA5Z0VOeldCemRVNnVUVWpyb1BERXdHbUFrTmx6dkZSVm5CSWwtcWFVUFFXQ0RWVW9iZWVTUnRzc0VxMVZnX29ZaWgyNHduU2tBWm9ESUNXRjgtck5Ec1Rsa1dreDY1dFdub0NlWVFPa1pYSGsyaUVYbVBUSWNfU0p1Z2Z2YUF6aQ?oc=5"
+        }
+      ],
+      "stages": []
+    },
+    {
+      "anchors": [
+        "个环",
+        "他再",
+        "再进",
+        "再退",
+        "到手",
+        "却让",
+        "奖到",
+        "妻子",
+        "子却",
+        "新浪",
+        "新闻",
+        "浪新",
+        "王霜",
+        "环足",
+        "球再",
+        "罗第",
+        "让他",
+        "足奖",
+        "退役"
+      ],
+      "concepts": [],
+      "first_seen": "Tue, 29 Dec 2026 03:36:21 +0000",
+      "id": "349d85e8e7a3a8a190",
+      "person": "梅西",
+      "published": "Tue, 29 Dec 2026 01:57:00 +0000",
+      "reports": [
+        {
+          "key": "349d85e8e7a3a8a190",
+          "phase": "突发事件",
+          "published": "Tue, 29 Dec 2026 01:57:00 +0000",
+          "publisher": "sina.cn",
+          "rumor": false,
+          "source": "新浪网",
+          "stage": "突发事件",
+          "trusted": false,
+          "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1lbHBPbkFSbnRrMDJCYlpmbTBxbHl6WUJOS2M0aVE2QzVhTEJjM244NU9CX0E0cElpQTRreE5UMDVoZ3B3RWhucTVJOW1hQ2xwWHVpeC1VT2NKNHlpZ1ZnSlh2Yw?oc=5"
+        }
+      ],
+      "stages": []
+    },
+    {
+      "anchors": [
+        "delivers",
+        "deserves",
+        "don",
+        "harsh",
+        "teammate",
+        "think",
+        "verdict"
+      ],
+      "concepts": [],
+      "first_seen": "Tue, 29 Dec 2026 03:36:21 +0000",
+      "id": "b81e6741a4ba28d5cb",
+      "person": "詹姆斯",
+      "published": "Tue, 29 Dec 2026 02:01:00 +0000",
+      "reports": [
+        {
+          "key": "b81e6741a4ba28d5cb",
+          "phase": "法律进展:判决",
+          "published": "Tue, 29 Dec 2026 02:01:00 +0000",
+          "publisher": "essentiallysports.com",
+          "rumor": false,
+          "source": "EssentiallySports",
+          "stage": "法律进展",
+          "trusted": false,
+          "url": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxPQUJTN2N5X05MOGNscFNRSlRHUHR2NDVqR0VyRmRxUVRMaGtHUDZHWlRObFZ5UGlmUnNzbzhrekRFbGwzYVJWNy1nVXFjclVJdXhMVjVKQUVJQm1fVjZDREpXVHFjQlJTYllZdVY3YlFpZk5kSlhObmhBWjdtdmlxY1BDRHdyVERBZm5hbE0zdWJBTUREalZoREhLMW8yREVVeFV2alZ5MUZJYWhmb0VJSUFKdk94V25fVEN4TE5QbnhxYm03bG9qRExKOExELW1iaW5takxUMkVNc2t6ZjFCRDYtcHFjckh4Q2dOZHBWTGU0UmRLSXRuU3ZDeU16dw?oc=5"
+        }
+      ],
+      "stages": []
+    },
+    {
+      "anchors": [
+        "一代",
+        "于自",
+        "代球",
+        "出属",
+        "员很",
+        "员走",
+        "在环",
+        "奖时",
+        "奖领",
+        "就要",
+        "属于",
+        "己和",
+        "己的",
+        "希望",
+        "役了",
+        "很快",
+        "快就",
+        "新一",
+        "时谈",
+        "望新",
+        "环球",
+        "球员",
+        "球奖",
+        "球足",
+        "的路",
+        "罗在",
+        "自己",
+        "要退",
+        "谈到",
+        "走出",
+        "足球",
+        "这一",
+        "退役",
+        "领奖"
+      ],
+      "concepts": [],
+      "first_seen": "Tue, 29 Dec 2026 03:36:21 +0000",
+      "id": "0e8248b1239fc00078",
+      "person": "梅西",
+      "published": "Tue, 29 Dec 2026 02:03:00 +0000",
+      "reports": [
+        {
+          "key": "0e8248b1239fc00078",
+          "phase": "突发事件",
+          "published": "Tue, 29 Dec 2026 02:03:00 +0000",
+          "publisher": "sina.cn",
+          "rumor": false,
+          "source": "新浪网",
+          "stage": "突发事件",
+          "trusted": false,
+          "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE83ZTB5QkZUbGpiYzdjaGVBR0dKc1psckwxbHRELWNDc1BzZ2JjM0dMVkRzLUVzV1VBdm9SNnBUN3BDMkh1ZjRNeFFESWVvYWxiQXdfazNwaVAzMkNuOEJySFdxUQ?oc=5"
+        }
+      ],
+      "stages": []
+    },
+    {
+      "anchors": [
+        "人的",
+        "佳照",
+        "停止",
+        "其实",
+        "几张",
+        "十佳",
+        "单人",
+        "吁各",
+        "各国",
+        "呼吁",
+        "国领",
+        "图都",
+        "坛十",
+        "好几",
+        "好图",
+        "年度",
+        "度足",
+        "役了",
+        "快退",
+        "我和",
+        "战争",
+        "有好",
+        "止战",
+        "照片",
+        "的好",
+        "罗单",
+        "罗呼",
+        "罗说",
+        "袖停",
+        "说我",
+        "足坛",
+        "退役",
+        "都有",
+        "领袖"
+      ],
+      "concepts": [],
+      "first_seen": "Tue, 29 Dec 2026 03:36:21 +0000",
+      "id": "30bba09e9669b61c4a",
+      "person": "梅西",
+      "published": "Tue, 29 Dec 2026 02:08:00 +0000",
+      "reports": [
+        {
+          "key": "30bba09e9669b61c4a",
+          "phase": "突发事件",
+          "published": "Tue, 29 Dec 2026 02:08:00 +0000",
+          "publisher": "sina.cn",
+          "rumor": false,
+          "source": "新浪网",
+          "stage": "突发事件",
+          "trusted": false,
+          "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5BSjhWRkQtZlZQUVdGMkNGRGhfY0YtN0pKd3BaYjlzOV81UFh4WFBsZG8yS2pORDVSMmF1UXhWblhpQVdfSl85d09Bb2RFckhWcXZMaW9sbzVicHJRWU80MVY3dw?oc=5"
+        }
+      ],
+      "stages": []
+    },
+    {
+      "anchors": [
+        "marries",
+        "music",
+        "sheeran"
+      ],
+      "concepts": [],
+      "first_seen": "Tue, 29 Dec 2026 03:36:21 +0000",
+      "id": "c5a98bbf1e430487ad",
+      "person": "泰勒斯威夫特",
+      "published": "Tue, 29 Dec 2026 02:45:51 +0000",
+      "reports": [
+        {
+          "key": "c5a98bbf1e430487ad",
+          "phase": "争议线索",
+          "published": "Tue, 29 Dec 2026 02:45:51 +0000",
+          "publisher": "irishnews.com",
+          "rumor": false,
+          "source": "The Irish News",
+          "stage": "争议线索",
+          "trusted": false,
+          "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNeUNGb1paVnJma3FqTV9iTXEzMjhWamF4NzBOcl9WejBLNkxHSkZtT2QzRl9PaWVQVWJxdElGdHBHNVprUGhVTDFYNGMtQ003bDlDMGRjMEZ2UVhORHZQaUJCVVkwSE9ldkFmdkJVX1FVM2ZESEo1Wm9fdTJuTTExVHA2ZF9sM1hKUjN3WGxBM3NNTTJHTm9rX01EZzE0WlNnRkNhNEF3STVTdXhEZWNLS242dWpKR0FCY0cyb25oTE9NVWVTdjQ0eVprbnVXNFE?oc=5"
+        }
+      ],
+      "stages": []
+    },
+    {
+      "anchors": [
+        "bought",
+        "day",
+        "down",
+        "durant",
+        "gain",
+        "here",
+        "irs",
+        "just",
+        "kept",
+        "kevin",
+        "lebron",
+        "life",
+        "million",
+        "nike",
+        "old",
+        "peak",
+        "sees",
+        "shares",
+        "signed",
+        "still",
+        "who",
+        "year"
+      ],
+      "concepts": [
+        "nike"
+      ],
+      "first_seen": "Tue, 29 Dec 2026 03:36:21 +0000",
+      "id": "f9d76cbd5d644525ce",
+      "person": "詹姆斯",
+      "published": "Tue, 29 Dec 2026 02:47:00 +0000",
+      "reports": [
+        {
+          "key": "f9d76cbd5d644525ce",
+          "phase": "品牌解约",
+          "published": "Tue, 29 Dec 2026 02:47:00 +0000",
+          "publisher": "247wallst.com",
+          "rumor": false,
+          "source": "24/7 Wall St.",
+          "stage": "品牌解约",
+          "trusted": false,
+          "url": "https://news.google.com/rss/articles/CBMi2gJBVV95cUxOb1hIM3RzVW90SFR6ckpFaUMxWE5KcXdLN3N5UUVsNFdOM1FtelpLM29NVURydEc3OGQwbjFEOTl5M28zLWxVZlBZb1ZhaHV3UnFPN2JjbE1FMzJnTmVnWmJCTE1yMjZ1bjBzalE2WmpiYlhNa2dZeFNDTkFjQ0lkMWN4aXZSZmxEQTFhdFM2ajg4WjBFX1EwUWVhang0eHQ2X1VxcXBfZFV2SWhWZy1pN3NBSnB6eVdQVWw4bzlPQ2VMb3dpMWtJY0ZIMm05TW1LU0VLRFZra01LZWlXR3YxczRlYUpLOXhBcUt1bDBIOVRHTDhPZnNPc3ladnhfRUxINGpja1EwZ3dRbHRJX0J6eFM1aVdIYnlfRjhENWFoMEU0WUV3RXY0d25OV2dSVmZtUjNxMFRvMlF2dUxCLXhncnZTTm5LbEJwazFsTktHNEN5TUczbFFBV2l3?oc=5"
+        }
+      ],
+      "stages": []
+    },
+    {
+      "anchors": [
+        "future",
+        "heirs",
+        "messi",
+        "names",
+        "nears",
+        "retirement",
+        "ronaldo",
+        "yamal"
+      ],
+      "concepts": [],
+      "first_seen": "Tue, 29 Dec 2026 03:36:21 +0000",
+      "id": "eff38d2c0df84fe930",
+      "person": "姆巴佩",
+      "published": "Tue, 29 Dec 2026 03:00:23 +0000",
+      "reports": [
+        {
+          "key": "eff38d2c0df84fe930",
+          "phase": "突发事件",
+          "published": "Tue, 29 Dec 2026 03:00:23 +0000",
+          "publisher": "english.mathrubhumi.com",
+          "rumor": false,
+          "source": "Mathrubhumi English",
+          "stage": "突发事件",
+          "trusted": false,
+          "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxONmpGdFRIcWJCZ1BZYXl6R1B4VUpzU0VOYnNrbHl0QzJBdU56cTBLRDlVVXRsODZNWXktZDlMZTNKTmxPUVk5dUJNUnRaSC1fN0lHMXV6M3J5Ukd5WjhEd0pRRGtUbnpvdjhlQlRDSktSQVVpUk1ydmhIR2M2LUhsV2JCZnlPeFVNM19hdHgzVWRnVnFJVzZUSy1GX2hwWFVsc3lLaWEzNUZqSURRYXBFWDVNa2JXaDBNTmtfZFFCc1ZlNnduTjV1eERzVGptTHBoVEQ2V3BkSFl6TnNoOTlqTnU4TC1TNXloa3Fr0gHwAUFVX3lxTE9qSFNqY0QwMXUxUUUwdzBNWG9Cck5KWkU2Y0d5VU51cGJ3VjBvUklSXzVhellsR2M0N1hDTS1RSjdtclZqQU9nNEEwWUUwUDZCNWNEdmxKSGtING5WT2dkQU5UOTQ5bXh2SndRUTdTcUUxMDJmbC1fdndhQ2N1RUszcHlEY1dHZzA3dkREM3hNVW5qb1psdjN4dFR5ZGp0NjlHSW5PckNXbDNqcjBsMjItbmNhdE9RN0t3Tkw2RmNPRk84RUhhbmtjSzJCdFNvVWZSTnNJX2g5WmlTN21WREI2bUF1Z0tibl84OFhCbDNnRQ?oc=5"
+        }
+      ],
+      "stages": []
+    },
+    {
+      "anchors": [
+        "伟大",
+        "别奖",
+        "后或",
+        "大特",
+        "奖最",
+        "或退",
+        "最伟",
+        "特别",
+        "环足",
+        "球后",
+        "获环",
+        "足奖",
+        "退役"
+      ],
+      "concepts": [],
+      "first_seen": "Tue, 29 Dec 2026 03:36:21 +0000",
+      "id": "77c3daccb077d320a6",
+      "person": "C罗",
+      "published": "Tue, 29 Dec 2026 03:20:35 +0000",
+      "reports": [
+        {
+          "key": "77c3daccb077d320a6",
+          "phase": "突发事件",
+          "published": "Tue, 29 Dec 2026 03:20:35 +0000",
+          "publisher": "k.sina.com.cn",
+          "rumor": false,
+          "source": "新浪网",
+          "stage": "突发事件",
+          "trusted": false,
+          "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBTMGRGWXdvV3d3eWs1VTIzQTV2ZXRfaUlGZjZPN1d2andsNlo2aU5zUUpsNGpxZDB1RlpQUFpaY0J0dnNSLTVhMkk3LWdVOVhjYVg5ampwc1BKbDd6Njg5MWVkSXNGdXZXYTNfRy1Dei04cUk?oc=5"
+        }
+      ],
+      "stages": []
     }
   ],
   "initialized": true,
-  "last_run": "Mon, 28 Dec 2026 20:58:23 +0000",
+  "last_run": "Tue, 29 Dec 2026 03:36:21 +0000",
   "seen": [
     "03038cc5992eba28c0",
     "0a15cae305063cf406",
