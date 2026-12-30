@@ -2,69 +2,6 @@
   "events": [
     {
       "anchors": [
-        "cardiac",
-        "dies",
-        "found"
-      ],
-      "concepts": [],
-      "first_seen": "Sun, 27 Dec 2026 19:16:29 +0000",
-      "id": "bf3d0cfe591486cc55",
-      "person": "Hayden Panettiere",
-      "published": "Sun, 27 Dec 2026 16:39:13 +0000",
-      "reports": [
-        {
-          "key": "bf3d0cfe591486cc55",
-          "phase": "法律进展:被捕",
-          "published": "Sun, 27 Dec 2026 16:39:13 +0000",
-          "publisher": "abcnews.com",
-          "rumor": false,
-          "source": "ABC News - Breaking News, Latest News and Videos",
-          "stage": "法律进展",
-          "trusted": false,
-          "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9zSjV5eGxNbk1wWUlEX0trWENkcE90aUtQQ3c2YVVXT05lbHJFYjB3bjd6NVFXM2Y5YnloR2JhaFRUUjl1Ym13MEozamxLeWhuNnlkUzFPaS1DdEgySlZHNUEyc1ZrMWZSMUdpRDJOUzRpMEVrOWfSAXtBVV95cUxOa0lEdXdRSVBuaS1vazlmNXhzeTVuSGhnVXpxdDNGTFJEYTc4cEpGeEJEREw0by00M185SzEyeXZERlU5RnJIbnREZ1RsV0tmNnRpTmtPM3NLblBiS1ZtYndUbGNybDZGdjVrR0dRMlRhbXZ3cFhxT2c0Qms?oc=5"
-        }
-      ],
-      "stages": []
-    },
-    {
-      "anchors": [
-        "ipo",
-        "spacex",
-        "万亿",
-        "争议",
-        "亿美",
-        "估值",
-        "值豪",
-        "元估",
-        "发射",
-        "射与",
-        "星舰",
-        "美元",
-        "舰发",
-        "豪赌"
-      ],
-      "concepts": [],
-      "first_seen": "Sun, 27 Dec 2026 19:16:29 +0000",
-      "id": "98d1d3f10c212d6b93",
-      "person": "马斯克",
-      "published": "Sun, 27 Dec 2026 18:39:07 +0000",
-      "reports": [
-        {
-          "key": "98d1d3f10c212d6b93",
-          "phase": "争议线索",
-          "published": "Sun, 27 Dec 2026 18:39:07 +0000",
-          "publisher": "k.sina.com.cn",
-          "rumor": false,
-          "source": "新浪网",
-          "stage": "争议线索",
-          "trusted": false,
-          "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQQ3V0MnNjMk11ck1pNEJPLVR1Wmo1V1JpMmp1bDRHOXo1NUtSbkJPVUtUc292Z3BaUlBUZFg5Q1VfOHBFc2k0aEUtODZLeXFzUHQwS243NWxZOFJvSks4Nmd3eVlLVm1UNVFxZmU5djNhTl81dUxIQ09UR1BxeWh6SEYwaw?oc=5"
-        }
-      ],
-      "stages": []
-    },
-    {
-      "anchors": [
         "ers",
         "game",
         "lakers",
@@ -2049,6 +1986,17 @@
           "stage": "公开回应",
           "trusted": false,
           "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQRVRtTF95U3ZlZDNQa1BMV2VoSi1xNGZCMTh0ekR0SzZEQzQ4dkRkM2JSYmtjVWFSdUNNRDZpakkxYm1oRVBYMS1Xc0VybXZ6RS16aXpsQ1NEU3FJeGNZWGhMQnRWTEtNOFhCcHFMdkcyQjJxS1htSjJXa3h1RUo0Zzl5ZWFXUjN6ZF9HSXJjZzR0b1dFQUkyaGl5bTU0N0xlbGE4dmFfUko3QldSZzl2dDJfNFBDUjQ1TXc?oc=5"
+        },
+        {
+          "key": "5228d27a9129744322",
+          "phase": "公开回应",
+          "published": "Wed, 30 Dec 2026 16:19:25 +0000",
+          "publisher": "finance.yahoo.com",
+          "rumor": false,
+          "source": "Yahoo Finance",
+          "stage": "公开回应",
+          "trusted": false,
+          "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOOUstbVpDRnZYUlJZbHZsTkNLd3lQV09qcGpuZDBSa1l6NlV0RVF6QUE4a3VRTnRFLTIyLXJTLTR4QkF6WVhHOTFpY3BQVDBJS2F0UHJFY1VGR0pNSGx5a0xsNG9pb3JWWTZfUkg1UFdQTnJJYlBlekJiTDRDc3VjNWRqTHpXRWhoU1NlSTgzbENXMU1nWnBJ?oc=5"
         }
       ],
       "stages": []
@@ -2848,10 +2796,307 @@
         }
       ],
       "stages": []
+    },
+    {
+      "anchors": [
+        "仅剩",
+        "千球",
+        "子看",
+        "年距",
+        "役的",
+        "数领",
+        "日子",
+        "来越",
+        "球仅",
+        "球数",
+        "的日",
+        "看来",
+        "越来",
+        "越近",
+        "距千",
+        "近了",
+        "进球",
+        "退役",
+        "领先"
+      ],
+      "concepts": [],
+      "first_seen": "Wed, 30 Dec 2026 21:25:22 +0000",
+      "id": "bcf436bb5c5fad5dd7",
+      "person": "梅西",
+      "published": "Wed, 30 Dec 2026 15:13:00 +0000",
+      "reports": [
+        {
+          "key": "bcf436bb5c5fad5dd7",
+          "phase": "突发事件",
+          "published": "Wed, 30 Dec 2026 15:13:00 +0000",
+          "publisher": "sina.cn",
+          "rumor": false,
+          "source": "新浪网",
+          "stage": "突发事件",
+          "trusted": false,
+          "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5oT281U0xQbmlYaUJKQkhIajI5d1ZWUHh2YlpoWUtHb3hVZ0l2VWdkZzFRSlFMZXphUVVIQXozbWl2TmhxRlExS3hhMUR5WnhpbDZIcTItcFBuT2RxcTV6TTB5bw?oc=5"
+        }
+      ],
+      "stages": []
+    },
+    {
+      "anchors": [
+        "anthropic",
+        "grok",
+        "spacex",
+        "久切",
+        "关员",
+        "切断",
+        "利用",
+        "员工",
+        "型训",
+        "封禁",
+        "工被",
+        "断访",
+        "曝利",
+        "权限",
+        "模型",
+        "永久",
+        "相关",
+        "被曝",
+        "被永",
+        "训练",
+        "访问",
+        "遭封",
+        "问权"
+      ],
+      "concepts": [],
+      "first_seen": "Wed, 30 Dec 2026 21:25:22 +0000",
+      "id": "11ffb81b52298e7c8c",
+      "person": "马斯克",
+      "published": "Wed, 30 Dec 2026 15:38:16 +0000",
+      "reports": [
+        {
+          "key": "11ffb81b52298e7c8c",
+          "phase": "突发事件",
+          "published": "Wed, 30 Dec 2026 15:38:16 +0000",
+          "publisher": "emwap.eastmoney.com",
+          "rumor": false,
+          "source": "东方财富",
+          "stage": "突发事件",
+          "trusted": false,
+          "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE84Tlg3U3FhMDZ4NUVkOS1USUVsVGZtRkVqUGtXcTRmMkctU1l6NjRHb3BQTlVqeldoNGdmYk9lRnhaMExjUk9NcmJ6TEhwUDM1eUlENENZYVNGY1dnSjAwODlxRQ?oc=5"
+        }
+      ],
+      "stages": []
+    },
+    {
+      "anchors": [
+        "good",
+        "inter",
+        "lionel",
+        "luis",
+        "miami",
+        "receives",
+        "retirement",
+        "rumors",
+        "suarez"
+      ],
+      "concepts": [],
+      "first_seen": "Wed, 30 Dec 2026 21:25:22 +0000",
+      "id": "bdc00e654dbf332615",
+      "person": "梅西",
+      "published": "Wed, 30 Dec 2026 15:52:23 +0000",
+      "reports": [
+        {
+          "key": "bdc00e654dbf332615",
+          "phase": "突发事件",
+          "published": "Wed, 30 Dec 2026 15:52:23 +0000",
+          "publisher": "bolavip.com",
+          "rumor": true,
+          "source": "Bolavip US",
+          "stage": "突发事件",
+          "trusted": false,
+          "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPcEFndDFRYi1JZ1ltMXBXT29rNm12OXdOMlFqWDY5b0JQOEMxMHROYWd6VFhmQkxlczRmV202d0xqTlAtcFZjYncxNG1raVdzZWl6Nkx5eThCRGJmVTdQc21OYWhHX3phXzNfb29IcTdKblNreFBqRlh0Y294c0pMX1hRZ21IaHo1NnJoTUJwbGJkQVl6WVhMOUpqQ1Z4a2JaSldVd2E0RGI0TW4xQ25zM3c2Vk9GWnJMQTdHR20yNDVRRnPSAcgBQVVfeXFMTVo1RjN4bjBCY2RmaDJIYlB6cjJPYzczckVHSEZpajh4UDhOQUhVMW4yS1YyWlhaa0l0MFg0TEFWbGZfSFpmY0NtYlJyRU5aUlExejlMUlVPLTVjaFo5bnpqUzdHaXJORDRCMWFONU91VTdTQWpzZHBqakJIMmw4ckdBbmRLT3BwUWlsVWx0SEZxRVczU0JPTmZpajU5b2xOcmlIR1NFOHMxMTB5bEw3Yk1vOGljNk9ucE9KVEtYQm5yN2gwUnlSRGc?oc=5"
+        }
+      ],
+      "stages": []
+    },
+    {
+      "anchors": [
+        "concert",
+        "hunt",
+        "lagos",
+        "live",
+        "organiser",
+        "police",
+        "riot"
+      ],
+      "concepts": [],
+      "first_seen": "Wed, 30 Dec 2026 21:25:22 +0000",
+      "id": "1777f081a66b6df377",
+      "person": "Over Deadly Swaguu",
+      "published": "Wed, 30 Dec 2026 17:15:00 +0000",
+      "reports": [
+        {
+          "key": "1777f081a66b6df377",
+          "phase": "法律进展:被捕",
+          "published": "Wed, 30 Dec 2026 17:15:00 +0000",
+          "publisher": "ng.headtopics.com",
+          "rumor": false,
+          "source": "Head Topics",
+          "stage": "法律进展",
+          "trusted": false,
+          "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOcC1zQlkxR2VyLU9DSHg2NGdnVjktd2plc29OYXIwcWVYb2VSVWZPY2c0QVhGNGdjYnBkdmdNTDhDakFHOUpKdE84NGlyN0NVU2k0YzdwQk9sVVNLZDBza09fVndhVEI5LXk3YWRsU0tISXNPWWFxa29jUkh1VGtkT3R1bFlBQndOSFFseXZyS04ta0ZqdWVZSHVB?oc=5"
+        }
+      ],
+      "stages": []
+    },
+    {
+      "anchors": [
+        "买球",
+        "必选",
+        "收购",
+        "是玩",
+        "曼联",
+        "曾澄",
+        "清收",
+        "澄清",
+        "玩笑",
+        "球队",
+        "称若",
+        "若买",
+        "购是",
+        "选曼",
+        "队必"
+      ],
+      "concepts": [],
+      "first_seen": "Wed, 30 Dec 2026 21:25:22 +0000",
+      "id": "8ac2f8ca7d577c70db",
+      "person": "马斯克",
+      "published": "Wed, 30 Dec 2026 18:44:36 +0000",
+      "reports": [
+        {
+          "key": "8ac2f8ca7d577c70db",
+          "phase": "公开回应",
+          "published": "Wed, 30 Dec 2026 18:44:36 +0000",
+          "publisher": "k.sina.com.cn",
+          "rumor": false,
+          "source": "新浪网",
+          "stage": "公开回应",
+          "trusted": false,
+          "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE12VlVsN25obW5vYjMzTktZQ0VicjhSUHEwVjVBTF9LQmVXeDJ5YlJrRUd2QmVyUk1ZQ3RyaTU4eno5eUstRVlhTWJPOExRYnlzbVowUWVFU1l2dUtwSDFQenlleEtsTGYtMWh2aVVrZThsdw?oc=5"
+        }
+      ],
+      "stages": []
+    },
+    {
+      "anchors": [
+        "anthropic",
+        "tesla",
+        "争议",
+        "作协",
+        "前双",
+        "协议",
+        "双方",
+        "发生",
+        "合作",
+        "因数",
+        "披露",
+        "据问",
+        "数据",
+        "方曾",
+        "曾因",
+        "期合",
+        "此前",
+        "生争",
+        "的长",
+        "长期",
+        "问题",
+        "题发"
+      ],
+      "concepts": [],
+      "first_seen": "Wed, 30 Dec 2026 21:25:22 +0000",
+      "id": "c3ed416f5186a3eb62",
+      "person": "马斯克",
+      "published": "Wed, 30 Dec 2026 19:21:01 +0000",
+      "reports": [
+        {
+          "key": "c3ed416f5186a3eb62",
+          "phase": "争议线索",
+          "published": "Wed, 30 Dec 2026 19:21:01 +0000",
+          "publisher": "unite.ai",
+          "rumor": false,
+          "source": "Unite.AI",
+          "stage": "争议线索",
+          "trusted": false,
+          "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQUGcxa2M3ZmZkdjhxXzA1eXZlSW9TVjR0R2xYenpaYkZkV0RkSER0SFhBMGQ1Mi1xSElCaDREaTY1bTF0d2h4X0ZSRTd0YmRORUVBRW9aRmlyTXFHaExXTTV6bG16ZzdyRzh5a1hTVkx5OGlFOVlvVzJFcnROLVI0UTJjby1WeUdSOTdzdG1jYlM5bnVwbVE?oc=5"
+        }
+      ],
+      "stages": []
+    },
+    {
+      "anchors": [
+        "caught",
+        "claude",
+        "got",
+        "grok",
+        "make",
+        "smarter",
+        "spacex",
+        "using"
+      ],
+      "concepts": [],
+      "first_seen": "Wed, 30 Dec 2026 21:25:22 +0000",
+      "id": "6ce5463fcaaaf81c3d",
+      "person": "马斯克",
+      "published": "Wed, 30 Dec 2026 19:48:53 +0000",
+      "reports": [
+        {
+          "key": "6ce5463fcaaaf81c3d",
+          "phase": "公开回应",
+          "published": "Wed, 30 Dec 2026 19:48:53 +0000",
+          "publisher": "ibtimes.com",
+          "rumor": true,
+          "source": "International Business Times",
+          "stage": "公开回应",
+          "trusted": false,
+          "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5kd01CRW9yZ1hDbUNxVGlKY210bFlFbExIeUkzc1QyclFqSUpFd3FlclIyQWs4MG5CMzdrWnFKZ1l6aHJJRTZpdGprMFRkNVNib2R2cU5CMnFHakJXcWpHd21tdF8weDFhb2lQVUVTOE5UZkRKVW91a3QzUQ?oc=5"
+        }
+      ],
+      "stages": []
+    },
+    {
+      "anchors": [
+        "advice",
+        "finance",
+        "grilling",
+        "huang",
+        "jensen",
+        "quotes",
+        "retirement",
+        "senate",
+        "stuck",
+        "these"
+      ],
+      "concepts": [],
+      "first_seen": "Wed, 30 Dec 2026 21:25:22 +0000",
+      "id": "2d5f19a77ff538bbee",
+      "person": "马斯克",
+      "published": "Wed, 30 Dec 2026 20:32:02 +0000",
+      "reports": [
+        {
+          "key": "2d5f19a77ff538bbee",
+          "phase": "突发事件",
+          "published": "Wed, 30 Dec 2026 20:32:02 +0000",
+          "publisher": "ca.finance.yahoo.com",
+          "rumor": false,
+          "source": "Yahoo! Finance Canada",
+          "stage": "突发事件",
+          "trusted": false,
+          "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPdEZYbDNxTDM0SHhTdWxHSHBYYTJxUUxaNF9JTmtpVVVYdkdMRGhuZ05WTHlDS1ZLWTlaeER2bmNUbmlYODJuclVLR0U5N1U4UC1rNDQ2OWFzTWxyN3hGZmJwUmFQbVFBdW5Pa3JzcEE1eU9yYWRDS29GWHd0YnJEZ2hLUU1FN0RX?oc=5"
+        }
+      ],
+      "stages": []
     }
   ],
   "initialized": true,
-  "last_run": "Wed, 30 Dec 2026 15:12:19 +0000",
+  "last_run": "Wed, 30 Dec 2026 21:25:22 +0000",
   "seen": [
     "03038cc5992eba28c0",
     "0a15cae305063cf406",
