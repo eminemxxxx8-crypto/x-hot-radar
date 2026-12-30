@@ -2,118 +2,6 @@
   "events": [
     {
       "anchors": [
-        "akashvani",
-        "announces",
-        "football",
-        "international",
-        "retirement"
-      ],
-      "concepts": [],
-      "first_seen": "Sat, 26 Dec 2026 22:14:52 +0000",
-      "id": "7fadbc1786591b12d1",
-      "person": "C罗",
-      "published": "Sat, 26 Dec 2026 14:13:24 +0000",
-      "reports": [
-        {
-          "key": "7fadbc1786591b12d1",
-          "phase": "突发事件",
-          "published": "Sat, 26 Dec 2026 14:13:24 +0000",
-          "publisher": "newsonair.gov.in",
-          "rumor": false,
-          "source": "News On AIR",
-          "stage": "突发事件",
-          "trusted": false,
-          "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOdkFuNzlTWlRtLS1IOXF0UVJxSkxHbU5HSDFETXNkZk5ZQ1dZYjQyZDZuSGJBX1dLQnJMUV82U1lPbnZkeV9CWXZ6dkFFdko3RlhEN3BOSFJzVXRzNDR4bnVFODRpdzJORXpUWjEzWU5kbktqVXpkRWZJMVc2RFVxR2VPWHFJbmF5VkE?oc=5"
-        }
-      ],
-      "stages": []
-    },
-    {
-      "anchors": [
-        "atmosphere",
-        "before",
-        "costa",
-        "diogo",
-        "explosive",
-        "fallout",
-        "heavy",
-        "jesus",
-        "jorge",
-        "legend",
-        "lid",
-        "lifts",
-        "madrid",
-        "man",
-        "portugal",
-        "real",
-        "retirement",
-        "shock",
-        "utd"
-      ],
-      "concepts": [],
-      "first_seen": "Sat, 26 Dec 2026 22:14:52 +0000",
-      "id": "b1f0d31f43aec38721",
-      "person": "C罗",
-      "published": "Sat, 26 Dec 2026 18:59:07 +0000",
-      "reports": [
-        {
-          "key": "b1f0d31f43aec38721",
-          "phase": "突发事件",
-          "published": "Sat, 26 Dec 2026 18:59:07 +0000",
-          "publisher": "goal.com",
-          "rumor": false,
-          "source": "Goal.com",
-          "stage": "突发事件",
-          "trusted": false,
-          "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPalRhLTNSMUdYOUpXbThMdlV3T0Z1NGhfNnN6aDRZRHY4YUdjSU11a1hJSktrX2oycGZRSmZkTTBMWlNJWm9xdWkyTW5Rc2tfSWdnTFBrcWZ1QXlLSG0xRERkQ05EMmpvWWhUZmc0UjQtY2l5YlQ2bTJZVG1XcFRZcFVrd1pBUFhlbXRmTHIya2NVal9pSjR3Qmw0cFMzVUIwcm5CXzI2dFRCN2ZpNlpLaG1hWQ?oc=5"
-        },
-        {
-          "key": "f9417a7074d4b66dd9",
-          "phase": "突发事件",
-          "published": "Sun, 27 Dec 2026 14:11:22 +0000",
-          "publisher": "yen.com.gh",
-          "rumor": false,
-          "source": "Yen News",
-          "stage": "突发事件",
-          "trusted": false,
-          "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQb3NYM1BsOWlUeVhlZ1JLM09vYl9udGtDeTdWaTFHSC1yLV80NTVFdTFIdGRaa0p5bEp6ZHp4dWNfbzdmMkNXcUVkbE1DYXNrS1BrbmFpVVZicVQ4UWZLY1dIaEw3MXhiVi0xb2ZiUnB3d1RqMTBCZzFCMlVxSHcxWjU5Z2NveHFWcHZJZzdOSUM4TkRrNjBUd2ZZYVNtYi1jZkJyYWhVeFJicURYTXFLWlA1ZDlZU21fNmNjdGh0SUdFdDYy?oc=5"
-        }
-      ],
-      "stages": []
-    },
-    {
-      "anchors": [
-        "deci",
-        "intent",
-        "nassr",
-        "old",
-        "renewing",
-        "retirement",
-        "reveals",
-        "year"
-      ],
-      "concepts": [],
-      "first_seen": "Sat, 26 Dec 2026 22:14:52 +0000",
-      "id": "84a6d83bb7d0e9d893",
-      "person": "C罗",
-      "published": "Sat, 26 Dec 2026 19:12:00 +0000",
-      "reports": [
-        {
-          "key": "84a6d83bb7d0e9d893",
-          "phase": "突发事件",
-          "published": "Sat, 26 Dec 2026 19:12:00 +0000",
-          "publisher": "timesofindia.indiatimes.com",
-          "rumor": false,
-          "source": "The Times of India",
-          "stage": "突发事件",
-          "trusted": false,
-          "url": "https://news.google.com/rss/articles/CBMiwAJBVV95cUxOSFhuNWMybFQ1YTRJTXlNOXN2X0VYdFV2OHR3bjc3UVBxTW1DRlJnN0F4UFZ5eXN5R0gyOWJZUVdiQXUzajN6NWZERFhQRHVFYWlscUZsOW9GdVB0bWJhNGZjUm9zaEd6MFJlaDBPNWpYUU9WNXJPRTZaYUtDQnlGUVNwMmNjQk5Kd3JkYTk5WGQ3YXdjSURWSGFKdHJ5eEdmZk9jOC1EYmt4ODhwSWxEb2Niajc0dmhleWhsUV9oc1BreGpIbkpVSUc4eXlQY21NVTNQYVNVZ3c4MjRQLXAxdzE5bXgxMk05NEJEVDVaajlkSFVtWUQ1ekl4Z2FCeUpBQ1cySjVPVVBRbnI0NEZXUjFabzJRMDZfeTQwRVhwSkwtRF9GMFpWU2s1ZUlyZFlhWGEyQ2dFYnl4cUE0YjlhbNIBxgJBVV95cUxNdzUwRjQ1LTNkWU9wNEkzaDBrOHRtUE1wQVJWMmJuSEY5U1hrdzdNOTVBVVlON3VtcjFQaGpoRGI0UVNGdjhMNTdVQjE2ZkxKWXl5RXhyUHVJLW1QaFdSNzJFdlpKd252U1Jqb0lGdFUwWkFKV2lfa0FuNnZWZU0yYTQ0Q0haWGVxUWlWY1ZVZG9FMzV1UUdKWUVmM3cyMy1ZX1BJQVZBRE1fdDUtWjFfSU9OVnktcTZhc0ZwRXZuUmlHamZKYWRDZklHRXQycHhxVEV0d1BnTEJUVWxMWnJEblotVmR3NW5MNFlhSmhOLXE2WFp3VU4tS3JQdjljOVpIc3pITlByLWp6Q3NOd2dJOG8tNDlQckxNWC1HbnRkTlE4ay1kM19VMVU0Q2x6c1hLaXBmSjZGOHNFcEpOSlA3a3NRbFJpdw?oc=5"
-        }
-      ],
-      "stages": []
-    },
-    {
-      "anchors": [
         "amazon",
         "another",
         "christmas",
@@ -1479,6 +1367,17 @@
           "stage": "突发事件",
           "trusted": false,
           "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9zSjNpcmxhYkRoZ3ZmdEhEWllWelVFdEktRmxoU3hQMkpUNzlKOERRMkZrSmI2UjNHa3JnUm1ndlB1TW10N2JWc3NxRUE2OFcyclpUemhKX1BKb2RBVXR3dzVpMEFFcjNPUGVCZEVIbFB3MVE?oc=5"
+        },
+        {
+          "key": "bb9ca891b30134b52d",
+          "phase": "突发事件",
+          "published": "Wed, 30 Dec 2026 00:13:57 +0000",
+          "publisher": "k.sina.com.cn",
+          "rumor": false,
+          "source": "新浪网",
+          "stage": "突发事件",
+          "trusted": false,
+          "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE5kQzltVlM0N0dXaTBQb21jWTRySkQ4OHByWXRVMUN4a3JNR2hjQUtTREtoZXNJRFl4blBfWmE4TTRRN3VmclJlNnBPV1h6N1ZRc0t0S2hsaFBfOHFwLUUyeWVTVmsybTZtVXFVWU9WQVJCZw?oc=5"
         }
       ],
       "stages": []
@@ -2436,10 +2335,358 @@
         }
       ],
       "stages": []
+    },
+    {
+      "anchors": [
+        "chiefs",
+        "emerges",
+        "kelce",
+        "personal",
+        "retirement",
+        "speculation",
+        "travis"
+      ],
+      "concepts": [],
+      "first_seen": "Wed, 30 Dec 2026 00:28:40 +0000",
+      "id": "f448e5917dfcf12536",
+      "person": "泰勒斯威夫特",
+      "published": "Tue, 29 Dec 2026 19:00:30 +0000",
+      "reports": [
+        {
+          "key": "f448e5917dfcf12536",
+          "phase": "突发事件",
+          "published": "Tue, 29 Dec 2026 19:00:30 +0000",
+          "publisher": "yahoo.com",
+          "rumor": false,
+          "source": "Yahoo",
+          "stage": "突发事件",
+          "trusted": false,
+          "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPVGtKUS1QNmFLZmJPUDZhZHBHYVB3TmZWSnVaNWNfQUdBN1VHN2lrV1pTc3dWOXdaUjVUS1ltUUhPWWo3a0hTRjJoUTBjRXJFZERadnh6MXc0RF9SbHZPdnBYQW9wbld3RnFONF8tQzlDWjY1Qmk0OEtyaHNOdkNzaVVvNnZzWlN2WHlacHNoOWhrb2dfYlU1c0ZHZ3p1VndOenpHekFzUQ?oc=5"
+        }
+      ],
+      "stages": []
+    },
+    {
+      "anchors": [
+        "admits",
+        "alexis",
+        "allister",
+        "argentina",
+        "enjoy",
+        "hard",
+        "lionel",
+        "liverpool",
+        "mac",
+        "retirement"
+      ],
+      "concepts": [],
+      "first_seen": "Wed, 30 Dec 2026 00:28:40 +0000",
+      "id": "a0352e0b64f04bf422",
+      "person": "梅西",
+      "published": "Tue, 29 Dec 2026 20:46:18 +0000",
+      "reports": [
+        {
+          "key": "a0352e0b64f04bf422",
+          "phase": "突发事件",
+          "published": "Tue, 29 Dec 2026 20:46:18 +0000",
+          "publisher": "worldsoccertalk.com",
+          "rumor": false,
+          "source": "World Soccer Talk",
+          "stage": "突发事件",
+          "trusted": false,
+          "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQQWtGTWMzTm9FVHRkckF2b01idl83WWVmcjcyX1dUZnd5ajlvaGFkMWZIYmNUWXFPbW5zdkFjbjI1MWlBQTZsVU5vZ1NIWkFMdkRnSFlpSDBOLXNaQzZLSWJzSUctaEVLSHUxT3JabzRFY0FJR1hrZWNwdGQzaV9iNExvOWFBeUZncC12XzBWNmVLdzdKZ201Q1RHYXFKQ3gzSjJJWDAwa0NyUDdvRm0wYXlFVGRnRzUxYk5xY2Q2OTRta1NxY1FN0gHLAUFVX3lxTFBIUHlvdTQ5TG5HcklKMVVTZHlZbXhEeDI2WUQ0VTJqQlgwLXNXU0lXMTVGNDI0RGQ2SXV1SU12d0otS283YmxfZzRhazVNc0VpOTV1Z0RwakVFWjE0dVZpXzJ4UTlDb0xSSVNrUkltM2Rjd3l1WEhEREUzbnZHa0FvR2pndTZraldub3BPZEdBYld5S3NBRnhvMTFSNzdFOVdJOS11eW9jNkFVdWQyWXdGQmh4RlhfVmZaV2hUdXZtVHVOc3V0VEV2TEVZ?oc=5"
+        }
+      ],
+      "stages": []
+    },
+    {
+      "anchors": [
+        "address",
+        "ceo",
+        "discounts",
+        "doesn",
+        "else",
+        "everyone",
+        "hardware",
+        "nvidia",
+        "other",
+        "paying",
+        "perks",
+        "possible",
+        "price",
+        "same",
+        "spacexsi"
+      ],
+      "concepts": [],
+      "first_seen": "Wed, 30 Dec 2026 00:28:40 +0000",
+      "id": "3efb0c7508cad48d0f",
+      "person": "马斯克",
+      "published": "Tue, 29 Dec 2026 20:49:42 +0000",
+      "reports": [
+        {
+          "key": "3efb0c7508cad48d0f",
+          "phase": "公开回应",
+          "published": "Tue, 29 Dec 2026 20:49:42 +0000",
+          "publisher": "tomshardware.com",
+          "rumor": false,
+          "source": "Tom's Hardware",
+          "stage": "公开回应",
+          "trusted": false,
+          "url": "https://news.google.com/rss/articles/CBMiwwJBVV95cUxPUElmWUEzNVVLcWl6bWJoQmRvR3dPR19yNThZLTZTcEtITzlqOG85ZXlIRDRvcEJNUV9iSGVEc005QUNabWZIM3ZHWnZjUHFRRjF5ZnVPdFJnMm82VGFOWkJQV2xEUFpwSTVESkxuMHQxbncwb25CQnhzQjNzWjZZbUhPOHU5empCQktjRWMtVHFjdElxRzRaRWdxS2lka2d0dUZZdWZqRTJHZlh5ZkRLNXFySmFSTGdia3R1UWU3blhNTHpQWG1ZZk1vaEZIQmRFNjlVWWdvRzROTHlySUktSmpadVZxdE8tTWpNVUE1aGxkV3pVUWpUWGFyYXFlT01GYVZtSU54Z0xXVFp2YUdxbXBXbmJZMW9IVzE5UmE1ckpIOUxGMEljNWYwTVFwcWVJVzFaQWdDRkItYXZsS18wM0tLdw?oc=5"
+        }
+      ],
+      "stages": []
+    },
+    {
+      "anchors": [
+        "disney",
+        "trek"
+      ],
+      "concepts": [],
+      "first_seen": "Wed, 30 Dec 2026 00:28:40 +0000",
+      "id": "f93cf6dd4b4ebe078e",
+      "person": "Eve Brenner Dies",
+      "published": "Tue, 29 Dec 2026 21:03:35 +0000",
+      "reports": [
+        {
+          "key": "f93cf6dd4b4ebe078e",
+          "phase": "突发事件",
+          "published": "Tue, 29 Dec 2026 21:03:35 +0000",
+          "publisher": "littlethings.com",
+          "rumor": false,
+          "source": "LittleThings.com",
+          "stage": "突发事件",
+          "trusted": false,
+          "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOQ2ZCQXgxOVJxTHV0QWJxbW5fYTVlOFJhQm1oTUdmeDVfaXp1WlY1NDF1c2haa0x6clJvbmMyS0xFN0ZCTENiNUMzeGtKRDhXdXhLNl9NV09BcWdfdnNaakRmTUhyWTFkcXNELUVyeU42N3pQaEx3QldESXJCNlE0bjI0OWNDd1VpU0E?oc=5"
+        }
+      ],
+      "stages": []
+    },
+    {
+      "anchors": [
+        "embiid",
+        "ers",
+        "games",
+        "joel",
+        "shouldn",
+        "split",
+        "upcoming"
+      ],
+      "concepts": [],
+      "first_seen": "Wed, 30 Dec 2026 00:28:40 +0000",
+      "id": "17c27d8e599b81b22e",
+      "person": "詹姆斯",
+      "published": "Tue, 29 Dec 2026 21:35:00 +0000",
+      "reports": [
+        {
+          "key": "17c27d8e599b81b22e",
+          "phase": "突发事件",
+          "published": "Tue, 29 Dec 2026 21:35:00 +0000",
+          "publisher": "thesixersense.com",
+          "rumor": false,
+          "source": "The Sixer Sense",
+          "stage": "突发事件",
+          "trusted": false,
+          "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQb3RSVEZSV2Y1eGJmbkJ3Q3pLM1hTekwwMTVobHFSbTRZcHNzRkt6WnNXVlpmbXB5UkplNHRnWGw0NDg0c01JWFZlSjFjcTZnczFvOW1WUldMZWFYODRBQVNSc1FIX05sNUtseGZNYWkxUEllZzhiSUlTaVg0ZFdvNVVUV1dRY3E4T3FVQ0pnWms1T3c?oc=5"
+        }
+      ],
+      "stages": []
+    },
+    {
+      "anchors": [
+        "丑闻",
+        "佛爷",
+        "兰德",
+        "出面",
+        "哈兰",
+        "奖爆",
+        "德陪",
+        "爆丑",
+        "爷出",
+        "环球",
+        "球奖",
+        "镇压",
+        "陪跑",
+        "面镇"
+      ],
+      "concepts": [],
+      "first_seen": "Wed, 30 Dec 2026 00:28:40 +0000",
+      "id": "c65717d9560e01e7de",
+      "person": "姆巴佩",
+      "published": "Tue, 29 Dec 2026 21:45:45 +0000",
+      "reports": [
+        {
+          "key": "c65717d9560e01e7de",
+          "phase": "争议线索",
+          "published": "Tue, 29 Dec 2026 21:45:45 +0000",
+          "publisher": "k.sina.com.cn",
+          "rumor": false,
+          "source": "新浪网",
+          "stage": "争议线索",
+          "trusted": false,
+          "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5Fam1USWpfdVQ5R1lncUU1cEVxUk5QblZQdDNXd3ZsM2Zzc2lQNmVBMk9ILTA0R0U4UFBIUm9SeXVQeXFjbGdZTnhwcjVPMDdEMU9rNG5WanExcFljQ2NiS2NnWDFEVGQ4d29tTnJ2U1I4Ykk?oc=5"
+        }
+      ],
+      "stages": []
+    },
+    {
+      "anchors": [
+        "spacex",
+        "中获",
+        "价格",
+        "优待",
+        "伟达",
+        "否认",
+        "在英",
+        "得价",
+        "格优",
+        "英伟",
+        "获得",
+        "购中",
+        "达采",
+        "采购"
+      ],
+      "concepts": [],
+      "first_seen": "Wed, 30 Dec 2026 00:28:40 +0000",
+      "id": "7524827da869c92323",
+      "person": "马斯克",
+      "published": "Tue, 29 Dec 2026 22:23:36 +0000",
+      "reports": [
+        {
+          "key": "7524827da869c92323",
+          "phase": "公开回应",
+          "published": "Tue, 29 Dec 2026 22:23:36 +0000",
+          "publisher": "m.sohu.com",
+          "rumor": false,
+          "source": "搜狐网",
+          "stage": "公开回应",
+          "trusted": false,
+          "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPUHZCMDA4TVNQd0JoUzNRbXlOUkhhRnFfaFdndS1Sdk9NeV9GWi05OUZnTzAtcFZCMml6V3M0bGpRUElRQ0RSRElHeE1keGktQ1hqVGlEZVhlS1o1eHE0ZUJ5b2xzNzFfTzdpM2VLNkJxTHFBYi1vUmJ0NWpNZ1FpcVZaVXEzV1BI?oc=5"
+        }
+      ],
+      "stages": []
+    },
+    {
+      "anchors": [
+        "再踢",
+        "利退",
+        "利雅",
+        "在利",
+        "希望",
+        "得胜",
+        "想再",
+        "望在",
+        "胜利",
+        "退役",
+        "雅得"
+      ],
+      "concepts": [],
+      "first_seen": "Wed, 30 Dec 2026 00:28:40 +0000",
+      "id": "e9a8218b780b5f186c",
+      "person": "C罗",
+      "published": "Tue, 29 Dec 2026 23:03:00 +0000",
+      "reports": [
+        {
+          "key": "e9a8218b780b5f186c",
+          "phase": "突发事件",
+          "published": "Tue, 29 Dec 2026 23:03:00 +0000",
+          "publisher": "k.sina.com.cn",
+          "rumor": false,
+          "source": "新浪网",
+          "stage": "突发事件",
+          "trusted": false,
+          "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5JdGctLUgxdVB5M1psWXA2cDFrbEwwVWtYbXl3M2trUk1mLTNVYzNWcnptWXNva29yOU1nVHFtcHVqWjhZVWR4Q1J4QmNwOXFROWZETFR4R2pRdGpMTU55eHBQT3EzaWI5ZGNWWGhaRE8?oc=5"
+        }
+      ],
+      "stages": []
+    },
+    {
+      "anchors": [
+        "上要",
+        "亚马",
+        "克斯",
+        "利克",
+        "奖寄",
+        "寄语",
+        "尔居",
+        "居莱",
+        "己和",
+        "斯亚",
+        "环足",
+        "称自",
+        "罗环",
+        "自己",
+        "莱尔",
+        "菲利",
+        "要退",
+        "语菲",
+        "足奖",
+        "退役",
+        "马上",
+        "马尔"
+      ],
+      "concepts": [],
+      "first_seen": "Wed, 30 Dec 2026 00:28:40 +0000",
+      "id": "490a95c5acea86b512",
+      "person": "梅西",
+      "published": "Tue, 29 Dec 2026 23:59:55 +0000",
+      "reports": [
+        {
+          "key": "490a95c5acea86b512",
+          "phase": "突发事件",
+          "published": "Tue, 29 Dec 2026 23:59:55 +0000",
+          "publisher": "k.sina.com.cn",
+          "rumor": false,
+          "source": "新浪网",
+          "stage": "突发事件",
+          "trusted": false,
+          "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFA2QjBTeFhpbTFNaWU0bURsN3JPbGJIcGlhS3RKQWlJTzhUYV9nbG9La0FPSU1rRmJUa004YU5mODZ6NHlSUkYzN1BybjlWYXNOZG9ncDl1M0NyNWJRQWtrNWxaUVdnZGY4YWtsck1ySW5JVVE?oc=5"
+        }
+      ],
+      "stages": []
+    },
+    {
+      "anchors": [
+        "spacex",
+        "与其",
+        "买家",
+        "他买",
+        "价供",
+        "伟达",
+        "传低",
+        "低价",
+        "供货",
+        "其他",
+        "同价",
+        "家同",
+        "澄清",
+        "英伟",
+        "被传",
+        "达被"
+      ],
+      "concepts": [],
+      "first_seen": "Wed, 30 Dec 2026 00:28:40 +0000",
+      "id": "7d38e01cef3c20be73",
+      "person": "马斯克",
+      "published": "Wed, 30 Dec 2026 00:10:00 +0000",
+      "reports": [
+        {
+          "key": "7d38e01cef3c20be73",
+          "phase": "公开回应",
+          "published": "Wed, 30 Dec 2026 00:10:00 +0000",
+          "publisher": "news.mydrivers.com",
+          "rumor": false,
+          "source": "驱动之家",
+          "stage": "公开回应",
+          "trusted": false,
+          "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1aVTJYTVdOS055ZHVkNGw2VjY2WUtyaW9BVVNFVFZXSW9hTzJtQU1kOEVxZFNmTmRCZWFheDZ2UW90S3ZoUkNqUTBqdjBkV1pnX0plV2w1eHA?oc=5"
+        }
+      ],
+      "stages": []
     }
   ],
   "initialized": true,
-  "last_run": "Tue, 29 Dec 2026 19:05:32 +0000",
+  "last_run": "Wed, 30 Dec 2026 00:28:40 +0000",
   "seen": [
     "03038cc5992eba28c0",
     "0a15cae305063cf406",
