@@ -2,140 +2,6 @@
   "events": [
     {
       "anchors": [
-        "awards",
-        "ceremony",
-        "overlooked"
-      ],
-      "concepts": [],
-      "first_seen": "Mon, 28 Dec 2026 10:25:08 +0000",
-      "id": "2f1a9f899feb98198a",
-      "person": "梅西",
-      "published": "Mon, 28 Dec 2026 02:43:30 +0000",
-      "reports": [
-        {
-          "key": "2f1a9f899feb98198a",
-          "phase": "争议线索",
-          "published": "Mon, 28 Dec 2026 02:43:30 +0000",
-          "publisher": "vietnam.vn",
-          "rumor": false,
-          "source": "Vietnam.vn",
-          "stage": "争议线索",
-          "trusted": false,
-          "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1pY3FGNF9yaVRLMlFxWUY1U29BRkpWVnk5RGpQX1UtRFlKUG5UM0E4NlhyazVROE9uTEhjVUk4aHdfandvODdXWEZ5c09fSnk0M1J5WXZZZkdqWHVzUGotSTRvczJmd2M2SnNtYzVHeks1NVRaTm9JQnpRcmJWLUU?oc=5"
-        }
-      ],
-      "stages": []
-    },
-    {
-      "anchors": [
-        "darshan",
-        "general",
-        "india",
-        "till",
-        "vip",
-        "visit"
-      ],
-      "concepts": [],
-      "first_seen": "Mon, 28 Dec 2026 10:25:08 +0000",
-      "id": "6eb4f4e18e691572fa",
-      "person": "Dhanush's Tirupati",
-      "published": "Mon, 28 Dec 2026 07:01:35 +0000",
-      "reports": [
-        {
-          "key": "6eb4f4e18e691572fa",
-          "phase": "争议线索",
-          "published": "Mon, 28 Dec 2026 07:01:35 +0000",
-          "publisher": "keralakaumudi.com",
-          "rumor": false,
-          "source": "Kerala Kaumudi",
-          "stage": "争议线索",
-          "trusted": false,
-          "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQcFVmQnhiT25SMkJFdzBDTjZiNWpzNGNYNGpnemFrQWtjd2JubEQweWZNcVBXVjNaVlY3N2NSMGlFekozU0JRNmNaV0xhc2J2U21DeE5BRTlPRXB3UE9FSVZBckNqaGRDQ0lRUllxMXIyQXRabllDMVVmUVg2X2lCWnlVZHNaREVyN1BDalAyRWROX2dYNzFB?oc=5"
-        }
-      ],
-      "stages": []
-    },
-    {
-      "anchors": [
-        "floods",
-        "girl",
-        "hit",
-        "letter",
-        "town"
-      ],
-      "concepts": [],
-      "first_seen": "Mon, 28 Dec 2026 10:25:08 +0000",
-      "id": "f4e8809950678f328b",
-      "person": "梅西",
-      "published": "Mon, 28 Dec 2026 07:11:33 +0000",
-      "reports": [
-        {
-          "key": "f4e8809950678f328b",
-          "phase": "公开回应",
-          "published": "Mon, 28 Dec 2026 07:11:33 +0000",
-          "publisher": "jadwallive.com",
-          "rumor": false,
-          "source": "jadwallive.com",
-          "stage": "公开回应",
-          "trusted": false,
-          "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTFBKUHpfQ19vR2MtQURHNUxkVDFQU1FVNEdNVkFpNGsySVBVaHk1X01FNlhnUzdBSHpnZjJCUDJjdVRlRHpLMThwT1Npd0k?oc=5"
-        },
-        {
-          "key": "b9cc3a5b43c295b213",
-          "phase": "公开回应",
-          "published": "Tue, 29 Dec 2026 09:18:42 +0000",
-          "publisher": "livemint.com",
-          "rumor": false,
-          "source": "Livemint",
-          "stage": "公开回应",
-          "trusted": false,
-          "url": "https://news.google.com/rss/articles/CBMihAJBVV95cUxNUUtZRm0tT09PNWZIMk9mZkRaRzIxYVpJOGdLdF8zYkNMLV80VEV2cTUzckFUWVlfZ0dWdXhxaTJhODI3M1dIRmdIZHhjSmgzaWxLcTIyRTdVYlhWN2JETXY0SEZJRkRTd25VLUJhUW9EcXdRSlZrS2VmMDZqUFVuUWNRcWh6LUF6TUIwVEdlaFhRbGdDZTVwSkd2ekNuTUtpUjZhTHE5QXhYV3pJemNmbE1GeF9JTjA1NVFWU01sU0U5bjZBeVlXbjBsQ21KRE5SS0VKWUx3a2Zucy1ZSkZyVWZrdWpqclYyQ21kRk1ZQlp1VlJ5RzdKS0Ixak8zR2JZQmcwMNIBigJBVV95cUxNQVY5X2EzRXotaWNIVlNnNGdTMnNqbzNJTWpLUFI4N2xGQkxPWHlaMkhSbk1lVWxyZTNmdmRmd2VhUWYyNjNHSUdDTXZYNFUzSWtjdEF5T0hpYlUzSWtydU4xTXhWTURWR1c5eW1ydDF2TjduaHpDZUo4WldJQndZcU9FSktvTU5pdjdzRm1vNEk3eUhJdG53aGN0V29jV3hIZ29nM1EwLXdCcHpHSXVULVlTSTRqOFJLU2V1bTdKQnVtZTFfTUVCcm9sdnp5WFNPcFZXZDBpNkI1T2Z6YUM4OTk2U01EeFJsZHcxWDdTdmE1V1lwanNTR2RzeFE0Mi1wLVVEaGsxaU5FUQ?oc=5"
-        },
-        {
-          "key": "071cbeee6b1564537e",
-          "phase": "公开回应",
-          "published": "Tue, 29 Dec 2026 11:01:02 +0000",
-          "publisher": "ndtvprofit.com",
-          "rumor": false,
-          "source": "NDTV Profit",
-          "stage": "公开回应",
-          "trusted": false,
-          "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQQTkyUUx2bk5DTHV0MmN1TWx3dUNjcWFHaHk2TzBIdXlMaGVmcG53dXIzWU04WU9NQzdDY2U3bXdMSHlFaDdjZ0l6SnI5V1ZaTk55ZEcycE9vbDJBSkFodnJuTFhuSktBZ0toSldmbW1qRjdGQVFuY2F6TWpuQ0pjY3ZnOTNWbjRTUmhBVHBZV2xlOWdQalRmVm1nSm5kYVBCZmVfTU4yLXBYVHVLWGd1VmRJaWt0Q1RrdmtwSEZCM0JBUQ?oc=5"
-        }
-      ],
-      "stages": []
-    },
-    {
-      "anchors": [
-        "causes",
-        "finger",
-        "gesture",
-        "husband",
-        "middle",
-        "nfl"
-      ],
-      "concepts": [],
-      "first_seen": "Mon, 28 Dec 2026 10:25:08 +0000",
-      "id": "565dd0fed8210f219e",
-      "person": "泰勒斯威夫特",
-      "published": "Mon, 28 Dec 2026 08:14:59 +0000",
-      "reports": [
-        {
-          "key": "565dd0fed8210f219e",
-          "phase": "争议线索",
-          "published": "Mon, 28 Dec 2026 08:14:59 +0000",
-          "publisher": "bluewin.ch",
-          "rumor": false,
-          "source": "blue News",
-          "stage": "争议线索",
-          "trusted": false,
-          "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNM25zbkRGeGhXdkJOQ3F4ZGVKNThmZEs2VXZiR2NHcHZHQUh6aTZGbGZGck42OEhuWG1tQ19QU2ZrTlk4b2dUZVFEQkQ4Z0ZiNUdEazRReG5FdE1QeUhma3Q4cW43RXRtc1poWlViUjJUSlBQLXFacDY0ZTFqZkpLdnBiSnp6aTlaY240X3VGQjhrTjdrdlBiT2VyLVZ5XzA5eDk5QXJybnE5UjRoSkdVUkthRDlaZw?oc=5"
-        }
-      ],
-      "stages": []
-    },
-    {
-      "anchors": [
         "万妆",
         "丑闻",
         "再爆",
@@ -3209,6 +3075,17 @@
           "stage": "法律进展",
           "trusted": true,
           "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQYlI5TlBpcVNKbXQ1M2pBZjBtU2NfUEotcUE0TktoZVBleWRfSTA2ZS1QVnNqX0F3dlAxazRkTXZGODRVNWNzeUJZMndMOGdUbXc1Q09EaG8xOW1jbm5XNVdsTXUtQ1pTcnBHamEyaGhqQTVaOENMbUFtQ1pqU3RfRUN3THZzVXZlazl0Yi1VQ2xZcWdlNEtXYUhGdTJ1TWE2aDV1RkFtaDVtZEZq?oc=5"
+        },
+        {
+          "key": "96c34dc51057a912f0",
+          "phase": "法律进展:被捕",
+          "published": "Thu, 31 Dec 2026 14:39:00 +0000",
+          "publisher": "pagesix.com",
+          "rumor": false,
+          "source": "Page Six",
+          "stage": "法律进展",
+          "trusted": false,
+          "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOdDhaa1Z4aGxBcXUyejJmenhscXRjaWRfVFNEblREQXZRT3FDT2lUYkpfNTRrbG5oYmFNRUlfOHcxV2pYQVhkN1NWTklscDBIaHY3bkhRVVo2cXFXTUc2LVZFVFdFSk5kT0RIMVhqSXFRSVlVcnU1Z1dYOWQtT3V1enJIbUVqSHFSek95QmZiS3U0YnhBNjlZblpzR3VxMGJ0X25RUW5tb3dSc1dKejRuODlTRHBOdzFXVXc?oc=5"
         }
       ],
       "stages": [
@@ -3509,10 +3386,424 @@
         }
       ],
       "stages": []
+    },
+    {
+      "anchors": [
+        "一案",
+        "了新",
+        "卡梅",
+        "员起",
+        "和迪",
+        "士尼",
+        "女演",
+        "尼一",
+        "新的",
+        "有了",
+        "案有",
+        "梅隆",
+        "演员",
+        "的进",
+        "秘鲁",
+        "起诉",
+        "进展",
+        "迪士",
+        "隆和",
+        "鲁女"
+      ],
+      "concepts": [],
+      "first_seen": "Thu, 31 Dec 2026 16:48:57 +0000",
+      "id": "01a587ddfca44e5606",
+      "person": "詹姆斯",
+      "published": "Thu, 31 Dec 2026 08:48:27 +0000",
+      "reports": [
+        {
+          "key": "01a587ddfca44e5606",
+          "phase": "法律进展:起诉",
+          "published": "Thu, 31 Dec 2026 08:48:27 +0000",
+          "publisher": "vietnam.vn",
+          "rumor": false,
+          "source": "Vietnam.vn",
+          "stage": "法律进展",
+          "trusted": false,
+          "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPbWNJNVFUYlZSb0wtM0FSS1dYME1HZjdMaHRVbzVPZENCM2NySkF5U2RscllrM3RwejFPMjV0cTVWRnZfTTdPZGNBWVFVMkZwQVJLQzlraFFneHlENjl6VjJmemVRYzJlN1VkcTBGTWRlNEIzMTdGcy1pODljdUVTY3gwc1dNRjhQQUJ0VWU1SGI0UkdIOE1jNDJhUjdwWkZkZ1hB?oc=5"
+        }
+      ],
+      "stages": []
+    },
+    {
+      "anchors": [
+        "出场",
+        "场数",
+        "季末",
+        "定格",
+        "数定",
+        "末若",
+        "涯出",
+        "生涯",
+        "若退",
+        "赛季",
+        "退役"
+      ],
+      "concepts": [],
+      "first_seen": "Thu, 31 Dec 2026 16:48:57 +0000",
+      "id": "29b2acb3ce33b66227",
+      "person": "C罗",
+      "published": "Thu, 31 Dec 2026 09:23:29 +0000",
+      "reports": [
+        {
+          "key": "29b2acb3ce33b66227",
+          "phase": "突发事件",
+          "published": "Thu, 31 Dec 2026 09:23:29 +0000",
+          "publisher": "k.sina.com.cn",
+          "rumor": false,
+          "source": "新浪网",
+          "stage": "突发事件",
+          "trusted": false,
+          "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE00b1dMTV9JWFkzX1VoUUYtUWF1ZEpidUhoX25VRl9nUkJiQktLWHkzYnBxQWhfZVJGVVF1QW1ieHVtM0w1MHFwTkZXSmZjZ1loM1VuVWhHdU5QMkNnMzk0dXhQYmhlRW9ULVBJeGI3MHEyQQ?oc=5"
+        }
+      ],
+      "stages": []
+    },
+    {
+      "anchors": [
+        "不和",
+        "争议",
+        "传言",
+        "内不",
+        "再度",
+        "发酵",
+        "合影",
+        "和传",
+        "尼亚",
+        "度发",
+        "开维",
+        "引争",
+        "影引",
+        "指避",
+        "牙队",
+        "维蒂",
+        "萄牙",
+        "葡萄",
+        "蒂尼",
+        "被指",
+        "言再",
+        "避开",
+        "队内"
+      ],
+      "concepts": [],
+      "first_seen": "Thu, 31 Dec 2026 16:48:57 +0000",
+      "id": "3a7eb6d98216387194",
+      "person": "C罗",
+      "published": "Thu, 31 Dec 2026 09:50:20 +0000",
+      "reports": [
+        {
+          "key": "3a7eb6d98216387194",
+          "phase": "争议线索",
+          "published": "Thu, 31 Dec 2026 09:50:20 +0000",
+          "publisher": "m.sohu.com",
+          "rumor": true,
+          "source": "搜狐网",
+          "stage": "争议线索",
+          "trusted": false,
+          "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxONC1aNFpDblVqbFFGRU95SUtadHRhUW9mQ0pJLUlFa0ZteWNxYzhCNURUQmJHLXNmTjlMaWRXQUxKNGRJQ01BeHg5M2o0NDNuMjV5Z012UVh5VnZNN0pNX2lFNkJfU0MzVkhLbDJrUF9meDR1UThYUDBreWtIdVRZQ0xLaXQ1ZnBMTXMxcQ?oc=5"
+        }
+      ],
+      "stages": []
+    },
+    {
+      "anchors": [
+        "goes",
+        "honey",
+        "khan",
+        "nee",
+        "pakistani",
+        "singh",
+        "video",
+        "viral"
+      ],
+      "concepts": [],
+      "first_seen": "Thu, 31 Dec 2026 16:48:57 +0000",
+      "id": "19c3edb9b20377aedf",
+      "person": "Rahat Fateh Ali",
+      "published": "Thu, 31 Dec 2026 10:27:00 +0000",
+      "reports": [
+        {
+          "key": "19c3edb9b20377aedf",
+          "phase": "争议线索",
+          "published": "Thu, 31 Dec 2026 10:27:00 +0000",
+          "publisher": "timesofindia.indiatimes.com",
+          "rumor": false,
+          "source": "The Times of India",
+          "stage": "争议线索",
+          "trusted": false,
+          "url": "https://news.google.com/rss/articles/CBMi1gJBVV95cUxQWExWWkVZeElWMVRqd0FzcE9iSlVlaUtNUHg3aVZ0Y1IzbEtXVWRwaEFWMTdzWUdaQk9fWjVzT05aQ2ZvbEVMZ2RETXM1eW1MT3dWQmI2UUs3cE1YYmJheDloQ1J2ajFYNEh2SXpVQ2d4bW56elJMOE8zb3JyQ2ZNUlU0SHVGRGt2eEJKNU81UmE1bGUzeUFfbFdOQzRTam1ZZlhyQThXVW51enFZQ3VPSmNtUmUyVTVfZ3V6Q1R0X3hSbU1sV1N4d2drRFdNLXN5RUE0YlNHTVN0NjJPeGV0aXFTbVZZM0VJQl9RQ0VIbnJwMFZvc3JRRkoyYVViMDBqUXpxQ2JoQWVmYy1Jc0hjRU4tamNzY1g3b1dQMlNkbDZORGR5Slhoby1EMG54M3Y4MGxWZnhEZ2tUR0hQOVNlQkRMT00tR0VRQ3BadlR2Wl8zcEZrSEHSAdsCQVVfeXFMUFByay1wVjRkNzFZV2c3YnlpOXF3eFoyQnE4dmZkQ3EtNWpFRzZNNXlfcDExQnRhLXk5VkZDVTVJMHUtUmJ1ejV1WUtzeG1Kc2Z0Qm5WLXJPaGNhc0ZLTDBHZjM1MzhvcFQ2S0pkTVFTTkRjLVVJbnYwYXZJRmwwLWFpOFJkODhtcjh1LU9xS1gzS25ZT21mSHdROEYya2NFTVNWa1Q4Xy1Od2pudWhwZmo3T3hFNzAwYWdxWW5DUUtsRzdRbGhNVU9pb1pJSDJsdzFOdnFObVFZanVxank4b2xxSktweFVyVmJ0NXVhTlZEM1BIZGFpS2JQdmpobUxnN3pTOWVzX0c4blVvekxWYi0tNXdFbTNOdXRhdlhhY3Njc1VLSm1pd0pad1dQQmtvU2ZETld3WDVTT3g0clhVZWp1aUZJbllXOE5ZMW92T0xYcWwtNzhQbHFvQ0U?oc=5"
+        }
+      ],
+      "stages": []
+    },
+    {
+      "anchors": [
+        "clash",
+        "coach",
+        "jesus",
+        "jorge",
+        "portugal",
+        "retires"
+      ],
+      "concepts": [],
+      "first_seen": "Thu, 31 Dec 2026 16:48:57 +0000",
+      "id": "c19e52fa533c448e5d",
+      "person": "C罗",
+      "published": "Thu, 31 Dec 2026 10:42:00 +0000",
+      "reports": [
+        {
+          "key": "c19e52fa533c448e5d",
+          "phase": "突发事件",
+          "published": "Thu, 31 Dec 2026 10:42:00 +0000",
+          "publisher": "m.dongqiudi.com",
+          "rumor": false,
+          "source": "懂球帝",
+          "stage": "突发事件",
+          "trusted": false,
+          "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5pZlJ6anZxanRySWNNS2RSamtBVVBvNXgxanN4dng1S1BQWF9wVVdWQVU3MmVMNERHM1loM2JjUE50clhaTFZCNUpKQ21MSFVEN3gxbi1Qcw?oc=5"
+        }
+      ],
+      "stages": []
+    },
+    {
+      "anchors": [
+        "concert",
+        "killed",
+        "lagos",
+        "nigerian",
+        "stampede",
+        "three"
+      ],
+      "concepts": [],
+      "first_seen": "Thu, 31 Dec 2026 16:48:57 +0000",
+      "id": "bf7cb2f48e668328e1",
+      "person": "Seyi Vibez",
+      "published": "Thu, 31 Dec 2026 11:24:19 +0000",
+      "reports": [
+        {
+          "key": "bf7cb2f48e668328e1",
+          "phase": "法律进展:被捕",
+          "published": "Thu, 31 Dec 2026 11:24:19 +0000",
+          "publisher": "hallmarknews.com",
+          "rumor": false,
+          "source": "Business Hallmark",
+          "stage": "法律进展",
+          "trusted": false,
+          "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPbUZfWUx4QktRU3JnVnRlTFNPM1BGS2h4dHdkUS0xbkVlNDdoTW9RN3RtTUFXVGdtdmNGazcxNEpDb0tCNzV3eER1b3huc3M4amZJYWI2NjZ0Tk9QbWZGaGtvbm44UnlwdlNzTzBLQVg3aURFR1NaVE4zeHc4YlFrSVRiMHdRd1dpWWRpalliSVc4WXJEcE1nTEdXR3RBMlQzalFrbnBUTDA0Zm_SAasBQVVfeXFMT21GX1lMeEJLUVNyZ1Z0ZUxTTzNQRktoeHR3ZFEtMW5FZTQ3aE1vUTd0bU1BV1RnbXZjRms3MTRKQ29LQjc1d3hEdW94bnNzOGpmSWFiNjY2dE5PUG1mRmhrb25uOFJ5cHZTc08wS0FYN2lERUdTWlROM3h3OGJRa0lUYjB3UXdXaVlkaWpZYklXOFlyRHBNZ0xHV0d0QTJUM2pRa25wVEwwNGZv?oc=5"
+        }
+      ],
+      "stages": []
+    },
+    {
+      "anchors": [
+        "calling",
+        "gaming",
+        "gta",
+        "time",
+        "waste"
+      ],
+      "concepts": [],
+      "first_seen": "Thu, 31 Dec 2026 16:48:57 +0000",
+      "id": "62d69a0c056101230b",
+      "person": "Michael Jai White",
+      "published": "Thu, 31 Dec 2026 11:55:16 +0000",
+      "reports": [
+        {
+          "key": "62d69a0c056101230b",
+          "phase": "公开回应",
+          "published": "Thu, 31 Dec 2026 11:55:16 +0000",
+          "publisher": "powerupgaming.co.uk",
+          "rumor": false,
+          "source": "powerupgaming.co.uk",
+          "stage": "公开回应",
+          "trusted": false,
+          "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNUEZUTXpkQXdydXotNmhlT3Q5U011bk5WbWQ0eXV6OEZxOGxuYnVUUkxlRV9uMVl4Y3FZeTE4RU5HSWlqTnBpbGktSUlVbzIzZWR0WFpXQlUtcjVmM3ktNGRPMTFjQlhIOUNncFFPRG53SW1BTUx0VWxNRnhQUDJScElVV0s0cW1sVUhOUDdlM1owTEllWkZ2cGIwQ055YWFOc0p5eg?oc=5"
+        }
+      ],
+      "stages": []
+    },
+    {
+      "anchors": [
+        "claude",
+        "grok",
+        "spacex",
+        "偷偷",
+        "偷蒸",
+        "号被",
+        "后放",
+        "员工",
+        "封禁",
+        "工账",
+        "怒怼",
+        "怼后",
+        "放狠",
+        "狠话",
+        "蒸馏",
+        "被封",
+        "账号"
+      ],
+      "concepts": [],
+      "first_seen": "Thu, 31 Dec 2026 16:48:57 +0000",
+      "id": "4970fca93a35cf6127",
+      "person": "马斯克",
+      "published": "Thu, 31 Dec 2026 12:16:42 +0000",
+      "reports": [
+        {
+          "key": "4970fca93a35cf6127",
+          "phase": "突发事件",
+          "published": "Thu, 31 Dec 2026 12:16:42 +0000",
+          "publisher": "tech.ifeng.com",
+          "rumor": false,
+          "source": "凤凰网科技",
+          "stage": "突发事件",
+          "trusted": false,
+          "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTFB1TF8xSGc4aGRZVFVCUkhwUkRZQkdWYTNZczB4ZnNIeU5paWo3em9LQnRubFRGSnFzS2dvYTZRaTB5QmZUeE1mX0RMTms?oc=5"
+        }
+      ],
+      "stages": []
+    },
+    {
+      "anchors": [
+        "亿欧",
+        "价葡",
+        "接班",
+        "班人",
+        "第一",
+        "约金",
+        "葡超",
+        "解约",
+        "超第",
+        "身价"
+      ],
+      "concepts": [],
+      "first_seen": "Thu, 31 Dec 2026 16:48:57 +0000",
+      "id": "130f87ecb221c7035d",
+      "person": "梅西",
+      "published": "Thu, 31 Dec 2026 12:34:00 +0000",
+      "reports": [
+        {
+          "key": "130f87ecb221c7035d",
+          "phase": "品牌解约",
+          "published": "Thu, 31 Dec 2026 12:34:00 +0000",
+          "publisher": "k.sina.com.cn",
+          "rumor": false,
+          "source": "新浪网",
+          "stage": "品牌解约",
+          "trusted": false,
+          "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFA1MlhyME4zUHJXd3ZMbkljczhnOGM1T1Mtc2xVREpWNzdDZURHRUJlNG9uNGRoNVYxSUc0VHBEVl9FRXMtajgyVUxFLUpVSVdHb0lUV2tLaWJDVG1oWWdQaEFhQVhCZEVudFJLQmdkemg?oc=5"
+        }
+      ],
+      "stages": []
+    },
+    {
+      "anchors": [
+        "bollywood",
+        "celebrities",
+        "dubai",
+        "event",
+        "face",
+        "featuring",
+        "khan",
+        "pakistani"
+      ],
+      "concepts": [],
+      "first_seen": "Thu, 31 Dec 2026 16:48:57 +0000",
+      "id": "59b6912705f175344e",
+      "person": "Rahat Fateh Ali",
+      "published": "Thu, 31 Dec 2026 13:16:00 +0000",
+      "reports": [
+        {
+          "key": "59b6912705f175344e",
+          "phase": "争议线索",
+          "published": "Thu, 31 Dec 2026 13:16:00 +0000",
+          "publisher": "zoomtventertainment.com",
+          "rumor": false,
+          "source": "Zoom TV",
+          "stage": "争议线索",
+          "trusted": false,
+          "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQLXZxdWlveUVkV1VFU1V1dVlOVVZkTHlfXzBOTzEtV2tTeVFTT29XNWN1UjlBa3RRTmlFZ19ZUHRoLUtWSWUyWV9XZlJUS1ctSHlsczhrTUlIelh3bjUxS3NZODRZb19EX3VyMnBja09LcVZ0REtWZzhlT0RUeVFDR1pBZWJqWGZkVHE1dW44XzQxUTZNRDFMbDd4c0YxSklvcWotLVRfRXZaYmxINFNleUxqQ2VXdGFCTmhkYWJtLTJkMDNXLU5aZEpQMFdlN05yMWtGaFhiV3JnUQ?oc=5"
+        }
+      ],
+      "stages": []
+    },
+    {
+      "anchors": [
+        "切尔",
+        "切蒂",
+        "即将",
+        "员要",
+        "将打",
+        "尔西",
+        "打破",
+        "新纪",
+        "求解",
+        "波切",
+        "球员",
+        "破新",
+        "纪录",
+        "蒂诺",
+        "西球",
+        "要求",
+        "解雇",
+        "雇波"
+      ],
+      "concepts": [],
+      "first_seen": "Thu, 31 Dec 2026 16:48:57 +0000",
+      "id": "d368e7178884d3006b",
+      "person": "C罗",
+      "published": "Thu, 31 Dec 2026 13:30:32 +0000",
+      "reports": [
+        {
+          "key": "d368e7178884d3006b",
+          "phase": "突发事件",
+          "published": "Thu, 31 Dec 2026 13:30:32 +0000",
+          "publisher": "k.sina.com.cn",
+          "rumor": false,
+          "source": "新浪网",
+          "stage": "突发事件",
+          "trusted": false,
+          "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFA4Y0JiUEM5UHJXWE9oUGhETklfaVd2MzdsTGsyQjRHMHpyTmVFanBlTnByVTk4UjR6bC1NUVRIR1JQQktvWXpIOE01ckh6RF9MdDQwWjQyN1JHVnlmYmM2STY2RGxBNXZDRDFjT3hpc2Q4UQ?oc=5"
+        }
+      ],
+      "stages": []
+    },
+    {
+      "anchors": [
+        "attending",
+        "bollywood",
+        "concert",
+        "face",
+        "pak",
+        "stars"
+      ],
+      "concepts": [],
+      "first_seen": "Thu, 31 Dec 2026 16:48:57 +0000",
+      "id": "a39e7153ce68adfcab",
+      "person": "Fateh Ali Khan",
+      "published": "Thu, 31 Dec 2026 15:46:12 +0000",
+      "reports": [
+        {
+          "key": "a39e7153ce68adfcab",
+          "phase": "争议线索",
+          "published": "Thu, 31 Dec 2026 15:46:12 +0000",
+          "publisher": "rediff.com",
+          "rumor": false,
+          "source": "Rediff.com",
+          "stage": "争议线索",
+          "trusted": false,
+          "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOQWVOZzktTEJvVjIydlFTOUR1RDNMdTdwb21vMWtGS0hGN3pTZ0FiNkVsMlNTdWpLMDBlWm8xWTdRR1cxY0lOeFVWVkFBRGIwX19TZGpkSXFKYmxoQm1XZGwydmVUNnNVVUJqMFlxSkpJSjBKMDVtUE1qV1pwWlJobW5jVmhZU2EtSjRDLVRxclJ3UzdJWm9WWlBLVmF0UjdUVVhYcTFDX1oyelRXMFBBb2ZqSDBtVU96MFU0SmwwOXZ2ZjDSAcYBQVVfeXFMTkg5X1Rhdzh1aXZuaVVwN2p5UTNaZ1lqeFpPQUZQbEVGbmdUcnQycDB1RVJxU1lZdTE5RnFPOC1RVHhTX3Vhd1lxYTRERzJRLU13alJoVC1fUkV3emV0SFVxSVUxWkxVdWs1UXJWVzU5NXBSdjhzbHhpR1ZTSTlsNXNCTThtWjZlREoxMFBtS3phbU8xMHVGTWZjeGNVZENHeUp6YWNOeEQ0bUR5dkxTUWtteDc5WGV0cnQ4OERfTERMNU1naWl3?oc=5"
+        }
+      ],
+      "stages": []
     }
   ],
   "initialized": true,
-  "last_run": "Thu, 31 Dec 2026 08:43:22 +0000",
+  "last_run": "Thu, 31 Dec 2026 16:48:57 +0000",
   "seen": [
     "03038cc5992eba28c0",
     "0a15cae305063cf406",
