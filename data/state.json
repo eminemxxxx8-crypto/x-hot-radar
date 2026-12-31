@@ -2,75 +2,6 @@
   "events": [
     {
       "anchors": [
-        "ers",
-        "game",
-        "lakers",
-        "rumor",
-        "yesjulz"
-      ],
-      "concepts": [],
-      "first_seen": "Sun, 27 Dec 2026 22:56:59 +0000",
-      "id": "7fa401ec02522861a1",
-      "person": "詹姆斯",
-      "published": "Sun, 27 Dec 2026 20:05:07 +0000",
-      "reports": [
-        {
-          "key": "7fa401ec02522861a1",
-          "phase": "公开回应",
-          "published": "Sun, 27 Dec 2026 20:05:07 +0000",
-          "publisher": "heavy.com",
-          "rumor": true,
-          "source": "Heavy.com",
-          "stage": "公开回应",
-          "trusted": false,
-          "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPMUl0WGROalVWaS14VHd3NDBEX252dEhYYlNPdHBfVkE5OHBLSEZwR085V1NYdDlVRDJSOUl4b0JuNmdqblJxaGZzb2tFQnpfSjB1RmliaVhldFlydFNpT1JTYUJqZDBRWklCdGpXUkZhVGRpTmI2MFBpOGdFdGVoUHRPVTNweXltYlR3RE1YWXRHeHVhT1E?oc=5"
-        }
-      ],
-      "stages": []
-    },
-    {
-      "anchors": [
-        "chalamet",
-        "disick",
-        "elordi",
-        "excluding",
-        "family",
-        "gingerbread",
-        "house",
-        "including",
-        "jacob",
-        "jenner",
-        "kris",
-        "scott",
-        "thompson",
-        "timothee",
-        "travis",
-        "tristan",
-        "west",
-        "while"
-      ],
-      "concepts": [],
-      "first_seen": "Sun, 27 Dec 2026 22:56:59 +0000",
-      "id": "7aab6a0e9bd7008035",
-      "person": "坎耶",
-      "published": "Sun, 27 Dec 2026 21:02:30 +0000",
-      "reports": [
-        {
-          "key": "7aab6a0e9bd7008035",
-          "phase": "争议线索",
-          "published": "Sun, 27 Dec 2026 21:02:30 +0000",
-          "publisher": "radaronline.com",
-          "rumor": false,
-          "source": "RadarOnline",
-          "stage": "争议线索",
-          "trusted": false,
-          "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxQZzZnbFhfQkwzRjJsaFlYZUhJLUJJZmJsM1Ayejg2Tkh0d1c2UmF3am5iUmhJWk80ZXI1bm9mQ0QtWjZObWU0eWRuNnJkOU9BR2RCTndwUE5lZmJabkdJZWZnUjR2UE1NTlk3ZnBXY3FJWnI1UE5TUlBHN3NOU0FYZVlwOFpCazZFS3hUZXNzeVhDZDc2Tm1vNmxoTzkydDRoZi1KcmJKOUc4YmdETzlSTDlDeGVzcjZrZ2sxTmJsSldTU0lNWWxJM0FHQnhydkp0NUM4bUptYld3cHQwTm1DdFFfcVo?oc=5"
-        }
-      ],
-      "stages": []
-    },
-    {
-      "anchors": [
         "awards",
         "ceremony",
         "overlooked"
@@ -3093,10 +3024,200 @@
         }
       ],
       "stages": []
+    },
+    {
+      "anchors": [
+        "claude",
+        "grok",
+        "争议",
+        "引争",
+        "时报",
+        "炮轰",
+        "约时",
+        "纽约",
+        "蒸馏"
+      ],
+      "concepts": [],
+      "first_seen": "Thu, 31 Dec 2026 01:49:40 +0000",
+      "id": "40a1f9c35fbb7eca85",
+      "person": "马斯克",
+      "published": "Wed, 30 Dec 2026 22:21:00 +0000",
+      "reports": [
+        {
+          "key": "40a1f9c35fbb7eca85",
+          "phase": "争议线索",
+          "published": "Wed, 30 Dec 2026 22:21:00 +0000",
+          "publisher": "cnbeta.com.tw",
+          "rumor": false,
+          "source": "cnBeta.COM",
+          "stage": "争议线索",
+          "trusted": false,
+          "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1qVVlnaVgzN3Y2YVJUMHozOXJGczNwaGZUc1hFRm44WG1LVlZjenBQTlprR0Z5aW9QUXNRcTlrcmtSUEE3S2xFYTByWFdVRE54UGt1akdiSEkzV0NieE1Geg?oc=5"
+        }
+      ],
+      "stages": []
+    },
+    {
+      "anchors": [
+        "anthropic",
+        "争议",
+        "使用",
+        "化解",
+        "型使",
+        "模型",
+        "用争",
+        "解模"
+      ],
+      "concepts": [],
+      "first_seen": "Thu, 31 Dec 2026 01:49:40 +0000",
+      "id": "dd77cd3801f90628ce",
+      "person": "马斯克",
+      "published": "Wed, 30 Dec 2026 23:21:11 +0000",
+      "reports": [
+        {
+          "key": "dd77cd3801f90628ce",
+          "phase": "争议线索",
+          "published": "Wed, 30 Dec 2026 23:21:11 +0000",
+          "publisher": "zaobao.com.sg",
+          "rumor": false,
+          "source": "联合早报",
+          "stage": "争议线索",
+          "trusted": false,
+          "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5TaTFnOWlPS1Rlbnp5MnRoY2dOZTNvY2dyTlQtZXp5dmJJMkF2Z0tLZDZwelRLRHdnRHdHbk1CejFSc20tQ01QMEI3Y0JSNko0eWJKUFYzazlQYVJCV3hBbEdUVDNYZzYyVDdz?oc=5"
+        }
+      ],
+      "stages": []
+    },
+    {
+      "anchors": [
+        "anthropic",
+        "grok",
+        "中的",
+        "博弈",
+        "封禁",
+        "猫鼠",
+        "的猫",
+        "竞赛",
+        "训练",
+        "赛中",
+        "遭封",
+        "鼠博"
+      ],
+      "concepts": [],
+      "first_seen": "Thu, 31 Dec 2026 01:49:40 +0000",
+      "id": "b9b5b122c22ee64158",
+      "person": "马斯克",
+      "published": "Thu, 31 Dec 2026 00:56:11 +0000",
+      "reports": [
+        {
+          "key": "b9b5b122c22ee64158",
+          "phase": "突发事件",
+          "published": "Thu, 31 Dec 2026 00:56:11 +0000",
+          "publisher": "news.china.com",
+          "rumor": false,
+          "source": "中华网",
+          "stage": "突发事件",
+          "trusted": false,
+          "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1jU1BqZ0hIQkpuYmNjUFBBN1U5NGZCVjVfVjY0d2tRVTlnMkVGOXJWdmxkUExTb28wSkFHTUliS3FpOHRVUEYxOERxZDNidS1UTjBoenJ2bGQ3Q0FsVm5ULXFxMkpuaEZDWGlMQnRkNVU?oc=5"
+        }
+      ],
+      "stages": []
+    },
+    {
+      "anchors": [
+        "下踢",
+        "不知",
+        "么感",
+        "争议",
+        "什么",
+        "从没",
+        "他们",
+        "们从",
+        "作者",
+        "击针",
+        "原作",
+        "回击",
+        "妈育",
+        "对沙",
+        "度下",
+        "感受",
+        "是什",
+        "来过",
+        "气回",
+        "沙特",
+        "没来",
+        "特联",
+        "球是",
+        "的争",
+        "知道",
+        "米妈",
+        "米米",
+        "联赛",
+        "育儿",
+        "言论",
+        "议言",
+        "赛的",
+        "踢球",
+        "过这",
+        "这里",
+        "针对",
+        "霸气"
+      ],
+      "concepts": [],
+      "first_seen": "Thu, 31 Dec 2026 01:49:40 +0000",
+      "id": "72438226417da1b962",
+      "person": "C罗",
+      "published": "Thu, 31 Dec 2026 01:16:29 +0000",
+      "reports": [
+        {
+          "key": "72438226417da1b962",
+          "phase": "争议线索",
+          "published": "Thu, 31 Dec 2026 01:16:29 +0000",
+          "publisher": "k.sina.com.cn",
+          "rumor": false,
+          "source": "新浪网",
+          "stage": "争议线索",
+          "trusted": false,
+          "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9OOEk4MkFMaUZGdWRmdTlkWUdLd3Vpb0wwaWd2WWk0OC11VXZ1TWd5NlR1VVJGMi1BdnhrcVhWbDkzbUNmR0hvVk9fbGJfeUFScGxOSHhLX0o1WW83TXhOVl9RMUlLWFNEcGpXOEJ6SUpweEk?oc=5"
+        }
+      ],
+      "stages": []
+    },
+    {
+      "anchors": [
+        "atlanta",
+        "charge",
+        "connection",
+        "fatal",
+        "murder",
+        "rapper",
+        "shooting"
+      ],
+      "concepts": [],
+      "first_seen": "Thu, 31 Dec 2026 01:49:40 +0000",
+      "id": "708493d67749d24cb5",
+      "person": "Lil Tony",
+      "published": "Thu, 31 Dec 2026 01:25:39 +0000",
+      "reports": [
+        {
+          "key": "708493d67749d24cb5",
+          "phase": "法律进展:被捕",
+          "published": "Thu, 31 Dec 2026 01:25:39 +0000",
+          "publisher": "Billboard",
+          "rumor": false,
+          "source": "Billboard",
+          "stage": "法律进展",
+          "trusted": true,
+          "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQYlI5TlBpcVNKbXQ1M2pBZjBtU2NfUEotcUE0TktoZVBleWRfSTA2ZS1QVnNqX0F3dlAxazRkTXZGODRVNWNzeUJZMndMOGdUbXc1Q09EaG8xOW1jbm5XNVdsTXUtQ1pTcnBHamEyaGhqQTVaOENMbUFtQ1pqU3RfRUN3THZzVXZlazl0Yi1VQ2xZcWdlNEtXYUhGdTJ1TWE2aDV1RkFtaDVtZEZq?oc=5"
+        }
+      ],
+      "stages": [
+        "法律进展:被捕"
+      ]
     }
   ],
   "initialized": true,
-  "last_run": "Wed, 30 Dec 2026 21:25:22 +0000",
+  "last_run": "Thu, 31 Dec 2026 01:49:40 +0000",
   "seen": [
     "03038cc5992eba28c0",
     "0a15cae305063cf406",
@@ -3186,7 +3307,8 @@
     "31bc4edb9df2e50bd4",
     "ddacd1e86c106a7d43",
     "1bfdc94c7b99e6ebcd",
-    "3148d58b42ef65a59c"
+    "3148d58b42ef65a59c",
+    "708493d67749d24cb5"
   ],
   "version": 2
 }
