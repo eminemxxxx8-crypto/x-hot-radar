@@ -3214,10 +3214,305 @@
       "stages": [
         "法律进展:被捕"
       ]
+    },
+    {
+      "anchors": [
+        "announces",
+        "international",
+        "retirement"
+      ],
+      "concepts": [],
+      "first_seen": "Thu, 31 Dec 2026 08:43:22 +0000",
+      "id": "29fd5803fcefdebb7d",
+      "person": "C罗",
+      "published": "Thu, 31 Dec 2026 02:01:50 +0000",
+      "reports": [
+        {
+          "key": "29fd5803fcefdebb7d",
+          "phase": "突发事件",
+          "published": "Thu, 31 Dec 2026 02:01:50 +0000",
+          "publisher": "dawn.com",
+          "rumor": false,
+          "source": "Dawn",
+          "stage": "突发事件",
+          "trusted": false,
+          "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE1HS0NTZW1wbXVsZXZVeldqQUN6YW50ZjlnVl9PRlVORUxYdV8ydTFuSlVzMHJHd0sxWTZKVVloaDNOdmRPdkJHZQ?oc=5"
+        }
+      ],
+      "stages": [
+        "突发事件"
+      ]
+    },
+    {
+      "anchors": [
+        "claude",
+        "他们",
+        "们停",
+        "传言",
+        "停了",
+        "回应",
+        "封禁",
+        "我把",
+        "把他",
+        "是我",
+        "蒸馏",
+        "遭封"
+      ],
+      "concepts": [],
+      "first_seen": "Thu, 31 Dec 2026 08:43:22 +0000",
+      "id": "c9ef29369c7367a5f2",
+      "person": "马斯克",
+      "published": "Thu, 31 Dec 2026 02:48:00 +0000",
+      "reports": [
+        {
+          "key": "c9ef29369c7367a5f2",
+          "phase": "突发事件",
+          "published": "Thu, 31 Dec 2026 02:48:00 +0000",
+          "publisher": "m.sohu.com",
+          "rumor": false,
+          "source": "搜狐网",
+          "stage": "突发事件",
+          "trusted": false,
+          "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOazdYemJDYWdzZkxXNlBYMGFDQ29jejFqRmhfamdIR3k3d05hZHpDQXJGdDhpTUlnazZXZHB1QTdGLWxCWXZaQjN6VTg4RTlJU1dtRVY5eUZuWHpvY0Y4QVc4MkpmejhVYlZHWGtPbHphWmYyN1JhbWZuN3lQUUR5eWpzN0p0cDU1?oc=5"
+        }
+      ],
+      "stages": []
+    },
+    {
+      "anchors": [
+        "anthropic",
+        "grok",
+        "spacex",
+        "主动",
+        "们主",
+        "停用",
+        "偷用",
+        "动停",
+        "回应",
+        "型训",
+        "封禁",
+        "我们",
+        "拉被",
+        "斯拉",
+        "是我",
+        "模型",
+        "波及",
+        "特斯",
+        "被波",
+        "训练",
+        "遭封"
+      ],
+      "concepts": [],
+      "first_seen": "Thu, 31 Dec 2026 08:43:22 +0000",
+      "id": "e0b5dfa33f1f095e88",
+      "person": "马斯克",
+      "published": "Thu, 31 Dec 2026 04:36:00 +0000",
+      "reports": [
+        {
+          "key": "e0b5dfa33f1f095e88",
+          "phase": "突发事件",
+          "published": "Thu, 31 Dec 2026 04:36:00 +0000",
+          "publisher": "nbd.com.cn",
+          "rumor": false,
+          "source": "每日经济新闻",
+          "stage": "突发事件",
+          "trusted": false,
+          "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBzRmlwdlJzd3BVNllhYWRKSTJ2NW54cHFwNElUSW9RXzZZaWR2dk5Vd3NibERfMG1KSy0wd0R2NVpFaXg1eE1mX1FxZ3Q1UDBXMm9nWjhnQ2ZWTW9PV2owN3N1Uk1tdw?oc=5"
+        }
+      ],
+      "stages": []
+    },
+    {
+      "anchors": [
+        "一章",
+        "业生",
+        "乐部",
+        "书写",
+        "俱乐",
+        "内尔",
+        "写职",
+        "利昂",
+        "前重",
+        "后一",
+        "回家",
+        "国王",
+        "坎普",
+        "塞罗",
+        "家了",
+        "巴塞",
+        "巴萨",
+        "役前",
+        "新浪",
+        "新闻",
+        "昂内",
+        "最后",
+        "浪新",
+        "涯最",
+        "王要",
+        "球俱",
+        "生涯",
+        "罗那",
+        "职业",
+        "要回",
+        "诺坎",
+        "足球",
+        "返巴",
+        "退役",
+        "那足",
+        "重返"
+      ],
+      "concepts": [],
+      "first_seen": "Thu, 31 Dec 2026 08:43:22 +0000",
+      "id": "bb3c276a0ddd3d625d",
+      "person": "梅西",
+      "published": "Thu, 31 Dec 2026 05:01:00 +0000",
+      "reports": [
+        {
+          "key": "bb3c276a0ddd3d625d",
+          "phase": "突发事件",
+          "published": "Thu, 31 Dec 2026 05:01:00 +0000",
+          "publisher": "sina.cn",
+          "rumor": false,
+          "source": "新浪网",
+          "stage": "突发事件",
+          "trusted": false,
+          "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBQNmdGUElBZGZaZ0dXN0dFdzRLSkpPUXJhTERRUmFSVmpIUWZ6SnhfaE40Z1pVblFLdWJaVVd1UVRaMkxTY25JeHFhRC0xSjM4eHVuVko3ODBEeFpibnhCOWg3dw?oc=5"
+        }
+      ],
+      "stages": []
+    },
+    {
+      "anchors": [
+        "assets",
+        "behalf",
+        "debts",
+        "husband",
+        "lee",
+        "min",
+        "off",
+        "pay",
+        "remarks",
+        "repaying",
+        "sang",
+        "stating",
+        "used",
+        "young"
+      ],
+      "concepts": [],
+      "first_seen": "Thu, 31 Dec 2026 08:43:22 +0000",
+      "id": "2c1d274fb42609c93e",
+      "person": "Lee Hye",
+      "published": "Thu, 31 Dec 2026 05:59:02 +0000",
+      "reports": [
+        {
+          "key": "2c1d274fb42609c93e",
+          "phase": "道歉回应",
+          "published": "Thu, 31 Dec 2026 05:59:02 +0000",
+          "publisher": "mt.co.kr",
+          "rumor": false,
+          "source": "머니투데이",
+          "stage": "道歉回应",
+          "trusted": false,
+          "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE41OUQwYXV0OVZCMGwwN0V0OXJSczVRLWxES3hGTVJpOGhkZjFvWS03bU5UMjc4RFhnZWR0VkswcWI2YlJ1dk92TUZ6ZzV0VldQbnZSd2hhemQzazQ0STRDUWt6UWtxMUdzdmVyVTlXdUcwaWY1WW5F?oc=5"
+        }
+      ],
+      "stages": []
+    },
+    {
+      "anchors": [
+        "divorce",
+        "post",
+        "rapper",
+        "social",
+        "won"
+      ],
+      "concepts": [
+        "social-post"
+      ],
+      "first_seen": "Thu, 31 Dec 2026 08:43:22 +0000",
+      "id": "763f94de3b86a3c3a8",
+      "person": "Yang Hong",
+      "published": "Thu, 31 Dec 2026 06:36:12 +0000",
+      "reports": [
+        {
+          "key": "763f94de3b86a3c3a8",
+          "phase": "争议线索",
+          "published": "Thu, 31 Dec 2026 06:36:12 +0000",
+          "publisher": "chosun.com",
+          "rumor": false,
+          "source": "조선일보",
+          "stage": "争议线索",
+          "trusted": false,
+          "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPVzdkclRLVUNqdUtSUXdaZUxrR09UOTBiRk9iR0RKaHVHSTg5X19qUU1uT2RvYkxhdTEtQ0V6Y2RkbGZGdnpMR19TTTRrT0R3RHRTU0x6R2VTdzZBd1JfS0Utc0lDYm1TeEtfcVRFYkJQVmRMdGxVM1htT01Lb2llTF9iMW12U2RoeGFYOXVR?oc=5"
+        }
+      ],
+      "stages": []
+    },
+    {
+      "anchors": [
+        "choose",
+        "gta",
+        "integrity",
+        "kordell",
+        "recent",
+        "truth"
+      ],
+      "concepts": [],
+      "first_seen": "Thu, 31 Dec 2026 08:43:22 +0000",
+      "id": "f7a0ba72323a94d140",
+      "person": "Michael Jai White",
+      "published": "Thu, 31 Dec 2026 06:59:00 +0000",
+      "reports": [
+        {
+          "key": "f7a0ba72323a94d140",
+          "phase": "公开回应",
+          "published": "Thu, 31 Dec 2026 06:59:00 +0000",
+          "publisher": "sportskeeda.com",
+          "rumor": false,
+          "source": "Sportskeeda",
+          "stage": "公开回应",
+          "trusted": false,
+          "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOdjBVTUJnbWZUTk5BN0pTd0F1YnZyNHpQdnhCQ1ZXUy1DOWg1c1d1RERfM0NfU3JQcE1uVVpVSjVmcGdmVW8xcEZ1bzFEck5yV2d3al81NXZUQU0tUHJJWW84U3F3QTlKeDlqWHhsS3BlYXN4bW13X2hMWllSVHhodWt6eFg2QnhjQW9YTXI2V3FhTTBpcnl5bm9zX2U3cDltT2FHYkdkWFpEemNSSTRuWjcxZUh1RUpNT1RSN2NpZGtmR3Bs?oc=5"
+        }
+      ],
+      "stages": []
+    },
+    {
+      "anchors": [
+        "attack",
+        "bollywood",
+        "dubai",
+        "goes",
+        "old",
+        "pahalgam",
+        "pak",
+        "party",
+        "post",
+        "viral"
+      ],
+      "concepts": [],
+      "first_seen": "Thu, 31 Dec 2026 08:43:22 +0000",
+      "id": "62bfe76b470e1c88c7",
+      "person": "Humayun Saeed",
+      "published": "Thu, 31 Dec 2026 07:20:07 +0000",
+      "reports": [
+        {
+          "key": "62bfe76b470e1c88c7",
+          "phase": "争议线索",
+          "published": "Thu, 31 Dec 2026 07:20:07 +0000",
+          "publisher": "filmibeat.com",
+          "rumor": false,
+          "source": "Filmibeat",
+          "stage": "争议线索",
+          "trusted": false,
+          "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxQWC1TcFFzY0xqMDJSS0d0cFJnT1pRN19XS1RMVk9sQVI4Yk42N05SX2xVSGJybFpvOHNnUFNXVF83R1JVbEFTNG85WjNaYUlHUFlxVGVHVUJIM3NnNE45aWM3MEoxQVd3TFNveldMckVpYndxSG50N283Tmg3MklLMFlaVDNsVHhscTZ1OGMyZDJHd1JTTDJEQWtHTUVDMC1tOGUwUjA3MEtVQXlQVHhOQjhUa1ZsTllkeWtGYTh0OHdCZU5qWkhOZzhxbm5zS2hFQi1zWFBkZFQ2WWY0b2YyVW9jT29oLTB4ZWdSOVhUSQ?oc=5"
+        }
+      ],
+      "stages": []
     }
   ],
   "initialized": true,
-  "last_run": "Thu, 31 Dec 2026 01:49:40 +0000",
+  "last_run": "Thu, 31 Dec 2026 08:43:22 +0000",
   "seen": [
     "03038cc5992eba28c0",
     "0a15cae305063cf406",
