@@ -3365,10 +3365,100 @@
         }
       ],
       "stages": []
+    },
+    {
+      "anchors": [
+        "altercation",
+        "driver",
+        "ride",
+        "share"
+      ],
+      "concepts": [],
+      "first_seen": "Fri, 01 Jan 2027 02:57:44 +0000",
+      "id": "bf53227dcaece2e5d4",
+      "person": "Kiefer Sutherland",
+      "published": "Thu, 31 Dec 2026 23:15:00 +0000",
+      "reports": [
+        {
+          "key": "bf53227dcaece2e5d4",
+          "phase": "法律进展:起诉",
+          "published": "Thu, 31 Dec 2026 23:15:00 +0000",
+          "publisher": "nbclosangeles.com",
+          "rumor": false,
+          "source": "NBC Los Angeles",
+          "stage": "法律进展",
+          "trusted": false,
+          "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxONU93NGNsOXJUY3lLajFhc1kxRDZIQzgxSEdlWGY2Wmk4eDluTzIta21ER0VVck16UFktY0tiTXpZTzJIZUlpUVNZUXhiLVZXYzBBMUVBVnFUTHJ3dFRoNlZRblVMZHJhMkpjV2RELVBqM01hdEVQa213bGY1RGZmYloxcmVsWVBCRk1SU2w3dkJPaV9pOFVyMTlHbVczVHFsbEVvMmsxcWJBTDdi0gG0AUFVX3lxTE1ZNWRRQzBkOWJWTjJWUXpXLWhpMHFxNkRMTTZ2ZkxYOWdKTmVpSkpaYS1fRk1ZRGpna0dicnJMRGIzWVlqa0txUFNFaEJGN2YzYVhxZjNxTlhVV2w1RldLMm16eFpWNE0xcmVNR1VKR0ZfSTNQMVI0YjQ0MnREeGVwRDZqd1JJQjJkU00zVFJJX21VV3RtdGc5b3RFY214QkpCaVdWSlhRU0VUVWE2clI4cERPZw?oc=5"
+        }
+      ],
+      "stages": []
+    },
+    {
+      "anchors": [
+        "answered",
+        "glaser",
+        "globes",
+        "golden",
+        "hours",
+        "nikki",
+        "once",
+        "roasting",
+        "swift",
+        "wary"
+      ],
+      "concepts": [],
+      "first_seen": "Fri, 01 Jan 2027 02:57:44 +0000",
+      "id": "ff17262cecdda2c80e",
+      "person": "泰勒斯威夫特",
+      "published": "Fri, 01 Jan 2027 00:15:00 +0000",
+      "reports": [
+        {
+          "key": "ff17262cecdda2c80e",
+          "phase": "道歉回应",
+          "published": "Fri, 01 Jan 2027 00:15:00 +0000",
+          "publisher": "yahoo.com",
+          "rumor": false,
+          "source": "Yahoo",
+          "stage": "道歉回应",
+          "trusted": false,
+          "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNVDdGZmtlSi1od3Z1RllTUnVIU2ZIVDJmalZtX3FXbFJ4Qm9RQkdvVHdsUHFKQVgxdmMwVVE0YWlSNGRtOVMzRXNlSy1aSHJBOXp0YzJodXVIQmhSbjBNVjU2Mmt6dTIwV2pJNWx3ejdoaDBnd2VFRFY5YUdkS01ONVFXWjl6enNkRUNiclZsdFZhOFVfLUNteXpxaTN5RldXakVJMnFB?oc=5"
+        }
+      ],
+      "stages": []
+    },
+    {
+      "anchors": [
+        "claimed",
+        "cop",
+        "damages",
+        "drunk",
+        "got",
+        "just",
+        "pop"
+      ],
+      "concepts": [],
+      "first_seen": "Fri, 01 Jan 2027 02:57:44 +0000",
+      "id": "4825e32de75cf7f37f",
+      "person": "Was Wrongly",
+      "published": "Fri, 01 Jan 2027 00:38:21 +0000",
+      "reports": [
+        {
+          "key": "4825e32de75cf7f37f",
+          "phase": "法律进展:被捕",
+          "published": "Fri, 01 Jan 2027 00:38:21 +0000",
+          "publisher": "suggest.com",
+          "rumor": false,
+          "source": "www.suggest.com",
+          "stage": "法律进展",
+          "trusted": false,
+          "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQYVRuaDJpcER1cVh4MzFacFQ2Mlo2RjJ5TFJaLUpyOFFHTEpFNUJMSlNaU1Q3cWpmeVFQM1Azd2c3T3QxbFFuRWFhc0tYSGM0Skk3TVVZZUtiekNWWGRvbE5ZTlJvMjZpRjBBV0pUNGR0aXJkOXNqSUI4aVFtaVZrVGozLUZqcXFheTEyVko4bzBnT1h4dTNQOU5Xdkp2eXlTOWk5UlZuNU9vOENaMElvZHlOOTAzdS10UFBvTldqcC1iYU1lZk8wQWtIZmQ?oc=5"
+        }
+      ],
+      "stages": []
     }
   ],
   "initialized": true,
-  "last_run": "Thu, 31 Dec 2026 22:22:38 +0000",
+  "last_run": "Fri, 01 Jan 2027 02:57:44 +0000",
   "seen": [
     "03038cc5992eba28c0",
     "0a15cae305063cf406",
