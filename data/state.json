@@ -2,400 +2,6 @@
   "events": [
     {
       "anchors": [
-        "spacex",
-        "一样",
-        "享英",
-        "他客",
-        "们和",
-        "价格",
-        "伟达",
-        "其他",
-        "否认",
-        "和其",
-        "客户",
-        "我们",
-        "户价",
-        "折扣",
-        "格一",
-        "殊折",
-        "片特",
-        "特殊",
-        "芯片",
-        "英伟",
-        "达芯"
-      ],
-      "concepts": [],
-      "first_seen": "Tue, 29 Dec 2026 11:36:52 +0000",
-      "id": "5f94a54546ff715bea",
-      "person": "马斯克",
-      "published": "Tue, 29 Dec 2026 06:22:54 +0000",
-      "reports": [
-        {
-          "key": "5f94a54546ff715bea",
-          "phase": "公开回应",
-          "published": "Tue, 29 Dec 2026 06:22:54 +0000",
-          "publisher": "tech.ifeng.com",
-          "rumor": false,
-          "source": "凤凰网科技",
-          "stage": "公开回应",
-          "trusted": false,
-          "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE56Q211a2VacDBYUDlQdTEwNEZkUUYyZ3NVdmRqME1SbU1oQ2luRlhybnlSMnM2Mmh0aDZyOWViYU5LYm9HZkllaUhIdXE?oc=5"
-        },
-        {
-          "key": "6f1d181851378cc831",
-          "phase": "公开回应",
-          "published": "Tue, 29 Dec 2026 06:22:54 +0000",
-          "publisher": "finance.sina.com.cn",
-          "rumor": false,
-          "source": "新浪财经",
-          "stage": "公开回应",
-          "trusted": false,
-          "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBqOWdscGpFNnRhVHFjY0pVOWNJUzNJNHNoSXN2Wlp3MjRUZ01GdlJneW42V0R3MGZ6M3hEY3lsQnlNMm1YQjVqckp4RlE1QnJLUHZ1akN4OWdxaU0tSHhnYzBmdnRQZ2xGajhHS09QSmlCM0NYNlNfYU5LSjVGOVU?oc=5"
-        },
-        {
-          "key": "3b65a43cc2368f585e",
-          "phase": "公开回应",
-          "published": "Tue, 29 Dec 2026 08:43:37 +0000",
-          "publisher": "xnews.jin10.com",
-          "rumor": false,
-          "source": "金十数据",
-          "stage": "公开回应",
-          "trusted": false,
-          "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE14OWl6WTNxZnY3X3ZuZmdOZHpnMFlfTGJZbjNlZnN3dXY4XzVZcnotdWdwTTlGYnRZSFl5a1ZtQlpCUWNYMlRNeUJMZUREdUE?oc=5"
-        }
-      ],
-      "stages": []
-    },
-    {
-      "anchors": [
-        "亚马",
-        "人快",
-        "他们",
-        "代人",
-        "代表",
-        "们代",
-        "们这",
-        "励后",
-        "后人",
-        "尔他",
-        "役了",
-        "快要",
-        "我们",
-        "未来",
-        "激励",
-        "着未",
-        "表着",
-        "要退",
-        "这代",
-        "退役",
-        "马尔"
-      ],
-      "concepts": [],
-      "first_seen": "Tue, 29 Dec 2026 11:36:52 +0000",
-      "id": "e6a89ed3816b99dbb2",
-      "person": "梅西",
-      "published": "Tue, 29 Dec 2026 06:25:11 +0000",
-      "reports": [
-        {
-          "key": "e6a89ed3816b99dbb2",
-          "phase": "突发事件",
-          "published": "Tue, 29 Dec 2026 06:25:11 +0000",
-          "publisher": "k.sina.com.cn",
-          "rumor": false,
-          "source": "新浪网",
-          "stage": "突发事件",
-          "trusted": false,
-          "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE81ZnlzZ3BDcldQdWNWYXV6WmQ3eGNreUpqTWVGVmljZWJLU3ZPUUtTU09yT3RHNlpqRmNQeGlnV09zR0JRRl9iQmZVRmJOM0Y2eEVLRUZ0OG5pS09EbUx5U3ljVGY0VkNYOEJId3dGeEQtTDQ?oc=5"
-        }
-      ],
-      "stages": []
-    },
-    {
-      "anchors": [
-        "丝顶",
-        "他再",
-        "停止",
-        "催他",
-        "再进",
-        "吁各",
-        "各国",
-        "呼吁",
-        "国领",
-        "妻子",
-        "子催",
-        "就退",
-        "战争",
-        "止战",
-        "球就",
-        "理解",
-        "粉丝",
-        "级理",
-        "罗呼",
-        "罗妻",
-        "袖停",
-        "退役",
-        "顶级",
-        "领袖"
-      ],
-      "concepts": [],
-      "first_seen": "Tue, 29 Dec 2026 11:36:52 +0000",
-      "id": "76b3ab9c424159dea0",
-      "person": "梅西",
-      "published": "Tue, 29 Dec 2026 06:36:00 +0000",
-      "reports": [
-        {
-          "key": "76b3ab9c424159dea0",
-          "phase": "突发事件",
-          "published": "Tue, 29 Dec 2026 06:36:00 +0000",
-          "publisher": "sina.cn",
-          "rumor": false,
-          "source": "新浪网",
-          "stage": "突发事件",
-          "trusted": false,
-          "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9Tdm1FZ1N0enVrc2YyTEhZRTZnUHU5Zjh0R0JaMFNfREg3UXdwWHBtX01icS02TENrZW9DOV9aMF9tVmtscTdOTmRjdV96Q1hJbWtNeEZFLTZ2dUR2MTd0TDJRZw?oc=5"
-        }
-      ],
-      "stages": []
-    },
-    {
-      "anchors": [
-        "defaming",
-        "harassing",
-        "stage",
-        "women"
-      ],
-      "concepts": [
-        "sexual"
-      ],
-      "first_seen": "Tue, 29 Dec 2026 11:36:52 +0000",
-      "id": "7d70086294ba5d3943",
-      "person": "Usman Raj",
-      "published": "Tue, 29 Dec 2026 07:45:40 +0000",
-      "reports": [
-        {
-          "key": "7d70086294ba5d3943",
-          "phase": "法律进展:起诉",
-          "published": "Tue, 29 Dec 2026 07:45:40 +0000",
-          "publisher": "thecurrent.pk",
-          "rumor": false,
-          "source": "The Current",
-          "stage": "法律进展",
-          "trusted": false,
-          "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxObGh0V0R3VmNNTnhTNjFreTVQak5rOW5zWXhSb1BfVzRwTThDN2tCV2pjN0xpTFVlSlhYbVZVS3p5OHc4TWpIY3BDbWpRYlVlVnluZjd4Sl9ZdHhXUEgyT2RsaVpESVpHTDMzWC1OaWhVeC1vLVF6bzhzUmtuS1FsNEFDU2ZKV2RMT054VmpnNHZKYXNrN3Zv?oc=5"
-        }
-      ],
-      "stages": []
-    },
-    {
-      "anchors": [
-        "亚马",
-        "伟大",
-        "别奖",
-        "大特",
-        "奖称",
-        "好亚",
-        "尔等",
-        "快退",
-        "新星",
-        "最伟",
-        "特别",
-        "看好",
-        "称与",
-        "等新",
-        "罗获",
-        "获最",
-        "退役",
-        "马尔"
-      ],
-      "concepts": [],
-      "first_seen": "Tue, 29 Dec 2026 11:36:52 +0000",
-      "id": "bd0dc5f251c06d5207",
-      "person": "梅西",
-      "published": "Tue, 29 Dec 2026 09:29:41 +0000",
-      "reports": [
-        {
-          "key": "bd0dc5f251c06d5207",
-          "phase": "突发事件",
-          "published": "Tue, 29 Dec 2026 09:29:41 +0000",
-          "publisher": "k.sina.com.cn",
-          "rumor": false,
-          "source": "新浪网",
-          "stage": "突发事件",
-          "trusted": false,
-          "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9lTG5HZzJOMTVvaGl3QlZvVy04YWNPMVB0NHZVTjVFZk1NZHVxZFo2LWZjWjZNblk1SFVjSWxvSDhIT3g1U2lfVTIzYU4wMkxHV3gxbGpRaHo5a19jUDFKVjlueHdieGp3andFc3FZb21VM1U?oc=5"
-        }
-      ],
-      "stages": []
-    },
-    {
-      "anchors": [
-        "anthropic",
-        "claude",
-        "dram",
-        "inc",
-        "ionq",
-        "spacex",
-        "伟达",
-        "内置",
-        "划推",
-        "力士",
-        "否认",
-        "堆叠",
-        "士涨",
-        "备检",
-        "子计",
-        "念股",
-        "折扣",
-        "推出",
-        "旗下",
-        "曝内",
-        "桌面",
-        "检测",
-        "概念",
-        "模块",
-        "殊折",
-        "测模",
-        "海力",
-        "涨超",
-        "涨近",
-        "片特",
-        "版被",
-        "特殊",
-        "盘前",
-        "算概",
-        "置设",
-        "美股",
-        "股盘",
-        "股齐",
-        "芯片",
-        "英伟",
-        "获英",
-        "被曝",
-        "计划",
-        "计算",
-        "设备",
-        "达芯",
-        "量子",
-        "面版",
-        "齐涨"
-      ],
-      "concepts": [],
-      "first_seen": "Tue, 29 Dec 2026 11:36:52 +0000",
-      "id": "c3e89cbbf73f162cdf",
-      "person": "马斯克",
-      "published": "Tue, 29 Dec 2026 09:43:00 +0000",
-      "reports": [
-        {
-          "key": "c3e89cbbf73f162cdf",
-          "phase": "公开回应",
-          "published": "Tue, 29 Dec 2026 09:43:00 +0000",
-          "publisher": "nbd.com.cn",
-          "rumor": false,
-          "source": "每日经济新闻",
-          "stage": "公开回应",
-          "trusted": false,
-          "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1acmM1Vkk0MEI2WEhIUmwtZ3NnUVp0NGNKSnNmOG1mSFhxb2hsVHdSckVINEdMUzZJUUEweGtwaGszbmFHTHNQUkJPdWE1OUlIeTR1MkN2WVR3bTdLZXNiSG9MQzFRdw?oc=5"
-        }
-      ],
-      "stages": []
-    },
-    {
-      "anchors": [
-        "gives",
-        "jorge",
-        "mendes",
-        "retirement",
-        "word"
-      ],
-      "concepts": [],
-      "first_seen": "Tue, 29 Dec 2026 11:36:52 +0000",
-      "id": "dafd5fd3d6cc02f98b",
-      "person": "C罗",
-      "published": "Tue, 29 Dec 2026 10:21:04 +0000",
-      "reports": [
-        {
-          "key": "dafd5fd3d6cc02f98b",
-          "phase": "突发事件",
-          "published": "Tue, 29 Dec 2026 10:21:04 +0000",
-          "publisher": "gulfnews.com",
-          "rumor": false,
-          "source": "Gulf News",
-          "stage": "突发事件",
-          "trusted": false,
-          "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOUFhCNHJqWDcyZUo1QXJXWFpPdE5ONHFic2JNTmhNckVQRUhJaGNFd1dDdWZXMkZKSXBobkYxTU1nZEVEY0F1eEJJWEtUZmtFTEVMN1Rrb3kxeEhySzZONEZjNHlJdnN1QzBOSnRuTG56ZzZ6Qlp5eEZoUF9yRG5IczhjVU9qZWx5bUFJdG5LWXVsQWhFbTRuRlVhWmhIYXpWZHU1TzBkenRfemZ2RG9XenVUUDJzQdIByAFBVV95cUxOYjJ4QmdHUmg4aTRGWERGTnBDWUZsSjgxSVFoY1NpdEQ0X1A4N3FmWk1HNnR0Q3lxelh4ZlBtSUh6eHJPbVZsLVhsUmEzVXhTZHFlaTF6bzlFT01GTzdfRC1zX0tsaWcwaFdFcUctUWhZWW00ZUowMWtlb044RHU0OEkzRjBlcllMbURTQ1l5M25MeW1NRXVzalhkWWpCc3hGcEtaZnZlZjgyek5xa0xvdXNPNUI5YzdBNjd2dktDMkNQQXNOTThFag?oc=5"
-        }
-      ],
-      "stages": []
-    },
-    {
-      "anchors": [
-        "催再",
-        "再进",
-        "别奖",
-        "奖特",
-        "妻子",
-        "子催",
-        "特别",
-        "环球",
-        "球奖",
-        "球足",
-        "球退",
-        "获环",
-        "足球",
-        "退役"
-      ],
-      "concepts": [],
-      "first_seen": "Tue, 29 Dec 2026 11:36:52 +0000",
-      "id": "35db3c864f510cbecb",
-      "person": "C罗",
-      "published": "Tue, 29 Dec 2026 10:43:48 +0000",
-      "reports": [
-        {
-          "key": "35db3c864f510cbecb",
-          "phase": "突发事件",
-          "published": "Tue, 29 Dec 2026 10:43:48 +0000",
-          "publisher": "k.sina.com.cn",
-          "rumor": false,
-          "source": "新浪网",
-          "stage": "突发事件",
-          "trusted": false,
-          "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBkcXlTOFQ2STRtWmRQNnN0X0VMYjJDYVdUVHljZS1jd1R0UW9BR1BRR1ozbVRMdXRZeWF6QTJxbVpZM1NfbFNCTWZaQVdJV01JWEhXRXktM05WZklEemVoMnQwVmwyRHhXTGhkc1dsSDVLaW8?oc=5"
-        }
-      ],
-      "stages": []
-    },
-    {
-      "anchors": [
-        "awkward",
-        "leaked",
-        "moment",
-        "plan",
-        "retirement",
-        "seemingly",
-        "teammate"
-      ],
-      "concepts": [],
-      "first_seen": "Tue, 29 Dec 2026 11:36:52 +0000",
-      "id": "9179f206df8dad6840",
-      "person": "C罗",
-      "published": "Tue, 29 Dec 2026 11:15:17 +0000",
-      "reports": [
-        {
-          "key": "9179f206df8dad6840",
-          "phase": "突发事件",
-          "published": "Tue, 29 Dec 2026 11:15:17 +0000",
-          "publisher": "talksport.com",
-          "rumor": false,
-          "source": "talkSPORT",
-          "stage": "突发事件",
-          "trusted": false,
-          "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQZTZCMnR2clgxTmcxdU8xUGJ2QWp2cUtTZWM5dkJTZFpINDFnUUw0YzZxNkJITWZzYnVLa0hYdmJ5bS1jc2xmNkgxVVFGaHZnMUtMcnUxckVIeTNMZmJtUEJjU2U4YjVfMVlvZV9VVkdlNXItOWxreHdVdDFKS3lYbA?oc=5"
-        }
-      ],
-      "stages": []
-    },
-    {
-      "anchors": [
         "三年",
         "产权",
         "告别",
@@ -2870,10 +2476,200 @@
         }
       ],
       "stages": []
+    },
+    {
+      "anchors": [
+        "calling",
+        "games",
+        "gta",
+        "time",
+        "video",
+        "wasted"
+      ],
+      "concepts": [],
+      "first_seen": "Fri, 01 Jan 2027 18:40:53 +0000",
+      "id": "6460d87aa3bc994125",
+      "person": "Sparks Backlash",
+      "published": "Fri, 01 Jan 2027 12:00:01 +0000",
+      "reports": [
+        {
+          "key": "6460d87aa3bc994125",
+          "phase": "争议线索",
+          "published": "Fri, 01 Jan 2027 12:00:01 +0000",
+          "publisher": "levelup.com",
+          "rumor": false,
+          "source": "www.levelup.com",
+          "stage": "争议线索",
+          "trusted": false,
+          "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPSW9hWHVwTDRzanlUeHdqclhRUDc2NUNGNkJaSTJmeFhwbC02dW84Zzhuc2RyNWJob3p1NDFwOFVGY2dsTVZ0N0ZEdlliWnVyRnlQdjJ2eUZyekIyYlVJMUlHNkwwQXhXUGpIWGtRVndJM0x1YnVpNUkzNkYyZ3dIUGRuQWtLSUFkNHNoZXpLRzhRc2NKZl8taGUtaVZoLTg?oc=5"
+        }
+      ],
+      "stages": []
+    },
+    {
+      "anchors": [
+        "争议",
+        "份争",
+        "其在",
+        "再陷",
+        "出生",
+        "和长",
+        "在西",
+        "强调",
+        "母强",
+        "牙出",
+        "班牙",
+        "生和",
+        "祖母",
+        "西班",
+        "调其",
+        "身份",
+        "长大",
+        "陷身"
+      ],
+      "concepts": [],
+      "first_seen": "Fri, 01 Jan 2027 18:40:53 +0000",
+      "id": "c61c7d0170aede66db",
+      "person": "亚马尔",
+      "published": "Fri, 01 Jan 2027 13:35:00 +0000",
+      "reports": [
+        {
+          "key": "c61c7d0170aede66db",
+          "phase": "争议线索",
+          "published": "Fri, 01 Jan 2027 13:35:00 +0000",
+          "publisher": "m.dongqiudi.com",
+          "rumor": false,
+          "source": "懂球帝",
+          "stage": "争议线索",
+          "trusted": false,
+          "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBiTTZyalU5N3Bzdko3T0lfR20wQkJZQTUyc1pGUWxSUXc5MkNtWEFLbG40R09KYUI5aGV0cnhLNjFqQVNibnVwOHNNdHROdGtGX25jVENSYw?oc=5"
+        }
+      ],
+      "stages": []
+    },
+    {
+      "anchors": [
+        "blockbuster",
+        "bold",
+        "cavan",
+        "christian",
+        "glory",
+        "leads",
+        "lionel",
+        "makes",
+        "mls",
+        "move",
+        "predictions",
+        "pulisic",
+        "retires",
+        "soccer",
+        "sullivan",
+        "usmnt"
+      ],
+      "concepts": [],
+      "first_seen": "Fri, 01 Jan 2027 18:40:53 +0000",
+      "id": "a0bb7f73990879c4e6",
+      "person": "梅西",
+      "published": "Fri, 01 Jan 2027 14:11:12 +0000",
+      "reports": [
+        {
+          "key": "a0bb7f73990879c4e6",
+          "phase": "突发事件",
+          "published": "Fri, 01 Jan 2027 14:11:12 +0000",
+          "publisher": "goal.com",
+          "rumor": false,
+          "source": "Goal.com",
+          "stage": "突发事件",
+          "trusted": false,
+          "url": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxONFJCVXdiS3c4eXpycXBZUkNMalZhQVR3S2hSa2dieHR2dU8walBMTUUtdDluWk5ieFRtczgzcVJ6QmljOHBQdkt6XzRWdFRycThmRVlnLU9nclNJTnlmQ1c0S0IwdXBESDVOdTlRbUJ6aXYxeG8tbVFRcmFlY2t2NUt3X1JNT21FQnZteVpiYzJNa0Rtdkl2eFZOUk40OGlhcENiTkNqajFEZDVQWW1GU0pNSHpMcEpNLTFab3N2R0lQY0l3LXFqUkhUZlJZdTRubkRLSmZkRU90TWxoVi1SemlVNTg1Qk91eld4RHd6UEdoRWpoU0ltSG5JWWE?oc=5"
+        }
+      ],
+      "stages": []
+    },
+    {
+      "anchors": [
+        "gaming",
+        "gta",
+        "recent"
+      ],
+      "concepts": [],
+      "first_seen": "Fri, 01 Jan 2027 18:40:53 +0000",
+      "id": "53defb26f5c35bc93f",
+      "person": "Breaks His Silence",
+      "published": "Fri, 01 Jan 2027 14:40:00 +0000",
+      "reports": [
+        {
+          "key": "53defb26f5c35bc93f",
+          "phase": "争议线索",
+          "published": "Fri, 01 Jan 2027 14:40:00 +0000",
+          "publisher": "fandomwire.com",
+          "rumor": false,
+          "source": "FandomWire",
+          "stage": "争议线索",
+          "trusted": false,
+          "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPSU9VckludHY3aVIyTWVTa2pMcnpRQ2lxOWItZzhraTBLS1h0M2xjNnNVNlBqUjlmbUpTS0s4SHVFbUlPLU84NWN1bGs0Tk01d2J3Wi1OWlRLX3BxYlNGSlBsMUw1VjRSUlVvTWpBTjUwb3hha2trbHBoNFZFdlg1QS1RVTZCY3FGSEZ3?oc=5"
+        }
+      ],
+      "stages": []
+    },
+    {
+      "anchors": [
+        "powerful",
+        "save",
+        "sharp",
+        "strike",
+        "watch"
+      ],
+      "concepts": [],
+      "first_seen": "Fri, 01 Jan 2027 18:40:53 +0000",
+      "id": "82a1f87747b6cf1041",
+      "person": "C罗",
+      "published": "Fri, 01 Jan 2027 17:34:23 +0000",
+      "reports": [
+        {
+          "key": "82a1f87747b6cf1041",
+          "phase": "公开回应",
+          "published": "Fri, 01 Jan 2027 17:34:23 +0000",
+          "publisher": "fox.com",
+          "rumor": false,
+          "source": "FOX One",
+          "stage": "公开回应",
+          "trusted": false,
+          "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNbi1uWHM0Z0NIRkpsemNhTV8wRVhvd0VmTlhXc3pMN3E2OE8wenBNMWRiYUZFcXZqdG5Xd0daUDlwSFZ4QTJhTkRzV3ZmM3BUdUZXV1g1WWVpdTFzd1hRb1BuZi1KQloybEUxQWFmekdXeVBtWm5VbU85QmRBQS1QNmNLY1BpSEZsM2ZxcTNYa2NYYU50WHA2ajRjVDZKdS1XY2JxX3BQblpmc3I5ay1JWTkxOA?oc=5"
+        }
+      ],
+      "stages": []
+    },
+    {
+      "anchors": [
+        "acrobatic",
+        "hilal",
+        "shot",
+        "watch"
+      ],
+      "concepts": [],
+      "first_seen": "Fri, 01 Jan 2027 18:40:53 +0000",
+      "id": "82d98619389dd005e4",
+      "person": "C罗",
+      "published": "Fri, 01 Jan 2027 18:02:39 +0000",
+      "reports": [
+        {
+          "key": "82d98619389dd005e4",
+          "phase": "公开回应",
+          "published": "Fri, 01 Jan 2027 18:02:39 +0000",
+          "publisher": "fox.com",
+          "rumor": false,
+          "source": "FOX One",
+          "stage": "公开回应",
+          "trusted": false,
+          "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOV3NudGx3UURVcHJ2SlI2eWQxamlvWmlxZUZ1OXZyR0tqMzJLQzlfc2JhUFZidk5mMjBxRldLNUlmNV9IM0lOZlRtdHlUclJxWkVRVTE3TGY4UEZKYjNhSWhlYTFsMUtKMU55cHdiQlJ5MHo5MHlhOEpZemZFaHlfY0NpdjR3cHVzVm9sSUQtX25KZWZ3MUItakdudE1MT2JDOVQzU1YyY3k?oc=5"
+        }
+      ],
+      "stages": []
     }
   ],
   "initialized": true,
-  "last_run": "Fri, 01 Jan 2027 10:54:30 +0000",
+  "last_run": "Fri, 01 Jan 2027 18:40:53 +0000",
   "seen": [
     "03038cc5992eba28c0",
     "0a15cae305063cf406",
