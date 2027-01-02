@@ -2412,10 +2412,182 @@
         }
       ],
       "stages": []
+    },
+    {
+      "anchors": [
+        "blood",
+        "money",
+        "performance",
+        "receiving",
+        "year"
+      ],
+      "concepts": [],
+      "first_seen": "Sat, 02 Jan 2027 13:58:28 +0000",
+      "id": "070ea014a9c807922d",
+      "person": "Rain Faces Heavy",
+      "published": "Sat, 02 Jan 2027 07:13:00 +0000",
+      "reports": [
+        {
+          "key": "070ea014a9c807922d",
+          "phase": "争议线索",
+          "published": "Sat, 02 Jan 2027 07:13:00 +0000",
+          "publisher": "news.sbs.co.kr",
+          "rumor": false,
+          "source": "SBS 뉴스",
+          "stage": "争议线索",
+          "trusted": false,
+          "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE41X1hDRE50UGpibzlzU1MzcEVLRmdEZVRfRzVZR1Y3UlowZ29adEJaSGpYbTVwSDE1SGZaSmMwZWJuaU9GYVNYT19hVENfY0ljX2w1am9UTkt3T3pQWmpCb3NyMkkxNDdjT3ZGdVVB0gFmQVVfeXFMUE8tTE5OLUZ3eFJlQlczb3VsdXU0NVZlY0UzOTRjVlBqVU81QjNmTG5vZFFuSGJBdXlqMVR0RHpLVFlESFZ1X3IwcndlOFhmbUxfZjMzRElmRFR5RVV6NGpuWWxoUTBR?oc=5"
+        }
+      ],
+      "stages": []
+    },
+    {
+      "anchors": [
+        "cardiac",
+        "dies",
+        "found"
+      ],
+      "concepts": [],
+      "first_seen": "Sat, 02 Jan 2027 13:58:28 +0000",
+      "id": "bf3d0cfe591486cc55",
+      "person": "Hayden Panettiere",
+      "published": "Sat, 02 Jan 2027 09:13:42 +0000",
+      "reports": [
+        {
+          "key": "bf3d0cfe591486cc55",
+          "phase": "法律进展:被捕",
+          "published": "Sat, 02 Jan 2027 09:13:42 +0000",
+          "publisher": "abcnews.com",
+          "rumor": false,
+          "source": "ABC News - Breaking News, Latest News and Videos",
+          "stage": "法律进展",
+          "trusted": false,
+          "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9zSjV5eGxNbk1wWUlEX0trWENkcE90aUtQQ3c2YVVXT05lbHJFYjB3bjd6NVFXM2Y5YnloR2JhaFRUUjl1Ym13MEozamxLeWhuNnlkUzFPaS1DdEgySlZHNUEyc1ZrMWZSMUdpRDJOUzRpMEVrOWfSAXtBVV95cUxOa0lEdXdRSVBuaS1vazlmNXhzeTVuSGhnVXpxdDNGTFJEYTc4cEpGeEJEREw0by00M185SzEyeXZERlU5RnJIbnREZ1RsV0tmNnRpTmtPM3NLblBiS1ZtYndUbGNybDZGdjVrR0dRMlRhbXZ3cFhxT2c0Qms?oc=5"
+        }
+      ],
+      "stages": []
+    },
+    {
+      "anchors": [
+        "一粒",
+        "下的",
+        "为一",
+        "争议",
+        "到底",
+        "剩下",
+        "历史",
+        "因为",
+        "头球",
+        "底是",
+        "数到",
+        "是历",
+        "每一",
+        "涯进",
+        "球数",
+        "球迷",
+        "生涯",
+        "的每",
+        "粒争",
+        "粒进",
+        "议头",
+        "还是",
+        "进球",
+        "都是"
+      ],
+      "concepts": [],
+      "first_seen": "Sat, 02 Jan 2027 13:58:28 +0000",
+      "id": "534167446386a52b76",
+      "person": "C罗",
+      "published": "Sat, 02 Jan 2027 09:34:46 +0000",
+      "reports": [
+        {
+          "key": "534167446386a52b76",
+          "phase": "争议线索",
+          "published": "Sat, 02 Jan 2027 09:34:46 +0000",
+          "publisher": "timeline.sohu.com",
+          "rumor": false,
+          "source": "搜狐网",
+          "stage": "争议线索",
+          "trusted": false,
+          "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5SQnpfbTFjMDY1RTlXTm5PWWIyaGFwT04zVEFyQ3pPUnlCYjNkUjQ5dE5EYXdlUkJlUEk2VGtmbDBKWHg4UzFfVXUybU16a2QwdmJz?oc=5"
+        }
+      ],
+      "stages": []
+    },
+    {
+      "anchors": [
+        "tvb",
+        "世引",
+        "争议",
+        "亲离",
+        "公开",
+        "关系",
+        "因母",
+        "女演",
+        "已缓",
+        "开指",
+        "引争",
+        "指责",
+        "母亲",
+        "演员",
+        "离世",
+        "称关",
+        "系已",
+        "缓和"
+      ],
+      "concepts": [],
+      "first_seen": "Sat, 02 Jan 2027 13:58:28 +0000",
+      "id": "bbf3611aeef266fec9",
+      "person": "回应妹妹",
+      "published": "Sat, 02 Jan 2027 10:20:28 +0000",
+      "reports": [
+        {
+          "key": "bbf3611aeef266fec9",
+          "phase": "争议线索",
+          "published": "Sat, 02 Jan 2027 10:20:28 +0000",
+          "publisher": "timeline.sohu.com",
+          "rumor": false,
+          "source": "搜狐网",
+          "stage": "争议线索",
+          "trusted": false,
+          "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE50R2hxX2trY1BYUnpVTC12a09LSHZJQzZkYW80NXNUMVRvN0g2X3dNZVNYX0xBcDlMQmw0cDVMczZncHZWeVo3ekpqMVB5TTVoQWJj?oc=5"
+        }
+      ],
+      "stages": []
+    },
+    {
+      "anchors": [
+        "arsenal",
+        "mourinho",
+        "move",
+        "names",
+        "replacement",
+        "talk",
+        "vinicius"
+      ],
+      "concepts": [],
+      "first_seen": "Sat, 02 Jan 2027 13:58:28 +0000",
+      "id": "3f6a80c543038a4eab",
+      "person": "姆巴佩",
+      "published": "Sat, 02 Jan 2027 11:06:27 +0000",
+      "reports": [
+        {
+          "key": "3f6a80c543038a4eab",
+          "phase": "公开回应",
+          "published": "Sat, 02 Jan 2027 11:06:27 +0000",
+          "publisher": "goal.com",
+          "rumor": false,
+          "source": "Goal.com",
+          "stage": "公开回应",
+          "trusted": false,
+          "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOdTFlR0VjVmktWmtCUEVtY29OYUZYc1ViYm5lR2RpX2QzZjJFY1ZNcmFKUEV0UlBFS3BKTHlpOFRLZnNHNXpjcThDYk0xUGQ2OUpxd3J6dDc3ekxFeV9GRkxFbkN6elFYbk92WWlyQ0FDeERlT2ZFZVhHWUc1bXRYRDhqVGs3QkFwUFNaRUVRR0hpbDhCV3pNRFlNTEtOdGNqVFgtb0I1Q1FDWklNTVpWOFV3MUQtZ1p3M1dmcFlvSzdhclhsLUlOTmZR?oc=5"
+        }
+      ],
+      "stages": []
     }
   ],
   "initialized": true,
-  "last_run": "Sat, 02 Jan 2027 06:27:09 +0000",
+  "last_run": "Sat, 02 Jan 2027 13:58:28 +0000",
   "seen": [
     "03038cc5992eba28c0",
     "0a15cae305063cf406",
