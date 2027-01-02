@@ -2,199 +2,6 @@
   "events": [
     {
       "anchors": [
-        "三年",
-        "产权",
-        "告别",
-        "小蓝",
-        "年后",
-        "律所",
-        "权律",
-        "知识",
-        "蓝鸟",
-        "识产",
-        "诉知",
-        "起诉"
-      ],
-      "concepts": [],
-      "first_seen": "Tue, 29 Dec 2026 19:05:32 +0000",
-      "id": "06b5fd7084bc9d0b95",
-      "person": "马斯克",
-      "published": "Tue, 29 Dec 2026 11:26:39 +0000",
-      "reports": [
-        {
-          "key": "06b5fd7084bc9d0b95",
-          "phase": "法律进展:起诉",
-          "published": "Tue, 29 Dec 2026 11:26:39 +0000",
-          "publisher": "ipeconomy.cn",
-          "rumor": false,
-          "source": "知产财经",
-          "stage": "法律进展",
-          "trusted": false,
-          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBtcVk5NGRBeVdxWlBtTjlJTlk4R29Ea09udF82cFJtdGw5TmtxVDJHOEs4ZTBwa2ZFbTJrdktzc2NYWWg0NXYtbHA0S3Juc1FjRWVVS2VB?oc=5"
-        }
-      ],
-      "stages": []
-    },
-    {
-      "anchors": [
-        "byd",
-        "care",
-        "don",
-        "mocked",
-        "once",
-        "president",
-        "remarks"
-      ],
-      "concepts": [],
-      "first_seen": "Tue, 29 Dec 2026 19:05:32 +0000",
-      "id": "79b99c5bc915e68cac",
-      "person": "马斯克",
-      "published": "Tue, 29 Dec 2026 13:43:16 +0000",
-      "reports": [
-        {
-          "key": "79b99c5bc915e68cac",
-          "phase": "公开回应",
-          "published": "Tue, 29 Dec 2026 13:43:16 +0000",
-          "publisher": "eu.36kr.com",
-          "rumor": false,
-          "source": "36Kr",
-          "stage": "公开回应",
-          "trusted": false,
-          "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE53Nl9KVGc5NEhFbUZzZzRQeDJmakFBVU5mRmo2VjRVdk81LUhBQ2VBcmNRLXpZdkdMMDFaS1U4YWZSN19uZDQwWE96QjlmZWFZbG5n?oc=5"
-        }
-      ],
-      "stages": []
-    },
-    {
-      "anchors": [
-        "cancel",
-        "lege",
-        "miami",
-        "olamide",
-        "rapper",
-        "threatening",
-        "warns"
-      ],
-      "concepts": [],
-      "first_seen": "Tue, 29 Dec 2026 19:05:32 +0000",
-      "id": "2c3e428c9b1c9698dc",
-      "person": "Over Tinubu Support",
-      "published": "Tue, 29 Dec 2026 14:03:21 +0000",
-      "reports": [
-        {
-          "key": "2c3e428c9b1c9698dc",
-          "phase": "争议线索",
-          "published": "Tue, 29 Dec 2026 14:03:21 +0000",
-          "publisher": "goldmyne.tv",
-          "rumor": false,
-          "source": "Goldmyne TV",
-          "stage": "争议线索",
-          "trusted": false,
-          "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPZ3RmN2h6NGYya1g5a0VocF9VdmNZdFVYSFlZY0NueXN5aC1veFNsYm82S3hBYkxHSEFXX2NlRnFoS05vSkQtS1FtSnhhdEhRT1AyZ3h5dTFHcWd1MEgyZlhReEVUdElIb09hT1prbG1xLWpxRHhnRTB2cHpteVFnZXAySnBQYk5ONVJYV0FnamQ4QnhFTDlSODFoVXNYRVZjelRXQl9pbHE1S2ZL?oc=5"
-        }
-      ],
-      "stages": []
-    },
-    {
-      "anchors": [
-        "chip",
-        "despite",
-        "nvidia",
-        "spacex",
-        "special",
-        "treatment"
-      ],
-      "concepts": [],
-      "first_seen": "Tue, 29 Dec 2026 19:05:32 +0000",
-      "id": "fca6739b09edc2a936",
-      "person": "马斯克",
-      "published": "Tue, 29 Dec 2026 15:02:00 +0000",
-      "reports": [
-        {
-          "key": "fca6739b09edc2a936",
-          "phase": "公开回应",
-          "published": "Tue, 29 Dec 2026 15:02:00 +0000",
-          "publisher": "coincodex.com",
-          "rumor": false,
-          "source": "CoinCodex",
-          "stage": "公开回应",
-          "trusted": false,
-          "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQRVRtTF95U3ZlZDNQa1BMV2VoSi1xNGZCMTh0ekR0SzZEQzQ4dkRkM2JSYmtjVWFSdUNNRDZpakkxYm1oRVBYMS1Xc0VybXZ6RS16aXpsQ1NEU3FJeGNZWGhMQnRWTEtNOFhCcHFMdkcyQjJxS1htSjJXa3h1RUo0Zzl5ZWFXUjN6ZF9HSXJjZzR0b1dFQUkyaGl5bTU0N0xlbGE4dmFfUko3QldSZzl2dDJfNFBDUjQ1TXc?oc=5"
-        },
-        {
-          "key": "5228d27a9129744322",
-          "phase": "公开回应",
-          "published": "Wed, 30 Dec 2026 16:19:25 +0000",
-          "publisher": "finance.yahoo.com",
-          "rumor": false,
-          "source": "Yahoo Finance",
-          "stage": "公开回应",
-          "trusted": false,
-          "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOOUstbVpDRnZYUlJZbHZsTkNLd3lQV09qcGpuZDBSa1l6NlV0RVF6QUE4a3VRTnRFLTIyLXJTLTR4QkF6WVhHOTFpY3BQVDBJS2F0UHJFY1VGR0pNSGx5a0xsNG9pb3JWWTZfUkg1UFdQTnJJYlBlekJiTDRDc3VjNWRqTHpXRWhoU1NlSTgzbENXMU1nWnBJ?oc=5"
-        }
-      ],
-      "stages": []
-    },
-    {
-      "anchors": [
-        "bomber",
-        "burqa",
-        "clad",
-        "khan",
-        "king",
-        "role",
-        "rukh",
-        "shah",
-        "suicide"
-      ],
-      "concepts": [],
-      "first_seen": "Tue, 29 Dec 2026 19:05:32 +0000",
-      "id": "8d33150a95b6d62cfd",
-      "person": "Amreen Bhui Reacts",
-      "published": "Tue, 29 Dec 2026 16:29:59 +0000",
-      "reports": [
-        {
-          "key": "8d33150a95b6d62cfd",
-          "phase": "争议线索",
-          "published": "Tue, 29 Dec 2026 16:29:59 +0000",
-          "publisher": "news18.com",
-          "rumor": false,
-          "source": "News18",
-          "stage": "争议线索",
-          "trusted": false,
-          "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxQMHBoeUN2all3OVhJc0gwTGhJZjc4d3FJVUNMQTdycG5hMVVFSnpobnVxNnJtREl1YmFLVkZGQ09IdkZydjNDM2ZnTDgzUEotWjd2Q2U4UGxEclVhejRhZ21oOHdkUzkzaC00U1NKS2tmdmpKNkhucUR5eEk0Z2hGS2tycnBIYUg3bzBHN01GZ1o4ckxyeGMxczZhZEkzRjYzdHg1ZXFMUXhnWWZjTVhYdG53RGhMdURTQWRpcDRYdmpQMnFQYmZUdDdoUGo0U3gtLVl4TVBXWS04Y2FoN3p5d0hCbUQ1QWQ2ZjJBZHh30gHzAUFVX3lxTE5ZVGJOSG9qRFE1eF9CYTJTd3JTbl9qTGJibWZuYTJzWVVaTVh0Z25RSGl1VjZDY1A3VjBPR0RESWNqNmhEMXJDcTJsV1lzWUpoVTJTSjRrZzYyVzRuY2l2V0E3SURtRDZycXhBWm5IMFJHbncyZU5zUGdHQUI0cTJCVXBWVzNyMm5XU1VPX1FlQU9uLWRtcThMWk91X0cxTEdRS3pqakMxVU16THVPZEdkc3R6OXdkWXZkNERoYW4wTU9iZG52c0ZOYUFhbmd3X2ZGcFREOWFKWE1iZXZXYVJkZzc5cFhHaTJFM0s2QUd1XzJGUQ?oc=5"
-        }
-      ],
-      "stages": []
-    },
-    {
-      "anchors": [
-        "korean",
-        "later",
-        "years"
-      ],
-      "concepts": [],
-      "first_seen": "Tue, 29 Dec 2026 19:05:32 +0000",
-      "id": "6f50bf749e56e24577",
-      "person": "Addresses Viral",
-      "published": "Tue, 29 Dec 2026 16:35:37 +0000",
-      "reports": [
-        {
-          "key": "6f50bf749e56e24577",
-          "phase": "争议线索",
-          "published": "Tue, 29 Dec 2026 16:35:37 +0000",
-          "publisher": "koreaboo.com",
-          "rumor": false,
-          "source": "Koreaboo",
-          "stage": "争议线索",
-          "trusted": false,
-          "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNeFhrRDhqVmtJam13YWNzN25Kd2ZzUWZ1blV1VG5WMWtRV213SEZ1emZVOWhaS2NUZGlDQjh0MXJQNkF2X0RuRXF5UkUtRW5STVdlSEkwdFF6NE9HOXJDSWJoWVQ4elpqRjJ3S3FoMlJMT2trMjBBUUlUcGlVUHQ3cVlYM3FHSmxsdk1oOU9jRXgyQQ?oc=5"
-        }
-      ],
-      "stages": []
-    },
-    {
-      "anchors": [
         "chiefs",
         "emerges",
         "kelce",
@@ -2666,10 +2473,110 @@
         }
       ],
       "stages": []
+    },
+    {
+      "anchors": [
+        "claude",
+        "grok",
+        "信由",
+        "后承",
+        "否用",
+        "否认",
+        "员工",
+        "团队",
+        "工否",
+        "承认",
+        "撰写",
+        "是否",
+        "清信",
+        "澄清",
+        "认后",
+        "认澄",
+        "训练",
+        "质问",
+        "问团",
+        "队是"
+      ],
+      "concepts": [],
+      "first_seen": "Sat, 02 Jan 2027 00:13:34 +0000",
+      "id": "301eeb2f3c7ac3eeb6",
+      "person": "马斯克",
+      "published": "Fri, 01 Jan 2027 20:21:12 +0000",
+      "reports": [
+        {
+          "key": "301eeb2f3c7ac3eeb6",
+          "phase": "公开回应",
+          "published": "Fri, 01 Jan 2027 20:21:12 +0000",
+          "publisher": "k.sina.com.cn",
+          "rumor": false,
+          "source": "新浪网",
+          "stage": "公开回应",
+          "trusted": false,
+          "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE0xeVNNNnNydmsyTFNqTUFUa1NsSDAzdVkxemxHb29WR3A5LUlPNlhTeXlMQ0Nfd3FiMy1BRlVMLUVmUFdRMXpsc3RfcWFBUGc3eGxxT0VIOXI4WjFvY2JQNXd1cm1yMVFxM1I1eXNFTEFBUQ?oc=5"
+        }
+      ],
+      "stages": []
+    },
+    {
+      "anchors": [
+        "apologies",
+        "daughter",
+        "lie",
+        "makes",
+        "nigerian",
+        "troll",
+        "vicious"
+      ],
+      "concepts": [],
+      "first_seen": "Sat, 02 Jan 2027 00:13:34 +0000",
+      "id": "de686ce646944e6f13",
+      "person": "Adekunle Gold",
+      "published": "Fri, 01 Jan 2027 20:35:33 +0000",
+      "reports": [
+        {
+          "key": "de686ce646944e6f13",
+          "phase": "道歉回应",
+          "published": "Fri, 01 Jan 2027 20:35:33 +0000",
+          "publisher": "atlantablackstar.com",
+          "rumor": false,
+          "source": "Atlanta Black Star",
+          "stage": "道歉回应",
+          "trusted": false,
+          "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxNSUFIOEhRY0cycXg4WjhnRE53aWRiTlJuTVFxUU9ITjlHODk5VE5BR1FxY0pJTGd4QllrTFF3Q2VSX0M3MVR1bGdWV21aZHBybWNGX0p5UG5xUTZJeWNkZ2ZITXZHNFNFTXRmbENmNzFkZTVsYkVXcFd1Qkh3S2xYTFVKOS16LUJTYUhFWGt6TnNydVV1V1hFV2pQV29XOGxvMFNPWkhOS2ZpaXVHaFRFMEF6VGpyb1dhbEp1RGp4QnFFb0VxMTR3MWR4eGJtbEZNYzNxSWhDcmJpQUdkWWdzVFFBWUhkZw?oc=5"
+        }
+      ],
+      "stages": []
+    },
+    {
+      "anchors": [
+        "anne",
+        "biggest",
+        "hathaway",
+        "wish"
+      ],
+      "concepts": [],
+      "first_seen": "Sat, 02 Jan 2027 00:13:34 +0000",
+      "id": "d85bf0cbb1eabcd6a0",
+      "person": "泰勒斯威夫特",
+      "published": "Fri, 01 Jan 2027 22:26:00 +0000",
+      "reports": [
+        {
+          "key": "d85bf0cbb1eabcd6a0",
+          "phase": "公开回应",
+          "published": "Fri, 01 Jan 2027 22:26:00 +0000",
+          "publisher": "geo.tv",
+          "rumor": false,
+          "source": "Geo News",
+          "stage": "公开回应",
+          "trusted": false,
+          "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQaS15UlJiZWh5UzBWY3BwXy1CX0lCT1FjSkI3dF84dGdXdzJOdzQxdmhFbTBFclk1NFpJQXRoT2NTaE9JUXBQemtfX0lCUFZVdzR0bFFMNzNPcDJNY0xhaE9WV05TV1NYZjQxc0xpRmd5UVBMZEtpZDRlRnVUZE1mQlQ3ZFRoaDBSWkoyeVJR?oc=5"
+        }
+      ],
+      "stages": []
     }
   ],
   "initialized": true,
-  "last_run": "Fri, 01 Jan 2027 18:40:53 +0000",
+  "last_run": "Sat, 02 Jan 2027 00:13:34 +0000",
   "seen": [
     "03038cc5992eba28c0",
     "0a15cae305063cf406",
